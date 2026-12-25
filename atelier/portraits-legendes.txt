@@ -1,0 +1,18 @@
+marie|Icône ancienne, Rome|i
+pierre|Icône du monastère du Sinaï, 6e siècle|i
+trogue|Gravure, 1777|i
+titelive|Statue du parlement de Vienne, vers 1900|i
+ovide|Buste d’un sculpteur anonyme|i
+arminius|Monument d’Hermann, Allemagne, 1875|i
+civilis|Statue de Lodewijk Van Geel, 19e siècle|i
+flavius|Gravure, 1880|i
+seneque|Buste romain, musée de Berlin|
+rufus|L’arc qu’il a offert à Saintes. Aucun portrait de lui n’est connu|
+crinas|Les remparts antiques de Marseille. Aucun portrait de lui n’est connu|
+verginius|Son tombeau. Aucun portrait de lui n’est connu|m
+vindex|Pièce frappée pendant sa révolte, an 68. Aucun portrait de lui n’est connu|
+sejan|Son arrestation, gravure d’après Bartolomeo Pinelli, 1810|im
+asiaticus|Sa mort, tableau de Raffaele Postiglione|im
+judas|Le remords de Judas, José Ferraz de Almeida Júnior, 1880|im
+sabinus|Tableau d’Étienne-Barthélémy Garnier, 1810|im
+eponine|Tableau d’Étienne-Barthélémy Garnier, 1810|im
