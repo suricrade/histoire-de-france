@@ -9,3 +9,10 @@
 - Un passé non rattrapé se retrouve en résumé sur la fiche de chaque personnage (lignes `R:`).
 - Tout doit être dit dans l'appli : un mot obscur a sa fiche dans `fiches.txt`.
 - Drapeaux et images historiques : jamais redessinés. On prend la vraie image (Wikimedia Commons), avec auteur et licence dans `credits.txt`, et on dit si c'est une pièce authentique, exact ou une reconstitution. Rien de connu = pas d'image.
+
+## Dates et petits événements
+- Date connue : exacte, et vérifiée avant publication. L'âge se recalcule à chaque scène. Il n'y a pas d'an 0 : un homme né en 42 av. J.-C. a 42 ans fin de l'an 1, et 41 ans avant son anniversaire.
+- Seule la période est connue : on place l'événement où on veut dans cette période, et « Ce qui est vrai » le dit. Dans les listes, on écrit « vers ».
+- Les petits événements peu connus se vivent dans le récit, à chaque année si possible : une loi, un procès, une mode, une catastrophe locale, une invention, une rumeur. Ils ne vont pas dans la grande frise, réservée aux dates à connaître.
+- Jamais d'annonce de l'avenir dans le récit, l'introduction d'une année, « Ce qui est vrai » ou une fiche.
+- La carte du mode Histoire ne montre que les gens déjà rencontrés.

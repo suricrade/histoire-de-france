@@ -16,13 +16,17 @@ trajan|Trajan|98|117
 |Antonin le Pieux|138|161
 |Marc Aurèle|161|180
 |Commode|180|192
+|Pertinax, puis Didius Julianus|193|193
 |Septime Sévère|193|211
 |Caracalla|211|217
+|Macrin|217|218
 |Héliogabale|218|222
 |Sévère Alexandre|222|235
+|Maximin le Thrace|235|238
 |Gordien III|238|244
 |Philippe l'Arabe|244|249
 |Dèce|249|251
+|Trébonien Galle|251|253
 |Valérien et Gallien|253|260
 #Empire des Gaules
 |Postumus|260|269
@@ -30,22 +34,32 @@ trajan|Trajan|98|117
 |Tetricus|271|274
 #Derniers empereurs d'Occident
 |Aurélien|274|275
+|Tacite|275|276
 |Probus|276|282
+|Carus et ses fils|282|285
 |Dioclétien et Maximien|285|305
 |Constance Chlore|305|306
 |Constantin|306|337
 |Constant|337|350
 |Constance II et Julien en Gaule|353|361
 |Julien|361|363
+|Jovien|363|364
 |Valentinien Ier|364|375
 |Gratien|375|383
 |Magnus Maximus|383|388
 |Valentinien II|388|392
+|Eugène|392|394
 |Théodose Ier|394|395
 |Honorius|395|423
+|Jean|423|425
 |Valentinien III|425|455
+|Pétrone Maxime|455|455
 |Avitus|455|456
 |Majorien|457|461
+|Libius Sévère|461|465
+|Anthémius|467|472
+|Olybrius, puis Glycérius|472|474
+|Julius Nepos|474|475
 |Romulus Augustule, le dernier|475|476
 #Rois francs mérovingiens
 |Childéric Ier|457|481
@@ -120,6 +134,7 @@ trajan|Trajan|98|117
 #Deuxième République et Second Empire
 |Louis-Napoléon Bonaparte, président|1848|1852
 |Napoléon III|1852|1870
+|Gouvernement de la Défense nationale|1870|1871
 #Troisième République
 |Adolphe Thiers|1871|1873
 |Patrice de Mac Mahon|1873|1879
@@ -143,7 +158,9 @@ trajan|Trajan|98|117
 |René Coty|1954|1959
 #Cinquième République
 |Charles de Gaulle|1959|1969
+|Alain Poher, intérim|1969|1969
 |Georges Pompidou|1969|1974
+|Alain Poher, intérim|1974|1974
 |Valéry Giscard d'Estaing|1974|1981
 |François Mitterrand|1981|1995
 |Jacques Chirac|1995|2007

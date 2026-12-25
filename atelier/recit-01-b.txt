@@ -1,4 +1,4 @@
-=4|Une bonne année. On s'en souviendra comme ça, plus tard, sans savoir dire pourquoi : il a plu quand il fallait, il a fait beau quand il fallait, et personne n'est mort au Frêne.
+=4|Il pleut quand il faut, il fait beau quand il faut. Les vieux du pays s'en méfient un peu. Les autres en profitent.
 @4a|P|frene|frene|Un jour ordinaire de juin|Rien de spécial
 Il ne se passe rien, ce jour-là. C'est pour ça qu'il faut le raconter.
 Divixta se lève avant tout le monde. Elle souffle sur les braises. Une à une, les paillasses bougent. On fait pipi derrière la maison, contre le même mur depuis trois générations, et les orties y sont superbes.
@@ -31,11 +31,11 @@ R:matugenos|Il compte tout avec des cailloux. Il en a mis un de trop.
 R:bellicus|Il commande une armée de moutons contre les Germains.
 R:nertomara|Heureuse. Elle épouille son mari.
 @4b|D|rome|rome|Le 26 juin|Il ne reste plus que lui
-La lettre est arrivée en mars. Caius est mort en Asie, d'une blessure stupide, dix-huit mois après son frère. Il avait vingt-trois ans.
+La lettre est arrivée en mars. Caius est mort en Asie, d'une blessure stupide, dix-huit mois après son frère. Il avait vingt-deux ans.
 {auguste:Auguste} a tout gagné, sauf un fils. Il avait un neveu : mort à dix-neuf ans. Un gendre et ami, Agrippa : mort. Deux petits-fils : morts.
 Dans la maison sur la colline, on a rangé les affaires des garçons. Dans un coffre, il y a deux cahiers d'écriture. Deux enfants qui imitent la main de leur grand-père. On ne distingue plus qui a écrit quoi.
 
-Ce 26 juin, devant l'assemblée, il adopte {tibere:Tibère}. Quarante-cinq ans. Grand, voûté, silencieux. L'homme le plus capable de l'Empire, et le moins aimable.
+Ce 26 juin, devant l'assemblée, il adopte {tibere:Tibère}. Quarante-quatre ans. Grand, voûté, silencieux. L'homme le plus capable de l'Empire, et le moins aimable.
 Auguste lève la voix.
 — Je fais cela pour le bien de l'État.
 Pas pour le bien de Tibère. Pas par affection. Tout le monde a compris, surtout Tibère.
@@ -45,12 +45,12 @@ Maintenant, on lui offre le monde. En échange, il doit adopter son propre neveu
 
 Le soir, {livie:Livie} entre dans la chambre de son fils sans frapper.
 — Tu pourrais avoir l'air content.
-— J'ai quarante-cinq ans, dit Tibère. On m'a choisi parce que tous les autres sont morts.
+— J'ai quarante-quatre ans, dit Tibère. On m'a choisi parce que tous les autres sont morts.
 — C'est comme ça qu'on choisit, dit Livie.
 Elle remet un pli de sa toge en place. Elle a attendu ce jour pendant quarante ans. Elle sort sans un sourire, elle marche jusqu'au bout du couloir, et là, toute seule, elle s'appuie un moment contre le mur.
 V:Attesté : l'adoption du 26 juin, la formule « pour le bien de l'État » et la scène avec Vipsania (Suétone, Velleius). La conversation avec Livie est inventée. Rien ne prouve qu'elle ait fait tuer qui que ce soit.
 R:auguste|Ses deux petits-fils sont morts. Il a adopté Tibère à contrecœur.
-R:tibere|Devenu l'héritier de l'Empire à quarante-cinq ans, parce que tous les autres étaient morts.
+R:tibere|Devenu l'héritier de l'Empire à quarante-quatre ans, parce que tous les autres étaient morts.
 R:livie|Son fils est l'héritier. Elle attendait ça depuis quarante ans.
 R:germanicus|Dix-huit ans, adoré des foules. Tibère a dû l'adopter.
 @4c|M|lugdunum|atelier|En juillet|La liberté de Philon
@@ -192,7 +192,7 @@ Sur le seuil, il se retourne. Il embrasse le bébé sur le crâne. C'est idiot, 
 Prisca le regarde monter la rue. Au coin, une charrette attend, avec deux hommes et une lanterne. Ils lui parlent. Ils vont dans le même sens, on dirait. L'un d'eux se pousse pour lui faire une place.
 Elle est contente pour lui. Il n'aura pas à marcher.
 Elle rentre, et elle ferme la porte.
-V:Inventé. Les routes, elles, sont vraiment dangereuses : la suite de l'histoire s'appuie sur un passage de Suétone.
+V:Inventé. La boutique, la cire et le poinçon ressemblent à ce que les fouilles d'ateliers de bronziers ont montré.
 R:vindulos|Il a fait faire à Lyon une broche en feuille et en vague, pour Nertomara. Il est reparti le soir sur la charrette de deux inconnus.
 R:prisca|Elle a vu Vindulos monter dans une charrette, au coin de la rue. Elle était contente pour lui.
 R:lucius|Il a signé d'un marteau une deuxième broche, avec une vague.
@@ -222,7 +222,7 @@ Le magistrat repose son stylet. Il n'est pas méchant. Il a faim, c'est tout.
 — Pour quelqu'un qui n'a pas demandé, dit le batelier.
 Cette nuit-là, Nertomara prend le bol dans la cendre. Elle le remplit à nouveau. Elle le remet à sa place.
 Elle le fera tous les soirs.
-V:Attesté, et terrible : Suétone écrit que sous Auguste, « on enlevait les voyageurs dans les campagnes, sans distinguer les libres des esclaves, et on les enfermait dans les cachots des propriétaires ». Auguste fit poster des gardes et inspecter ces cachots. Ça n'a pas suffi : Tibère dut recommencer. La famille est inventée. Pas les disparus.
+V:Attesté, et terrible : Suétone écrit que sous Auguste, « on enlevait les voyageurs dans les campagnes, sans distinguer les libres des esclaves, et on les enfermait dans les cachots des propriétaires ». Auguste fit poster des gardes et inspecter ces cachots. Bien des années plus tôt, il avait déjà confié une inspection du même genre au jeune Tibère. Ces textes parlent de l'Italie : pour la Gaule, on n'a rien, et on l'imagine. La famille est inventée. Pas les disparus.
 R:vindulos|Disparu une nuit de septembre, sur la route entre Lugdunum et le Frêne. On n'a retrouvé qu'un fromage dans l'herbe.
 R:nertomara|Enceinte de quatre mois. Son mari n'est pas rentré. Chaque soir, elle lui garde un bol au chaud.
 R:cintugnatos|Il a cherché son frère pendant huit jours. Un magistrat lui a demandé s'il était citoyen.
@@ -237,7 +237,7 @@ Lui-même y croit beaucoup. Il a une peau de phoque pour le protéger de la foud
 On lui répond. Il fait répéter.
 Des années plus tard, on racontera qu'en ces jours-là il gardait du poison sur lui. Il s'était donné une date. Si les bateaux n'étaient pas arrivés avant, il l'aurait bu.
 Le dernier jour, on a vu des voiles.
-V:Attesté : Dion Cassius signale pour l'an 5 des séismes, une crue du Tibre, une éclipse partielle et la famine. La peau de phoque et la chaussure sont chez Suétone. L'histoire du poison est racontée par un historien tardif, Aurelius Victor : on n'en est pas sûr.
+V:Attesté : Dion Cassius signale pour l'an 5 des séismes, une crue du Tibre, une éclipse partielle et la famine. La peau de phoque et la chaussure sont chez Suétone. L'histoire du poison est racontée par un petit livre tardif, longtemps attribué à Aurelius Victor : on n'en est pas sûr.
 R:auguste|Séismes, inondation, famine à Rome. On raconte qu'il a gardé du poison sur lui en attendant les bateaux de blé.
 =6|Il a plu de septembre à décembre. L'orge a pourri debout. Dans tout l'Empire, de Rome au Frêne, on regarde le fond des jarres.
 @6a|P|frene|maison|En février|Le tour de Carantos
@@ -299,18 +299,18 @@ R:taurus|Il a prêté du grain à un paysan en échange d'un champ en gage. Il s
 R:hilarus|Il a de la terre rouge sur ses sandales. Il s'est trompé en comptant.
 R:bellicus|Il a touché une colonne pour la première fois. Il a remarqué la terre rouge.
 @6c|D|rome|rome|Au printemps|La ville qui brûle et qui gronde
-Il n'y a plus assez à manger, alors on supprime des bouches. {auguste:Auguste} fait sortir de Rome les gladiateurs et tous les esclaves à vendre : à plus de cent cinquante kilomètres. Il renvoie une partie de ses propres serviteurs. Il double les rations de blé des pauvres.
+Il n'y a plus assez à manger, alors on supprime des bouches. {auguste:Auguste} fait sortir de Rome les gladiateurs et tous les esclaves à vendre : à près de cent cinquante kilomètres. Il renvoie une partie de ses propres serviteurs. Il double les rations de blé des pauvres.
 La nuit, on colle des affiches contre lui. La nuit aussi, ça brûle. Des maisons de six étages, en bois et en promesses, louées à la semaine. [incendie:Quand ça prend, tout le quartier y passe.]
 Il crée un corps de sept mille hommes, avec des seaux, des haches et des couvertures mouillées. Des anciens esclaves, pour la plupart. On les appelle les veilleurs. Ils marcheront toutes les nuits dans Rome pendant des siècles.
 
 Et comme les malheurs voyagent en groupe, un messager arrive des Balkans.
 On avait levé des troupes chez les Dalmates pour aller faire la guerre plus loin. Quand ils se sont vus tous ensemble, en armes, ils se sont comptés. Ils se sont retournés. Deux cent mille hommes, peut-être. À dix jours de marche de Rome.
-Un de leurs chefs s'appelle Bato. On lui demandera pourquoi. Il répondra à {tibere:Tibère} :
+Un de leurs chefs s'appelle Bato. Quand {tibere:Tibère} lui fait demander pourquoi, la réponse tient en trois phrases :
 — C'est votre faute. Pour garder vos troupeaux, vous n'envoyez pas des chiens ni des bergers. Vous envoyez des loups.
 
 Pour payer tout ça, Auguste invente [impot2:un impôt sur les héritages]. Cinq pour cent. Uniquement pour les citoyens, uniquement pour les riches.
 Les sénateurs crient comme on n'a jamais crié pour une guerre.
-V:Attesté : la crise de l'an 6, l'expulsion des gladiateurs et des esclaves à vendre, la création des vigiles, l'impôt de cinq pour cent sur les successions et la révolte des Balkans (Dion Cassius, Suétone). La phrase de Bato sur les loups est chez Dion Cassius.
+V:Attesté : la crise de l'an 6, l'expulsion des gladiateurs et des esclaves à vendre, la création des vigiles, l'impôt de cinq pour cent sur les successions et la révolte des Balkans (Dion Cassius, Suétone). La phrase de Bato sur les loups est chez Dion Cassius, qui la place à la fin de la guerre.
 R:auguste|Famine, incendies, révolte dans les Balkans. Il a créé les veilleurs de nuit et un impôt sur les héritages.
 R:tibere|Envoyé écraser une immense révolte dans les Balkans.
 @6d|W|nazareth|nazareth|À l'été|Compter les têtes
@@ -321,7 +321,7 @@ Le fils d'Hérode, {archelaus:Archélaos}, n'est plus prince. Il était si cruel
 Un homme est debout sur la margelle. On l'appelle Judas le Galiléen. Il a une belle voix et rien à perdre.
 — Payer l'impôt à César, c'est dire que César est ton maître ! Vous n'avez qu'un maître !
 Des jeunes tapent du pied. Yosef, les bras croisés, pense aux deux mille croix.
-Yeshoua est assis par terre, au premier rang. Il a onze ans environ. Il écoute avec tout son corps.
+Yeshoua est assis par terre, au premier rang. Il a une dizaine d'années. Il écoute avec tout son corps.
 
 Le soir, il demande :
 — Il a raison, l'homme du puits ?
@@ -331,8 +331,8 @@ Yosef lisse une planche. Il choisit ses mots comme il choisit son bois.
 C'est la vraie question. [juifs:Les gens de ce pays y répondent de quatre façons], et ils sont prêts à se battre entre eux pour ça. Prier et attendre. S'arranger avec les Romains. Partir dans le désert. Prendre un couteau.
 — Je ne sais pas, dit Yosef.
 C'est la première fois qu'il le dit. {jesus:Le garçon} le regarde, étonné, et un peu triste. Puis il prend l'autre bout de la planche.
-V:Attesté : la chute d'Archélaos, le recensement de Quirinius en l'an 6 et le soulèvement de Judas le Galiléen (Flavius Josèphe). Que Jésus l'ait écouté n'est écrit nulle part. Mais il a grandi à une journée de là, et la question de l'impôt à César reviendra.
-R:jesus|Onze ans environ. Il a entendu un révolté crier qu'on n'a qu'un seul maître.
+V:Attesté : la chute d'Archélaos, le recensement de Quirinius en l'an 6 et le soulèvement de Judas le Galiléen (Flavius Josèphe). Que Jésus l'ait écouté n'est écrit nulle part. Mais il a grandi à quelques heures de marche de là.
+R:jesus|Une dizaine d'années. Il a entendu un révolté crier qu'on n'a qu'un seul maître.
 R:archelaus|Prince de Judée si brutal que ses sujets l'ont dénoncé. Rome l'a chassé.
 @6e|M|vienna|lyon|En octobre|Un roi en promotion
 — C'est lui ?

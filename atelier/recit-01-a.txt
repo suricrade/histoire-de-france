@@ -86,7 +86,7 @@ R:prisca|Elle attend un enfant et ne l'a dit à personne.
 R:philon|Esclave né à Éphèse, meilleur bronzier que son maître.
 R:cintugnatos|Il a acheté une broche en feuille de frêne pour Litugena, contre du blé.
 @1d|M|lugdunum|lyon|Le soir, rue basse|La ville la nuit
-Lugdunum a quarante-quatre ans. C'est une ville plus jeune que sa grand-mère, dit Prisca, et elle a déjà des fissures.
+Lugdunum a quarante-trois ans. C'est une ville plus jeune que sa grand-mère, dit Prisca, et elle a déjà des fissures.
 Tout est neuf et tout est en travaux. Là-haut, sur la colline, il y a [theatre:un théâtre] où quelques milliers de personnes peuvent rire en même temps. En bas, près de la rivière, des hangars, des bateaux plats, des hommes qui hurlent des prix en quatre langues.
 Les Faber habitent au-dessus de l'atelier. Une chambre, une réserve, un balcon de bois qui penche. En dessous, la forge garde la chaleur. L'hiver, les voisins trouvent toujours une raison de passer.
 
@@ -167,13 +167,13 @@ Il a gagné ce pouvoir jeune, dans le sang, en signant des listes de gens à ég
 
 — Des nouvelles de Caius ? demande-t-il.
 Caius, son petit-fils, vingt ans, est en Orient avec une armée. Auguste l'a adopté, avec son frère Lucius. Il leur a appris lui-même à lire, à nager, et à imiter son écriture. Ils auront tout.
-{livie:Livie}, sa femme, brode de l'autre côté de la pièce. Elle a cinquante-huit ans. Elle a un fils à elle, d'avant, {tibere:Tibère}. Quarante-deux ans, le meilleur général de l'Empire. Il s'est disputé avec tout le monde et il vit à Rhodes depuis sept ans, dans une petite maison, à suivre des cours de philosophie.
+{livie:Livie}, sa femme, brode de l'autre côté de la pièce. Elle a cinquante-huit ans. Elle a un fils à elle, d'avant, {tibere:Tibère}. Quarante et un ans, le meilleur général de l'Empire. Il s'est disputé avec tout le monde et il vit à Rhodes depuis six ans, dans une petite maison, à suivre des cours de philosophie.
 — Les garçons vont très bien, dit Livie.
 Elle ne lève pas les yeux de son fil.
 V:Attesté : tous ces détails intimes viennent de Suétone, qui a eu accès aux lettres d'Auguste. L'absence de Tibère à Rhodes est réelle. Le silence de Livie est à nous.
 R:auguste|Soixante-deux ans, frileux, insomniaque, maître du monde. Il a adopté ses deux petits-fils pour lui succéder.
 R:livie|Femme d'Auguste. Son propre fils, Tibère, a été oublié à Rhodes.
-R:tibere|Grand général, il vit retiré sur l'île de Rhodes depuis sept ans.
+R:tibere|Grand général, il vit retiré sur l'île de Rhodes depuis six ans.
 @1h|W|nazareth|nazareth|Un jour de sabbat|Les douze moineaux
 Il a plu, et il y a de la boue. Pour un garçon de cinq ans, c'est le plus beau jour du monde.
 Il s'appelle {jesus:Yeshoua}. Il est accroupi au bord d'une flaque, à [nazareth:Nazareth], un village si petit qu'aucun écrivain ne s'est jamais donné la peine de le citer. Il façonne des oiseaux en argile. Il en a fait douze. Ils ont tous l'air un peu inquiets.
@@ -286,21 +286,21 @@ Il demande de la neige. On lui en trouve, en plein août, descendue des Alpes à
 
 Il faut neuf jours pour que la lettre arrive. {auguste:Auguste} la lit debout. Il la lit encore. Il a appris à nager à cet enfant.
 Personne ne sait quoi faire de ses mains.
-Dans la même semaine, à Rome, un bateau ramène de Rhodes un homme de quarante-trois ans, grand, voûté, qui a vieilli. {tibere:Tibère} a enfin le droit de rentrer. À une condition : ne se mêler de rien.
+Ce même été, un bateau ramène de Rhodes à Rome un homme de quarante-deux ans, grand, voûté, qui a vieilli. {tibere:Tibère} a enfin le droit de rentrer. À une condition : ne se mêler de rien.
 Il s'installe dans une maison avec un jardin. Il ne reçoit personne. Le soir, il lit des poètes grecs que même les Grecs trouvent compliqués.
 
 Dans les tavernes, on fait des calculs. Il reste un petit-fils, Caius. Un, c'est encore assez.
-— Quand même, dit un cordonnier. {livie:Livie} fait revenir son fils, et l'autre meurt la même semaine.
+— Quand même, dit un cordonnier. {livie:Livie} fait revenir son fils, et l'autre meurt le même été.
 — Tais-toi, dit sa femme.
-— Je dis juste que c'est la même semaine.
-V:Attesté : Lucius César est mort à Marseille le 20 août de l'an 2, et Tibère est revenu de Rhodes cette année-là, sans rôle politique. La rumeur contre Livie existait, Tacite la rapporte. Aucune preuve, ni alors ni aujourd'hui.
+— Je dis juste que c'est le même été.
+V:Attesté : Lucius César est mort à Marseille le 20 août de l'an 2, et Tibère est revenu de Rhodes cette année-là, sans rôle politique. On ne sait pas exactement à quel mois. La rumeur contre Livie existait, Tacite la rapporte. Aucune preuve, ni alors ni aujourd'hui.
 R:auguste|Il a perdu Lucius, l'un de ses deux héritiers, mort de fièvre à Marseille.
 R:tibere|Autorisé à rentrer de Rhodes, à condition de ne se mêler de rien.
 R:livie|On murmure que la mort du jeune Lucius l'arrange.
-@2e|W|changan|rome|À l'automne, à l'autre bout du monde|Cinquante-sept millions
+@2e|W|changan|rome|À l'automne, à l'autre bout du monde|Cinquante-neuf millions
 À neuf mille kilomètres de Lugdunum, un homme pose son pinceau. Il vient d'écrire un nombre sur une latte de bambou : cinquante-neuf millions, cinq cent quatre-vingt-quatorze mille, neuf cent soixante-dix-huit.
 C'est le nombre de Chinois. Quelqu'un les a comptés. Tous.
-La capitale s'appelle [chine:Chang'an]. Elle est à peu près aussi grande que Rome, et aucune des deux villes ne sait que l'autre existe. À Rome, on dit que la soie pousse sur des arbres, chez un peuple très loin à l'est. Ici, on dit qu'il y a à l'ouest un grand royaume, honnête, où les gens ressemblent un peu à des Chinois.
+La capitale s'appelle [chine:Chang'an]. Ses murs entourent encore plus de terrain que ceux de Rome, et chacune des deux villes n'a de l'autre qu'une légende. À Rome, on dit que la soie pousse sur des arbres, chez un peuple très loin à l'est. Ici, on dit qu'il y a à l'ouest un grand royaume, honnête, où les gens ressemblent un peu à des Chinois.
 Entre les deux, il y a des marchands qui savent la vérité et qui la gardent, parce qu'elle fait monter les prix.
 
 L'empereur a dix ans. Il s'appelle Ping, il a le cœur fragile, et il signe ce qu'on lui donne.
@@ -403,7 +403,7 @@ Ils sont des milliers devant le palais, et ils crient un prénom de femme.
 Julia est la fille d'{auguste:Auguste}. Sa seule enfant. Quarante et un ans, drôle, cultivée, insolente. Il l'a mariée trois fois, à qui l'arrangeait. La troisième fois, avec {tibere:Tibère}, qui en aimait une autre.
 Alors elle a vécu. Des amants, du vin, des nuits sur le forum. Un jour, quelqu'un lui a demandé comment ses enfants pouvaient tous ressembler à son mari. Elle a répondu : « Je ne prends de passager que quand la cale est pleine. »
 
-Son père a fait [adultere:une loi contre l'adultère]. Elle s'applique à toutes les femmes. Il a donc exilé sa fille sur un rocher de deux kilomètres, sans vin et sans hommes. Il y a cinq ans.
+Son père a fait [adultere:une loi contre l'adultère]. Elle s'applique à toutes les femmes. Il a donc exilé sa fille sur un rocher de deux kilomètres, sans vin et sans hommes. Il y a quatre ans.
 Il a aussi des maîtresses, lui. Tout le monde le sait. {livie:Livie} le sait. Ce n'est pas la même loi.
 — Rends-nous Julia ! crie la foule.
 Auguste sort. Il a la voix faible, il fait répéter par un héraut.
@@ -412,16 +412,16 @@ Auguste sort. Il a la voix faible, il fait répéter par un héraut.
 Il rentre, satisfait. C'était une bonne phrase.
 Le soir, le peuple de Rome descend vers le Tibre avec des torches. Des centaines. On les jette dans le fleuve, une par une, en riant. Elles flottent un moment. Pendant quelques minutes, vraiment, le feu se mélange à l'eau.
 De sa fenêtre, Auguste regarde.
-Il finira par céder un peu. On la changera d'endroit : de l'île au continent. Un lit plus mou, une ville au lieu d'un rocher. Mais il ne la reverra pas. Quand on lui parle d'elle, il dit qu'il a trois abcès dans la vie. C'est elle, et ses deux enfants à elle qui lui ressemblent.
+Il ne cède pas. Quand on lui parle d'elle, il dit qu'il a trois abcès dans la vie. C'est elle, et ses deux enfants à elle qui lui ressemblent.
 V:Attesté : la phrase sur le feu et l'eau, et les torches dans le Tibre, sont chez Dion Cassius. La plaisanterie de Julia est rapportée bien plus tard par Macrobe. Les « trois abcès » viennent de Suétone.
 R:auguste|Il refuse de pardonner à sa fille Julia, exilée pour adultère. La foule a jeté des torches dans le Tibre.
 @3e|W|nazareth|nazareth|Un soir d'hiver|Ce que Varus a laissé
-La maison est à moitié creusée dans la roche. [nazareth2:Une pièce, une citerne, un toit plat] où l'on dort l'été. {jesus:Yeshoua} a huit ans maintenant, et des petits frères et sœurs partout.
+La maison est à moitié creusée dans la roche. [nazareth2:Une pièce, une citerne, un toit plat] où l'on dort l'été. {jesus:Yeshoua} a sept ans maintenant, et des petits frères et sœurs partout.
 On trempe du pain dans l'huile, avec des olives, des oignons, un peu de poisson séché du lac. On bénit le pain avant. On bénit tout, ici, même le fait de s'être réveillé.
 Le garçon a une question. Il a toujours une question.
 — Pourquoi il n'y a plus personne à Sepphoris ?
 
-Yosef mâche longtemps. Sepphoris, c'est la ville, à une heure de marche. Elle a brûlé il y a sept ans.
+Yosef mâche longtemps. Sepphoris, c'est la ville, à une heure de marche. Elle a brûlé il y a six ans.
 Il raconte. Le vieux roi Hérode venait de mourir. Des gens ont pris les armes. Alors le gouverneur romain de Syrie est descendu avec deux légions et il a brûlé la ville. Les habitants ont été vendus. Tous.
 — Et après ?
 — Après, il est allé vers Jérusalem. Il a mis deux mille hommes en croix.
@@ -436,5 +436,5 @@ Yosef regarde ses mains. Le nouveau prince, Antipas, fait reconstruire Sepphoris
 Le garçon réfléchit. Il ne pleure pas. Il regarde la flamme de la lampe, très droite, comme si quelqu'un, derrière elle, s'était arrêté pour écouter.
 — Ce n'est pas fini, alors, dit-il.
 V:Attesté : la destruction de Sepphoris et les deux mille crucifiés par Varus, vers 4 av. J.-C., sont racontés par Flavius Josèphe. Yosef travaillant à la reconstruction de la ville, c'est une hypothèse séduisante des historiens. La conversation est inventée. Les frères de Jésus sont cités dans les Évangiles : frères, demi-frères ou cousins, les Églises ne sont pas d'accord.
-R:jesus|Huit ans. Il pose beaucoup de questions. On lui a raconté les deux mille crucifiés.
+R:jesus|Sept ans. Il pose beaucoup de questions. On lui a raconté les deux mille crucifiés.
 R:varus|Gouverneur de Syrie, il a fait crucifier deux mille hommes en Judée. Il est rentré riche.

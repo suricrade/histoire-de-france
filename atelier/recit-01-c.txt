@@ -68,14 +68,14 @@ Il y a aussi un départ dont on parle moins. Le dernier petit-fils d'Auguste, Ag
 — Combien de petits-fils.
 Le cordonnier compte sur ses doigts. Il arrive à zéro. Il regarde sa main.
 
-Et [armee:l'armée], elle, ne compte plus. Les Balkans, c'est une guerre de brouillard et de ravins. On assiège des nids d'aigle. Les femmes, là-haut, se jettent dans le feu avec leurs enfants plutôt que d'être prises. {tibere:Tibère} avance lentement. Il refuse les batailles. Il fait soigner les blessés dans sa propre litière. Il ne sera pas aimé pour ça : à Rome, on trouve qu'il traîne.
-V:Attesté : l'enrôlement d'esclaves affranchis, le père aux pouces coupés (Suétone), la première campagne de Germanicus, l'exil d'Agrippa Postumus, et les femmes qui se jettent dans les flammes (Dion Cassius). Le soin de Tibère pour les blessés vient de Velleius, un officier qui l'adorait.
+Et [armee:l'armée], elle, ne compte plus. Les Balkans, c'est une guerre de brouillard et de ravins. On assiège des nids d'aigle. Les villages, là-haut, brûlent leurs propres greniers plutôt que de les laisser. {tibere:Tibère} avance lentement. Il refuse les batailles. Il fait soigner les blessés dans sa propre litière. Il ne sera pas aimé pour ça : à Rome, on trouve qu'il traîne.
+V:Attesté : l'enrôlement d'esclaves affranchis, le père aux pouces coupés (Suétone), la première campagne de Germanicus, et l'exil d'Agrippa Postumus. Les greniers brûlés sont imaginés. Le soin de Tibère pour les blessés vient de Velleius, un officier qui l'adorait.
 R:auguste|Il a exilé son dernier petit-fils et enrôlé des esclaves affranchis.
 R:germanicus|Première guerre, à vingt et un ans, à la tête d'anciens esclaves.
 R:tibere|Il mène dans les Balkans une guerre lente et prudente, que Rome trouve trop longue.
 @7d|M|lugdunum|lyon|En décembre|Le monde à l'envers
 [saturnales:C'est les Saturnales], et pendant sept jours tout est permis. On joue aux dés dans la rue. Les maîtres servent à table. On tire au sort un roi, et on doit lui obéir, même s'il ordonne de chanter tout nu.
-Cette année, c'est Philon qui a tiré la fève.
+Cette année, le sort est tombé sur Philon.
 — Je veux que Lucius me serve à boire, dit le roi.
 Lucius sert. Tout le quartier est là : la veuve, les bateliers, le médecin avec sa belle boîte. Le petit Lucius, cinq ans, a un bonnet qui lui tombe sur le nez. Cassia, deux ans, a gagné onze noix et refuse de les remettre en jeu.
 On s'offre des bougies et des petites figurines de terre. Les Faber en vendent deux cents : des souris, des chiens, des dieux un peu ratés.
@@ -98,7 +98,7 @@ R:philon|Roi des Saturnales. Lucius a dû lui servir à boire.
 R:prisca|Elle a entendu parler d'un homme enchaîné chez Taurus, qui parle tout seul de fromage.
 R:lucius|Il sait, maintenant. Il a dit : « On en parle demain. »
 R:cassia|Deux ans, onze noix. Elle refuse de les remettre en jeu.
-=8|Une année qui a l'air calme. Les moissons sont correctes. C'est l'année où les garçons s'en vont.
+=8|Une année qui a l'air calme. Les moissons sont correctes. Le soir, on entend de nouveau des gens chanter en rentrant des champs.
 @8a|P|frene|frene|À la fin de l'hiver|Le général Bellicus
 — Vingt-cinq ans, dit Cintugnatos.
 — Et au bout, je suis citoyen, dit Bellicus. Et mes enfants. Et leurs enfants.
@@ -124,7 +124,7 @@ Nertomara marche avec lui jusqu'à la rivière. C'est elle qui le fait traverser
 — Un homme de vingt-six ans, une cicatrice au menton, dit Bellicus. Il parle de fromage.
 Elle hoche la tête. Elle reprend la rame.
 Sur l'autre rive, il se retourne une fois. Il a l'air d'avoir dix ans. Puis le chemin tourne, et il n'y a plus que le chemin.
-V:Attesté : les auxiliaires gaulois, une vingtaine de milliers d'hommes au service de Rome, vingt-cinq ans de service environ et, à la sortie, la citoyenneté. À cette époque, elle n'était pas encore garantie à tous.
+V:Attesté : les auxiliaires gaulois, des milliers d'hommes au service de Rome, souvent pour vingt-cinq ans et plus. La citoyenneté à la sortie ne sera une vraie règle que quelques dizaines d'années plus tard. En l'an 8, c'est une promesse, pas un droit.
 R:bellicus|Engagé à seize ans dans l'armée romaine, sur le Rhin. Il emporte une cuillère de son grand-père et la description de son oncle.
 R:cintugnatos|Son fils aîné est parti à l'armée.
 R:matugenos|Il a passé une journée dans l'arbre pour empêcher son frère de partir. Il commande maintenant les moutons et le chien.
@@ -148,7 +148,7 @@ Le garçon lève la tête. Il a l'air vraiment surpris.
 Yosef est juste à côté. Il a les mains blanches de poussière et les pieds en sang.
 Il entend très bien la phrase. Il entend le mot. Il ne dit rien.
 Il pose simplement sa main sur la tête du garçon, comme on vérifie qu'une chose est là. Et ils rentrent.
-On ne sait plus rien de cet enfant pendant vingt ans.
+Après ce jour, les livres ne disent plus rien de lui pendant des années. Les livres.
 V:Selon l'Évangile de Luc, la seule histoire de Jésus adolescent dans toute la Bible. Attesté : le Temple d'Hérode et les foules de la Pâque. Le silence de Yosef est de nous. Luc précise que ses parents « ne comprirent pas ce qu'il leur disait ».
 R:jesus|Perdu trois jours à Jérusalem. Ses parents l'ont retrouvé au Temple, en train de questionner les savants.
 R:marie|Elle a cherché son fils pendant trois jours dans Jérusalem.
@@ -207,18 +207,6 @@ R:bellicus|Soldat à Vetera, sur le Rhin. Il a des chaussures à clous, sept com
 R:arminius|Prince germain et officier romain, homme de confiance de Varus. Il regarde beaucoup l'autre rive.
 R:varus|Gouverneur de Germanie. Il croit que les Germains s'habituent aux impôts.
 =9|Bonne nouvelle : la guerre des Balkans est finie. On prépare des fêtes à Rome. Les couronnes de laurier sont déjà coupées.
-@9a|D|rome|rome|Au début de l'année|Faites des enfants
-{auguste:Auguste} a fait mettre les hommes en deux groupes, sur le forum. À gauche, les mariés. À droite, les célibataires.
-Il regarde à droite. Il y en a beaucoup plus. Il est furieux.
-— Comment dois-je vous appeler ? Des hommes ? Vous n'en faites pas le travail. Des citoyens ? Vous laissez mourir la cité !
-Il y a une nouvelle loi, avec des récompenses pour [natalite:ceux qui ont trois enfants] et des punitions pour les autres. Un célibataire n'aura plus le droit d'hériter.
-Les deux consuls qui l'ont signée s'appellent Papius et Poppaeus. Ils sont tous les deux célibataires.
-Personne n'ose rire. C'est une journée difficile.
-
-Lui-même a soixante et onze ans. Il a eu une fille, il l'a exilée. Une petite-fille, exilée. Trois petits-fils : deux morts, un sur une île.
-Il rentre à pied, appuyé sur un bâton. Il a une nouvelle manie : il se parle. Il choisit ses phrases à l'avance, même pour parler à {livie:Livie}. Il les écrit pour ne pas en dire trop.
-V:Attesté : le discours aux célibataires (Dion Cassius), la loi Papia-Poppaea et ses deux auteurs célibataires. Et aussi le fait qu'Auguste préparait par écrit ses conversations importantes, même avec Livie (Suétone).
-R:auguste|Il a fait une loi pour forcer les Romains à se marier et à faire des enfants. Ses deux auteurs sont célibataires.
 @9b|W|changan|rome|En janvier|L'homme vertueux
 Le petit empereur est mort il y a trois ans. Il avait treize ans. On parle d'un vin épicé, offert pour la fête.
 On en a choisi un autre. Un bébé. Et cette année, {wangmang:Wang Mang} lui prend les mains, il pleure, de vraies larmes, et il explique que le Ciel lui ordonne de monter sur le trône à sa place.
@@ -236,6 +224,18 @@ Le vieux range son pinceau.
 — Une idée juste ? dit-il. Ça dépend. Combien de gens sont payés pour qu'elle échoue ?
 V:Attesté : le coup d'État, les larmes, la réforme des terres et l'interdiction de vendre des esclaves, avec la comparaison des enclos à bétail (Livre des Han). Certains y ont vu un socialiste avant l'heure, d'autres un hypocrite. Les historiens se disputent encore.
 R:wangmang|Il a pris le trône de Chine en pleurant. Il interdit la vente des terres et des esclaves.
+@9a|D|rome|rome|En été|Faites des enfants
+{auguste:Auguste} a fait mettre les hommes en deux groupes, sur le forum. À gauche, les mariés. À droite, les célibataires.
+Il regarde à droite. Il y en a beaucoup plus. Il est furieux.
+— Comment dois-je vous appeler ? Des hommes ? Vous n'en faites pas le travail. Des citoyens ? Vous laissez mourir la cité !
+Il y a une nouvelle loi, avec des récompenses pour [natalite:ceux qui ont trois enfants] et des punitions pour les autres. Un célibataire n'aura plus le droit d'hériter.
+Les deux consuls qui l'ont signée s'appellent Papius et Poppaeus. Ils sont tous les deux célibataires.
+Personne n'ose rire. C'est une journée difficile.
+
+Lui-même a soixante-dix ans. Il a eu une fille, il l'a exilée. Une petite-fille, exilée. Trois petits-fils : deux morts, un sur une île.
+Il rentre à pied, appuyé sur un bâton. Il a une nouvelle manie : il se parle. Il choisit ses phrases à l'avance, même pour parler à {livie:Livie}. Il les écrit pour ne pas en dire trop.
+V:Attesté : le discours aux célibataires (Dion Cassius), la loi Papia-Poppaea et ses deux auteurs célibataires. Et aussi le fait qu'Auguste préparait par écrit ses conversations importantes, même avec Livie (Suétone).
+R:auguste|Il a fait une loi pour forcer les Romains à se marier et à faire des enfants. Ses deux auteurs sont célibataires.
 @9c|P|teutoburg|foret|En septembre|La forêt
 Bellicus a dix-sept ans et il ne sent plus ses pieds.
 Depuis deux jours, le monde, c'est de la boue, des hêtres et de la pluie qui tombe de travers. Trois légions étirées sur quinze kilomètres. Des chariots, des femmes, des enfants, des mules. {varus:Varus} suit un raccourci que lui a indiqué {arminius:Arminius}. Une petite révolte à calmer en passant.
@@ -312,7 +312,7 @@ R:vitalis|Sa fille a trouvé l'homme de la tuilerie. Elle s'est tue, encore.
 R:taurina|À sept ans, elle a parlé à un homme enchaîné et compris que ses parents mentaient.
 R:severus|Onze ans. Il récite bien et adore qu'on l'applaudisse.
 R:vindulos|Un prisonnier de la terre rouge a demandé à une petite fille si elle aimait le fromage.
-=10|Dix ans ont passé. Aucun des enfants de l'an 1 n'est encore un enfant. Au Frêne, on attend une lettre de quelqu'un qui ne sait pas écrire.
+=10|Bellicus avait neuf ans, le jour où un scribe est venu compter les paillasses. Il en a dix-huit. Au Frêne, on attend une lettre de quelqu'un qui ne sait pas écrire.
 @10a|P|frene|frene|En janvier|Quelqu'un de l'armée
 La nouvelle est arrivée par le bac. *Trois légions. Tous morts.* Nertomara a posé sa rame. Elle est rentrée à pied, elle l'a dit d'un seul coup, debout dans la porte. C'est la seule façon.
 Litugena n'a pas crié. Elle s'est assise et elle a mis ses mains à plat sur la table. Elle les regarde depuis deux mois.
