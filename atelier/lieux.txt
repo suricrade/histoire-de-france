@@ -1,6 +1,7 @@
 lugdunum|Lugdunum|Lyon|4.820|45.760|1
-frene|Le Frêne|ferme au nord de Lyon (lieu inventé)|4.775|45.872|3
+frene|Le Frêne|ferme au nord de Lyon (lieu inventé)|4.858|45.884|3
 taureau|Villa des Taurus|domaine au nord de Lyon (lieu inventé)|4.722|45.905|3
+tuilerie|La tuilerie|derrière le bois des Taurus (lieu inventé)|4.765|45.893|9
 condate|Condate|sanctuaire des Trois Gaules, Lyon|4.829|45.772|3
 vienna|Vienna|Vienne|4.875|45.525|2
 augustodunum|Augustodunum|Autun|4.299|46.951|1

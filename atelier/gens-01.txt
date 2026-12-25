@@ -1,0 +1,21 @@
+carantos|Carantos|P|-58|6.1|Le grand-père|||divixta||frene
+divixta|Divixta|P|-53||La grand-mère|||carantos||frene
+cintugnatos|Cintugnatos|P|-31||Le chef de la ferme|carantos|divixta|litugena||frene
+litugena|Litugena|P|-28||Femme de Cintugnatos. Elle aide les bêtes et les gens à naître|||cintugnatos||frene
+vindulos|Vindulos|P|-19||Le petit frère de Cintugnatos, vendeur de fromages|carantos|divixta|nertomara|5.7|frene
+nertomara|Nertomara|P|-20||Fille du passeur, rameuse|||vindulos||frene
+bellicus|Bellicus|P|-9||Le fils aîné|cintugnatos|litugena|||frene;8.2:vetera;9.68:teutoburg;9.9:vetera
+matugenos|Matugenos|P|-2||Le deuxième fils|cintugnatos|litugena|||frene
+suadugena|Suadugena|P|3.2||La petite dernière|cintugnatos|litugena|||frene
+carantillos|Carantillos|P|6.1||Le fils de Vindulos et Nertomara|vindulos|nertomara|||frene
+lucius|Lucius Cassius Faber|M|-22||Bronzier, patron de l'atelier|||prisca||lugdunum
+prisca|Prisca|M|-20||Tient la boutique et les comptes|||lucius||lugdunum
+lucius2|Lucius le Jeune|M|2.05||Le fils des Faber|lucius|prisca|||lugdunum
+cassia|Cassia|M|5.3||La fille des Faber|lucius|prisca|||lugdunum
+philon|Philon|M|-36||Bronzier né à Éphèse|||||lugdunum
+taurus|Caius Julius Taurus|R|-36||Grand propriétaire, prêtre de l'autel|||vitalis||taureau
+vitalis|Julia Vitalis|R|-22||Femme de Taurus, maîtresse du domaine|||taurus||taureau
+severus|Caius Julius Severus|R|-3||Le fils des Taurus|taurus|vitalis|||taureau
+taurina|Julia Taurina|R|2.2||La fille des Taurus|taurus|vitalis|||taureau
+secunda|Secunda|R|-23||Esclave, nourrice de Taurina|||||taureau
+hilarus|Hilarus|R|-30||Esclave au service de Taurus|||||taureau

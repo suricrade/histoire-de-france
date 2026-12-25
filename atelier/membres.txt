@@ -1,5 +1,5 @@
-cintugnatos|Cintugnatos|P|-28|21.58|Paysan, chef de la ferme du Frêne|Tué à la bataille d'Autun|||litugena|Têtu et drôle. Son nom veut dire « premier-né ».|-28:frene;21.5:augustodunum
-litugena|Litugena|P|-24|37.9|Paysanne, sage-femme du hameau|Usée par l'âge, dans son lit|||cintugnatos|Elle a aidé à naître la moitié du hameau.|-24:frene
+cintugnatos|Cintugnatos|P|-31|21.58|Paysan, chef de la ferme du Frêne|Tué à la bataille d'Autun|||litugena|Têtu et drôle. Son nom veut dire « premier-né ».|-31:frene;21.5:augustodunum
+litugena|Litugena|P|-28|37.9|Paysanne, sage-femme du hameau|Usée par l'âge, dans son lit|||cintugnatos|Elle a aidé à naître la moitié du hameau.|-28:frene
 bellicus|Bellicus|P|-9|21.59|Fils aîné du Frêne|Tué à la bataille d'Autun, dans une armure de fer|cintugnatos|litugena||Le grand frère. Il veut voir le monde.|-9:frene;8:vetera;9.68:teutoburg;10:vetera;14.9:frene;21.5:augustodunum
 matugenos|Matugenos|P|-2|47.4|Paysan|Mort des coups reçus à la villa des Taurus|cintugnatos|litugena|aia|Il parle peu. Il compte tout.|-2:frene
 suadugena|Suadugena|P|3|64.95|La plus jeune fille du Frêne|Morte dans l'incendie de Lyon|cintugnatos|litugena||La petite dernière, partie travailler en ville à 18 ans.|3:frene;21.7:lugdunum
@@ -12,7 +12,7 @@ matugena|Matugena|P|56|~|Paysanne||cintusmus|banona||Personne ne raconte aussi m
 potita|Potita|P|52|94.2|Paysanne|Tumeur|||andecamulos|Elle rit fort et négocie mieux que tous les hommes du hameau.|52:lugdunum;74:frene
 cintugnatus|Cintugnatus|P|76|~|Paysan||andecamulos|potita||Il porte le nom de son arrière-arrière-grand-père, avec une fin en latin.|76:frene
 lucius|Lucius Cassius Faber|M|-22|35.5|Bronzier, fondateur de l'atelier|Poumons brûlés par la fumée des fours|||prisca|Fils d'un légionnaire installé à Lyon. Faber veut dire « forgeron ».|-22:lugdunum
-prisca|Prisca|M|-15|41.6|Tient la boutique et les comptes|Mort de chagrin et de maladie|||lucius|C'est elle qui sait lire les contrats.|-15:lugdunum
+prisca|Prisca|M|-20|41.6|Tient la boutique et les comptes|Mort de chagrin et de maladie|||lucius|C'est elle qui sait lire les contrats.|-20:lugdunum
 lucius2|Lucius le Jeune|M|2|64.95|Bronzier|Mort dans l'incendie de Lyon|lucius|prisca|fortunata|Prudent, bon artisan, mauvais menteur.|2:lugdunum
 cassia|Cassia|M|5|70.3|Marchande de lampes|Maladie|lucius|prisca||Jamais mariée, jamais regretté.|5:lugdunum
 marcus|Marcus Cassius|M|12|39.95|Apprenti orateur|Noyé dans le Rhône sur ordre de Caligula|lucius|prisca||Le rêveur. Il récitait Virgile en livrant les lampes.|12:lugdunum

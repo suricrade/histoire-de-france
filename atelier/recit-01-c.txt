@@ -1,0 +1,419 @@
+=7|La faim est passée comme elle est venue, sans s'excuser. On a planté tard, on a récolté peu, et on a rendu ce qu'on a pu. Dans les Balkans, la guerre avale des légions entières.
+@7a|P|frene|frene|Au printemps|Le bol, encore
+Carantillos a un an. Il marche déjà, ou plutôt il tombe vers l'avant sans jamais atterrir.
+Nertomara a repris sa rame deux jours par semaine. Elle demande à chaque passager. Toujours la même phrase : un homme de vingt-cinq ans, une cicatrice au menton, il parle beaucoup de fromage.
+Certains se taisent. Certains inventent, pour être gentils. Ce sont les pires.
+
+Le soir, elle remplit le bol.
+Au début, tout le monde trouvait ça beau. Puis triste. Maintenant, ça fait dix-neuf mois, et c'est devenu une chose de la maison, comme la poutre qui penche.
+Un voisin est venu parler à Cintugnatos. Il est veuf, il a deux bœufs. Il n'est pas mauvais.
+— Elle est jeune, dit-il. Elle est forte. Elle ne peut pas être la femme de personne.
+Cintugnatos transmet. Il fallait bien que quelqu'un le fasse.
+Nertomara l'écoute jusqu'au bout. Puis elle prend la grosse pierre, celle du mariage, celle qui ne comptait pas. Elle la lance par-dessus la barrière. On entend le voisin s'éloigner.
+— D'accord, dit Cintugnatos.
+
+La nuit, quand tout dort, c'est autre chose. [deuil:Il n'y a pas de rite pour un disparu.] On ne peut pas le brûler, on ne peut pas l'enterrer, on ne peut pas appeler son nom avec ceux des morts. Si on l'appelle et qu'il est vivant, on le tue un peu.
+Son corps à elle est vivant. Il a vingt-six ans. Il réclame. Elle en a honte, et puis elle n'a plus honte. Elle pense à la grange, à la lampe, à ses mains à lui. Elle se débrouille toute seule, sous la couverture, les dents serrées, en silence. Après, elle pleure ou elle dort, ça dépend.
+Litugena, de l'autre côté du feu, ne dort pas non plus. Elle ne dira jamais rien. Au matin, elle lui donne la croûte, la meilleure part.
+
+Au moment où elle retourne la cendre, Nertomara trouve le bol vide.
+Vide, et propre.
+Elle ne respire plus. Elle regarde la porte, le toit, le chien. Le chien regarde ailleurs avec énormément de dignité.
+Elle rit. Elle rit tellement que ça réveille tout le monde, et c'est affreux, et c'est la première fois, et Carantillos se met à rire aussi, parce qu'il croit que c'est un jeu.
+V:Inventé. On sait par les juristes romains que le conjoint d'un disparu ou d'un captif restait dans une situation floue pendant des années. Pour des paysans non citoyens, c'était la coutume, et elle n'a pas été écrite.
+R:nertomara|Elle refuse de se remarier. Elle interroge chaque passager du bac. Le bol, c'est le chien qui l'a vidé.
+R:carantillos|Un an. Il tombe vers l'avant sans jamais atterrir.
+@7b|R|taureau|villa|En juin|Une ligne dans le registre
+C'est Vitalis qui tient les comptes, maintenant. Taurus se trompe, Hilarus sourit trop, et elle s'ennuie.
+Elle aime les colonnes. Elle aime que ça tombe juste. Blé, porcs, laine, tuiles. Surtout les tuiles : la tuilerie rapporte plus que tout le reste réuni.
+Trop, d'ailleurs.
+Elle cherche les dépenses. L'argile est gratuite. Le bois est à eux. Il reste les hommes.
+*Vingt et un hommes.* Elle remonte les lignes. [prix:Un esclave solide vaut mille, deux mille sesterces.] Ceux-là ont été payés quatre cents. Pas de nom de vendeur. Pas de pays d'origine. Pas de garantie contre la fuite ou l'épilepsie, alors que la loi l'exige.
+À côté de l'un d'eux, une main a noté : « Gaulois. Vingt-quatre ans environ. Bon dos. Bavard. »
+La date : septembre, il y a deux ans.
+
+Elle reste longtemps sans bouger.
+Il y a eu un paysan, dans la cour. Un grand à moustache. *Mon frère a disparu sur la route. En septembre.* Elle était à la fenêtre. Elle regardait les poissons.
+Elle prend la tablette et elle va trouver son mari.
+Il est dans son bain. Il lit la ligne, elle le voit la lire. Elle voit le moment exact où il comprend. Il ferme les yeux une seconde, comme quelqu'un qui s'est coupé.
+— Hilarus aurait dû demander, dit-il.
+— Va le chercher, dit-elle. Cet homme. Aujourd'hui.
+
+Taurus sort de l'eau. Il se sèche lentement. Il parle bas, et bien, comme il parle au conseil.
+— Si je le libère, il parle. S'il parle, il y a un procès. S'il y a un procès, on inspecte. Il n'y en a pas un, il y en a combien ? On ne sait pas. Dix ? Je suis prêtre de l'autel. Severus a neuf ans, je veux qu'il soit chevalier. On vit de cette tuilerie.
+— C'est un homme libre.
+— C'était, dit Taurus. Je ne l'ai pas enlevé, moi. Je ne savais pas. Je suis volé, dans cette affaire.
+Il croit ce qu'il dit. C'est ça qui la glace.
+— Je vais dire à Hilarus de mieux les nourrir, ajoute-t-il.
+
+Elle pourrait crier. Elle pourrait prendre une voiture, aller au forum. Elle fait la liste de ce qui se passerait. La maison vendue. Les enfants. Son nom à elle dans la bouche des neuf invités.
+Elle retourne à sa table. Elle prend le bout plat de son stylet, celui qui sert à effacer la cire. Elle le pose sur la ligne.
+Elle ne l'efface pas.
+Elle ne dit rien non plus. Elle referme la tablette et la range tout au fond du coffre, sous la nappe d'Égypte.
+Au dîner, elle demande qu'on enlève les poissons du bassin. Elle ne supporte plus de les voir tourner.
+V:Attesté : les prix, la garantie obligatoire du vendeur d'esclaves, les cachots de domaines remplis d'hommes libres. Des rafles et des contrôles ont eu lieu ailleurs. En Gaule, personne n'a laissé d'aveu. Inventé : les Taurus.
+R:vitalis|Dans les comptes, elle a découvert qu'un homme libre était enchaîné à la tuilerie. Elle l'a dit à son mari. Puis elle s'est tue.
+R:taurus|Il sait que sa tuilerie emploie des hommes enlevés. Il a choisi de se taire, et de mieux les nourrir.
+R:hilarus|Il a acheté des hommes à bas prix, sans poser de questions, et l'a noté dans les comptes.
+R:vindulos|Quelque part, une tablette parle de lui : « Gaulois. Vingt-quatre ans environ. Bon dos. Bavard. »
+@7c|D|rome|rome|Au fil de l'année|Des esclaves pour la patrie
+Il manque des soldats. On n'avait plus connu ça depuis Hannibal.
+Les citoyens ne veulent plus y aller. Un homme de la bonne société a coupé les pouces de ses deux fils pour qu'ils ne puissent pas tenir une épée. {auguste:Auguste} l'a fait vendre comme esclave, avec tous ses biens.
+Alors on prend ce qu'il y a. L'État rachète des esclaves aux riches, les libère le matin et les enrôle l'après-midi. On leur donne des unités à part et des boucliers d'une autre forme, pour qu'on ne les confonde pas.
+C'est à la tête de ces hommes qu'on envoie {germanicus:Germanicus}. Vingt et un ans, le sourire, les cheveux. Sa première guerre.
+
+Il y a aussi un départ dont on parle moins. Le dernier petit-fils d'Auguste, Agrippa Postumus, dix-huit ans, est embarqué pour une île. On dit qu'il est violent, qu'il pêche toute la journée, qu'il est idiot. On dit surtout qu'il insultait {livie:Livie}.
+— Ça en fait combien ? demande la femme du cordonnier.
+— Combien de quoi ?
+— Combien de petits-fils.
+Le cordonnier compte sur ses doigts. Il arrive à zéro. Il regarde sa main.
+
+Et [armee:l'armée], elle, ne compte plus. Les Balkans, c'est une guerre de brouillard et de ravins. On assiège des nids d'aigle. Les femmes, là-haut, se jettent dans le feu avec leurs enfants plutôt que d'être prises. {tibere:Tibère} avance lentement. Il refuse les batailles. Il fait soigner les blessés dans sa propre litière. Il ne sera pas aimé pour ça : à Rome, on trouve qu'il traîne.
+V:Attesté : l'enrôlement d'esclaves affranchis, le père aux pouces coupés (Suétone), la première campagne de Germanicus, l'exil d'Agrippa Postumus, et les femmes qui se jettent dans les flammes (Dion Cassius). Le soin de Tibère pour les blessés vient de Velleius, un officier qui l'adorait.
+R:auguste|Il a exilé son dernier petit-fils et enrôlé des esclaves affranchis.
+R:germanicus|Première guerre, à vingt et un ans, à la tête d'anciens esclaves.
+R:tibere|Il mène dans les Balkans une guerre lente et prudente, que Rome trouve trop longue.
+@7d|M|lugdunum|lyon|En décembre|Le monde à l'envers
+[saturnales:C'est les Saturnales], et pendant sept jours tout est permis. On joue aux dés dans la rue. Les maîtres servent à table. On tire au sort un roi, et on doit lui obéir, même s'il ordonne de chanter tout nu.
+Cette année, c'est Philon qui a tiré la fève.
+— Je veux que Lucius me serve à boire, dit le roi.
+Lucius sert. Tout le quartier est là : la veuve, les bateliers, le médecin avec sa belle boîte. Le petit Lucius, cinq ans, a un bonnet qui lui tombe sur le nez. Cassia, deux ans, a gagné onze noix et refuse de les remettre en jeu.
+On s'offre des bougies et des petites figurines de terre. Les Faber en vendent deux cents : des souris, des chiens, des dieux un peu ratés.
+
+Sur un banc, au fond, il y a trois esclaves en congé. Ils viennent d'un domaine, au nord. Ils boivent comme des gens qui n'ont qu'une soirée.
+— Mieux vaut porter l'eau que la terre, dit l'un.
+— La terre ?
+— La rouge. Chez Taurus. Derrière le bois. Ceux-là, ils n'ont pas congé. Même aujourd'hui. On les entend, des fois, la nuit. Il y en a un qui parle tout seul.
+— De quoi ?
+— De fromage, dit l'homme. Il est devenu fou, le pauvre.
+Ils rient.
+
+Prisca a une cruche à la main. Elle ne la lâche pas. Elle la pose. Elle regarde Lucius, qui a entendu aussi. Il a son plateau, son tablier de serviteur, et sa bouche fait un drôle de pli.
+Autour d'eux, on crie que le roi a soif.
+— Demain, dit Lucius très bas. On en parle demain.
+Le lendemain, il y a le candélabre à finir. Le surlendemain, il neige.
+Ce n'est pas qu'ils décident de se taire. C'est que, chaque jour, ils décident d'attendre.
+V:Attesté : les Saturnales, les rôles renversés, le roi tiré au sort, les bougies et les figurines. La fête était fixée au 17 décembre, sur trois jours en théorie, sept en pratique. Attesté aussi, et c'est tout le sujet : des tas de gens savaient.
+R:philon|Roi des Saturnales. Lucius a dû lui servir à boire.
+R:prisca|Elle a entendu parler d'un homme enchaîné chez Taurus, qui parle tout seul de fromage.
+R:lucius|Il sait, maintenant. Il a dit : « On en parle demain. »
+R:cassia|Deux ans, onze noix. Elle refuse de les remettre en jeu.
+=8|Une année qui a l'air calme. Les moissons sont correctes. C'est l'année où les garçons s'en vont.
+@8a|P|frene|frene|À la fin de l'hiver|Le général Bellicus
+— Vingt-cinq ans, dit Cintugnatos.
+— Et au bout, je suis citoyen, dit Bellicus. Et mes enfants. Et leurs enfants.
+Il a seize ans, une ombre de moustache et la main de son grand-père sur le couteau.
+— Tu auras quarante et un ans.
+— Tu en as trente-huit, tu as une croix sur une tablette et un magistrat t'a demandé si ton frère était citoyen.
+Ça fait très mal, parce que c'est vrai, et parce que Bellicus ne l'a pas dit pour faire mal.
+
+Un [auxiliaire:recruteur] est passé au marché de Lugdunum. On cherche des Gaulois pour le Rhin. On mange tous les jours. On a des chaussures. On est payé en pièces entières.
+Litugena ne dit rien. Elle fait ce que font les mères quand il n'y a rien à dire : elle recoud. Le col, les manches, les genoux. Elle recoud des endroits qui ne sont pas décousus.
+Matugenos, neuf ans, a disparu depuis le matin. On le trouve dans l'arbre. Il a emmené des provisions. Il compte rester là jusqu'à ce que son frère renonce.
+— Descends, dit Bellicus.
+— Non.
+— Je te laisse le commandement des moutons.
+Un long silence dans les feuilles.
+— Et du chien ?
+— Et du chien.
+
+Divixta lui donne une cuillère. C'est l'une de la file. Elle ne dit pas laquelle.
+— Tu la ramènes, dit-elle.
+Nertomara marche avec lui jusqu'à la rivière. C'est elle qui le fait traverser. Au milieu, elle pose la rame, comme elle l'avait fait une fois.
+— Là où tu vas, dit-elle, il y a des soldats de partout. Des gens qui voyagent. Tu demanderas ?
+— Un homme de vingt-six ans, une cicatrice au menton, dit Bellicus. Il parle de fromage.
+Elle hoche la tête. Elle reprend la rame.
+Sur l'autre rive, il se retourne une fois. Il a l'air d'avoir dix ans. Puis le chemin tourne, et il n'y a plus que le chemin.
+V:Attesté : les auxiliaires gaulois, une vingtaine de milliers d'hommes au service de Rome, vingt-cinq ans de service environ et, à la sortie, la citoyenneté. À cette époque, elle n'était pas encore garantie à tous.
+R:bellicus|Engagé à seize ans dans l'armée romaine, sur le Rhin. Il emporte une cuillère de son grand-père et la description de son oncle.
+R:cintugnatos|Son fils aîné est parti à l'armée.
+R:matugenos|Il a passé une journée dans l'arbre pour empêcher son frère de partir. Il commande maintenant les moutons et le chien.
+@8b|W|jerusalem|nazareth|À Pâque|Trois jours
+Ils sont montés à Jérusalem pour la fête, comme chaque année. Quatre jours de marche, à plusieurs familles, avec des ânes, des chants et des ampoules.
+Le garçon a douze ans, treize peut-être. Il n'a presque pas parlé en route.
+Quand la ville apparaît, on se tait. [temple:Le Temple] est là-haut, blanc et or, si brillant au soleil qu'on doit détourner les yeux. On dit qu'il y a cent mille personnes de plus dans les rues. Ça sent l'agneau grillé, l'encens et le sang.
+
+Au retour, le premier soir, Maryam fait le tour du campement.
+— Il est avec toi ?
+— Je croyais qu'il était avec toi, dit Yosef.
+Il n'est avec personne.
+Ils refont la route en courant. Pendant trois jours, ils cherchent dans une ville pleine de soldats, où l'on perd un enfant comme on perd une pièce. Maryam ne dort pas. Elle regarde les visages des hommes. Elle pense à des choses qu'aucune mère ne devrait savoir.
+
+Le troisième jour, ils le trouvent sous les colonnes du Temple. Il est assis par terre, au milieu des vieux maîtres, des barbes blanches, des gens qui ont passé soixante ans sur le même livre.
+{jesus:Yeshoua} pose des questions. Et les vieux ne rient pas. Il y en a un qui prend des notes.
+— Pourquoi tu nous as fait ça ? crie Maryam. Ton père et moi, on te cherchait, on était morts de peur !
+Le garçon lève la tête. Il a l'air vraiment surpris.
+— Pourquoi vous me cherchiez ? Vous ne saviez pas que je dois être chez mon Père ?
+
+Yosef est juste à côté. Il a les mains blanches de poussière et les pieds en sang.
+Il entend très bien la phrase. Il entend le mot. Il ne dit rien.
+Il pose simplement sa main sur la tête du garçon, comme on vérifie qu'une chose est là. Et ils rentrent.
+On ne sait plus rien de cet enfant pendant vingt ans.
+V:Selon l'Évangile de Luc, la seule histoire de Jésus adolescent dans toute la Bible. Attesté : le Temple d'Hérode et les foules de la Pâque. Le silence de Yosef est de nous. Luc précise que ses parents « ne comprirent pas ce qu'il leur disait ».
+R:jesus|Perdu trois jours à Jérusalem. Ses parents l'ont retrouvé au Temple, en train de questionner les savants.
+R:marie|Elle a cherché son fils pendant trois jours dans Jérusalem.
+@8c|M|lugdunum|atelier|En automne|L'art d'aimer
+Prisca a un livre. Un vrai, un rouleau, acheté d'occasion à un marin, avec une tache de vin au chant deux. C'est la chose la plus drôle qu'elle ait jamais lue.
+C'est [ovide:un manuel]. *L'Art d'aimer*. Où rencontrer des filles : au théâtre, aux courses, serrez-vous. Que faire si une poussière tombe sur sa robe : l'enlever. Et s'il n'y a pas de poussière ? L'enlever quand même.
+Le soir, elle le lit à voix haute. Lucius fait semblant de limer. Philon corrige la prononciation des mots grecs.
+
+— Attends, attends, dit-elle. « Je déteste les étreintes où l'un et l'autre ne se donnent pas entièrement. »
+— Il dit ça ?
+— Il dit qu'il veut entendre la femme. Il dit que ça doit être pour les deux. Pareil. En même temps.
+Lucius a arrêté de limer.
+— C'est un poète connu ? demande-t-il.
+— Le plus connu.
+— Il a du mérite, dit Lucius. Lis encore.
+
+Une semaine après, un marchand raconte ça au comptoir, entre deux olives. {ovide:Ovide}. Chassé. L'empereur l'a envoyé au bout du monde, sur la mer Noire, chez des gens qui boivent leur vin gelé, en morceaux. À vie.
+— Pourquoi ?
+— Un poème, et une erreur, dit le marchand. Le poème, c'est celui sur l'amour. L'erreur, il refuse de dire ce que c'est. Il aurait vu quelque chose.
+Il baisse la voix. Juste avant, l'empereur a aussi chassé sa petite-fille, Julia, comme il avait chassé la mère. Même faute. Même prénom.
+On a retiré les livres d'Ovide des bibliothèques.
+
+Prisca remonte. Elle regarde le rouleau. Lucius pense à la forge, juste en dessous, à la commande de Taurus, à l'homme qui parle de fromage, à toutes les choses qu'il vaut mieux ne pas avoir chez soi.
+— On devrait le brûler, dit-il.
+— Non.
+— Prisca.
+— On se tait déjà assez dans cette maison, dit-elle.
+Ça tombe entre eux comme un moule qui casse. C'est la première fois qu'ils en parlent, et ils n'en ont pas parlé.
+Elle glisse le rouleau dans le coffre, sous les draps. Cette nuit-là, ils dorment dos à dos.
+V:Attesté : l'exil d'Ovide à la fin de l'an 8, « un poème et une erreur » (ce sont ses mots), la citation sur le plaisir partagé (Art d'aimer, livre II), l'exil de Julia la petite-fille la même année. Le secret de l'erreur n'a jamais été percé.
+R:prisca|Elle cache chez elle un livre interdit d'Ovide. Elle a dit à Lucius : « On se tait déjà assez dans cette maison. »
+R:ovide|Le poète le plus célèbre de Rome a été exilé au bord de la mer Noire, pour « un poème et une erreur ».
+R:auguste|Il a exilé sa petite-fille Julia et le poète Ovide.
+@8d|P|vetera|foret|En novembre|Des chaussures
+Bellicus a des chaussures. Avec des clous dessous. Quatre-vingt-dix clous. Il les a comptés, comme aurait fait Matugenos.
+Il est à Vetera, sur le Rhin. Un camp grand comme une ville, tout en bois et en lignes droites. En face, de l'autre côté de l'eau grise, il y a des arbres. Jusqu'où ? Personne ne sait. Ça s'appelle la Germanie.
+On se lève avant le jour. On marche trente kilomètres avec trente kilos. On plante des pieux, on creuse un fossé, on dort dedans, on rebouche le fossé. On recommence.
+
+Ils sont huit par tente, et huit, c'est [contubernium:une famille]. Il y a Dannos, un gars de Vienna qui joue tout ce qu'il a et tout ce qu'il n'a pas. Il doit déjà onze pièces à Bellicus. Il y a un grand Trévire qui prie en se brossant les dents. Il y a un petit qui pleure la nuit, et on fait semblant de tousser pour couvrir.
+On parle des filles des baraques, derrière le camp. Dannos y va. Bellicus dit qu'il a mal au ventre. Personne ne se moque. Enfin, si, mais gentiment.
+
+Le gouverneur s'appelle {varus:Varus}. Il est arrivé avec une réputation : on dit qu'il est entré pauvre dans une province riche, la Syrie, et qu'il est ressorti riche d'une province pauvre.
+Il traite les Germains comme des gens qui auraient toujours payé des impôts. Il rend la justice sous les arbres. Les chefs s'inclinent. Il trouve qu'ils apprennent vite.
+À côté de lui, il y a toujours le même homme. Vingt-cinq ans, un visage intelligent, la bague d'or des chevaliers. Un Germain, prince des Chérusques, citoyen romain, qui parle latin mieux que Bellicus ne le parlera jamais.
+Il s'appelle {arminius:Arminius}.
+Un soir, il passe près des tentes et s'arrête. Il regarde le petit Gaulois qui graisse ses chaussures.
+— Tu viens d'où ? demande-t-il.
+— D'une ferme, dit Bellicus. Il y a un frêne.
+— Et maintenant, c'est à qui ?
+Bellicus hésite. Il pense au champ long.
+— C'est compliqué, dit-il.
+Arminius a un petit sourire. Il regarde l'autre rive, les arbres, tout ce noir.
+— Oui, dit-il. Chez moi aussi.
+V:Attesté : la réputation de Varus en Syrie (la formule est de Velleius), Arminius officier et chevalier romain, admis à sa table. Les huit hommes par tente et les chaussures cloutées aussi. La rencontre avec Bellicus est inventée.
+R:bellicus|Soldat à Vetera, sur le Rhin. Il a des chaussures à clous, sept compagnons de tente, et il a parlé à Arminius.
+R:arminius|Prince germain et officier romain, homme de confiance de Varus. Il regarde beaucoup l'autre rive.
+R:varus|Gouverneur de Germanie. Il croit que les Germains s'habituent aux impôts.
+=9|Bonne nouvelle : la guerre des Balkans est finie. On prépare des fêtes à Rome. Les couronnes de laurier sont déjà coupées.
+@9a|D|rome|rome|Au début de l'année|Faites des enfants
+{auguste:Auguste} a fait mettre les hommes en deux groupes, sur le forum. À gauche, les mariés. À droite, les célibataires.
+Il regarde à droite. Il y en a beaucoup plus. Il est furieux.
+— Comment dois-je vous appeler ? Des hommes ? Vous n'en faites pas le travail. Des citoyens ? Vous laissez mourir la cité !
+Il y a une nouvelle loi, avec des récompenses pour [natalite:ceux qui ont trois enfants] et des punitions pour les autres. Un célibataire n'aura plus le droit d'hériter.
+Les deux consuls qui l'ont signée s'appellent Papius et Poppaeus. Ils sont tous les deux célibataires.
+Personne n'ose rire. C'est une journée difficile.
+
+Lui-même a soixante et onze ans. Il a eu une fille, il l'a exilée. Une petite-fille, exilée. Trois petits-fils : deux morts, un sur une île.
+Il rentre à pied, appuyé sur un bâton. Il a une nouvelle manie : il se parle. Il choisit ses phrases à l'avance, même pour parler à {livie:Livie}. Il les écrit pour ne pas en dire trop.
+V:Attesté : le discours aux célibataires (Dion Cassius), la loi Papia-Poppaea et ses deux auteurs célibataires. Et aussi le fait qu'Auguste préparait par écrit ses conversations importantes, même avec Livie (Suétone).
+R:auguste|Il a fait une loi pour forcer les Romains à se marier et à faire des enfants. Ses deux auteurs sont célibataires.
+@9b|W|changan|rome|En janvier|L'homme vertueux
+Le petit empereur est mort il y a trois ans. Il avait treize ans. On parle d'un vin épicé, offert pour la fête.
+On en a choisi un autre. Un bébé. Et cette année, {wangmang:Wang Mang} lui prend les mains, il pleure, de vraies larmes, et il explique que le Ciel lui ordonne de monter sur le trône à sa place.
+Le vieux fonctionnaire aux bambous baisse la tête avec les autres.
+— Je vous l'avais dit, murmure-t-il. Effrayant.
+
+Mais ce qui arrive ensuite, personne ne l'avait prévu. Wang Mang fait ce qu'il a promis.
+Il dit que les riches ont pris toutes les terres, et que les pauvres n'ont plus de quoi planter une épingle. Alors il décrète que [wang:toute la terre appartient à l'Empire]. Personne ne peut plus en vendre. Ceux qui en ont trop doivent en donner.
+Il dit aussi qu'on vend des hommes au marché, dans des enclos, comme des bœufs et des chevaux. Que c'est contraire au Ciel. Il interdit la vente des esclaves.
+Quelqu'un l'a écrit. En l'an 9. À l'autre bout du monde.
+
+Les paysans applaudissent. Puis on attend de voir qui va appliquer la loi. Ce sont les fonctionnaires. Et les fonctionnaires sont les fils des propriétaires.
+— Combien de temps ça tiendra ? demande un jeune scribe.
+Le vieux range son pinceau.
+— Une idée juste ? dit-il. Ça dépend. Combien de gens sont payés pour qu'elle échoue ?
+V:Attesté : le coup d'État, les larmes, la réforme des terres et l'interdiction de vendre des esclaves, avec la comparaison des enclos à bétail (Livre des Han). Certains y ont vu un socialiste avant l'heure, d'autres un hypocrite. Les historiens se disputent encore.
+R:wangmang|Il a pris le trône de Chine en pleurant. Il interdit la vente des terres et des esclaves.
+@9c|P|teutoburg|foret|En septembre|La forêt
+Bellicus a dix-sept ans et il ne sent plus ses pieds.
+Depuis deux jours, le monde, c'est de la boue, des hêtres et de la pluie qui tombe de travers. Trois légions étirées sur quinze kilomètres. Des chariots, des femmes, des enfants, des mules. {varus:Varus} suit un raccourci que lui a indiqué {arminius:Arminius}. Une petite révolte à calmer en passant.
+Un vieux chef germain est venu le prévenir, avant-hier soir, devant tout le monde. *Arrête-le. Arrête-nous tous. Il va te trahir.* Varus a trouvé que c'était de la jalousie.
+Ce matin, Arminius est parti devant, chercher des renforts. Il a fait un petit signe de la main.
+
+Bellicus entend d'abord un bruit de grêle. Puis l'homme devant lui s'assoit, un javelot dans la gorge.
+Ça vient d'en haut, des deux côtés. On ne voit personne. On entend chanter dans les boucliers, un son grave qui monte. Les boucliers trempés pèsent le double, les cordes des arcs sont molles. Une mule hurle, renverse son chariot, bloque le chemin, et derrière, ça pousse.
+Ça dure trois jours.
+
+Le premier soir, ils construisent un camp. Le deuxième, un demi-camp. Le troisième, plus rien.
+Ils étaient huit dans la tente. Le petit qui pleurait est mort le premier, sans un bruit. Le grand Trévire est mort en priant. Il reste Dannos.
+À gauche, un marécage. À droite, une colline avec un mur de terre caché sous les branches, et des lances qui dépassent. Quelqu'un crie que Varus s'est jeté sur son épée. Alors des officiers font pareil, et ceux qui restent comprennent.
+
+— Je te dois combien ? crie Dannos.
+— Quarante et une !
+— Je te les rends là-bas !
+Une hache tombe. Bellicus lève la main. Deux doigts partent, il ne sent rien, il voit juste qu'ils ne sont plus là. Dannos, lui, a pris la suite du coup.
+Bellicus se laisse tomber. Dannos est sur lui, chaud, lourd. Il ferme les yeux et respire par petits coups, par le nez.
+
+Des pieds passent. On achève les blessés, méthodiquement, comme on finit un champ. On rit. Une pointe s'enfonce dans le corps de Dannos, le traverse, s'arrête contre la hanche de Bellicus. Elle ressort.
+Il ne crie pas. De toute sa vie, il ne fera rien de plus difficile.
+La nuit tombe. Derrière lui, dans les clairières, on cloue des têtes aux arbres. Les officiers pris vivants sont emmenés vers [autels:les autels]. Il les entend longtemps.
+
+Il rampe. Il ne sait pas où. Il fait un noir de four. Quelque part, il y a de l'eau, il l'entend. Une voix de femme lui revient, une rame posée au milieu d'une rivière. *Si tu te perds, tu regardes où il y a la rivière. Et tu descends.* Elle ne l'avait pas dit à lui. Elle l'avait raconté, un soir, à Litugena, en croyant qu'il dormait.
+Il descend.
+Le troisième jour, il voit un cerf blanc sur l'autre bord. Il le suit. Plus tard, il dira qu'il avait la fièvre.
+Le sixième jour, une sentinelle du Rhin manque de tuer une chose couverte de boue, une cuillère de bois serrée dans la main valide, qui répète un seul mot en gaulois. Le mot, c'est *frêne*.
+V:Attesté : la trahison d'Arminius, l'avertissement du chef Ségeste, trois jours de massacre, trois légions détruites, quinze à vingt mille morts, le suicide de Varus, les têtes clouées aux arbres et les sacrifices d'officiers (Tacite, Velleius, Dion Cassius). Le mur de terre a été retrouvé à Kalkriese. Les numéros des trois légions, 17, 18 et 19, n'ont plus jamais servi.
+R:bellicus|Rescapé du massacre de Teutoburg. Il a perdu deux doigts et tous ses compagnons de tente.
+R:arminius|Il a trahi Varus et détruit trois légions en trois jours.
+R:varus|Trompé par Arminius, il s'est tué sur son épée dans la forêt de Teutoburg.
+@9d|D|rome|rome|En octobre|Rends-moi mes légions
+Les couronnes de laurier étaient prêtes. Cinq jours après l'annonce de la victoire dans les Balkans, un cavalier entre dans Rome. Il n'a pas dormi.
+{auguste:Auguste} écoute. Il se lève. Il marche jusqu'à la porte et il se cogne la tête contre le bois. Une fois. Deux fois.
+— Varus ! Rends-moi mes légions !
+
+Il ne se rase plus. Il ne se coupe plus les cheveux, pendant des mois. On l'entend la nuit. Le maître du monde, soixante et onze ans, en chemise, qui réclame trois légions à un mort.
+La ville a peur. On imagine les Germains sur les routes. On double les patrouilles. On renvoie de la garde impériale tous les Germains et tous les Gaulois, même ceux qui sont là depuis vingt ans. On ne sait plus qui est quoi.
+Un cadeau arrive par la poste. Arminius a envoyé la tête de {varus:Varus} à un autre roi germain, pour le convaincre de se joindre à lui. Le roi l'a gardée une nuit, puis il l'a fait porter à Rome.
+Auguste la fait enterrer dans le tombeau de famille. C'était le mari d'une petite-nièce.
+
+{tibere:Tibère} repart pour le Rhin. Il n'a pas eu le temps de défaire ses bagages.
+Au même moment, à trois mille kilomètres, dans un village de Galilée, un marchand de poisson raconte la nouvelle. Un général romain, trois légions, une forêt.
+— Il s'appelait comment ? demande un garçon de treize ou quatorze ans, sans lever les yeux de sa planche.
+— Varus, dit le marchand.
+Yosef pose son marteau. Il regarde son fils. Il se souvient d'un soir, d'une lampe, d'une flamme trop droite.
+Yeshoua souffle sur les copeaux.
+— Et les soldats ? demande-t-il. Ils avaient des mères ?
+V:Attesté : le cri d'Auguste, la tête contre la porte et la barbe (Suétone), la tête de Varus envoyée au roi Marobod, puis à Rome (Velleius), les Gaulois renvoyés de la garde (Dion Cassius). Le Varus de Teutoburg est bien celui des deux mille croix de Judée. La scène de Nazareth est inventée.
+R:auguste|Détruit par la nouvelle de Teutoburg. Il se cogne la tête aux portes en réclamant ses légions.
+R:tibere|Il a gagné la guerre des Balkans, et repart aussitôt garder le Rhin.
+R:jesus|À la mort de Varus, il a demandé si les soldats avaient des mères.
+@9e|R|taureau|villa|En novembre|Plus romains que les Romains
+Taurus a fait raser les moustaches de tout le personnel. Même du jardinier, qui l'avait depuis quarante ans.
+— Ils ont renvoyé les Gaulois de la garde, dit-il. Tu comprends ce que ça veut dire ? Ils nous regardent.
+Il a commandé un buste d'Auguste. Il a commandé un temple. Un petit, mais du marbre. Il a fait savoir au gouverneur qu'il offrait cent chevaux à l'armée du Rhin. Il n'a pas cent chevaux.
+Vitalis tient les comptes. Elle ne dit rien. Elle ne dit plus grand-chose depuis deux ans.
+
+Severus, onze ans, a un [ecole:professeur grec]. Il récite. Il a une jolie voix. Il aime qu'on l'applaudisse, alors on l'applaudit.
+Taurina, sept ans, n'est pas là. Elle n'est jamais là. On la trouve aux écuries, avec les vieux palefreniers, en train d'apprendre des chansons en gaulois. Son père lui a interdit. Alors elle a appris à chanter tout bas.
+Secunda la ramène par la main. Le garçon de Secunda travaille aux cuisines, maintenant. Lui et Taurina ont le même âge. Ils ont bu le même lait. Elle a bu en premier.
+
+— Maman, dit la petite. Les hommes de la terre rouge, pourquoi ils ont du fer au cou ?
+Vitalis pose son stylet.
+— Qui t'a emmenée là-bas ?
+— Personne. J'ai suivi les charrettes. Il y en a un qui m'a parlé. Il m'a demandé si j'aimais le fromage.
+Il n'y a plus un bruit dans la pièce. Même Severus s'est arrêté au milieu d'un vers.
+— C'est un voleur, dit Taurus. Tous. Des voleurs et des assassins. Tu n'y retournes jamais.
+Taurina regarde son père. Puis sa mère. Elle a sept ans. Elle vient de comprendre que les grandes personnes peuvent mentir toutes les deux en même temps, l'une en parlant, l'autre en se taisant.
+V:Plausible : la peur des notables gaulois après l'an 9, et leurs cadeaux à l'armée. Les entraves et colliers de fer sont retrouvés dans des domaines gallo-romains. Certains colliers romains, plus tardifs, portent une phrase : « Je me suis enfui, ramène-moi. »
+R:taurus|Par peur d'être soupçonné, il veut paraître plus romain que les Romains. Il a promis cent chevaux qu'il n'a pas.
+R:vitalis|Sa fille a trouvé l'homme de la tuilerie. Elle s'est tue, encore.
+R:taurina|À sept ans, elle a parlé à un homme enchaîné et compris que ses parents mentaient.
+R:severus|Onze ans. Il récite bien et adore qu'on l'applaudisse.
+R:vindulos|Un prisonnier de la terre rouge a demandé à une petite fille si elle aimait le fromage.
+=10|Dix ans ont passé. Aucun des enfants de l'an 1 n'est encore un enfant. Au Frêne, on attend une lettre de quelqu'un qui ne sait pas écrire.
+@10a|P|frene|frene|En janvier|Quelqu'un de l'armée
+La nouvelle est arrivée par le bac. *Trois légions. Tous morts.* Nertomara a posé sa rame. Elle est rentrée à pied, elle l'a dit d'un seul coup, debout dans la porte. C'est la seule façon.
+Litugena n'a pas crié. Elle s'est assise et elle a mis ses mains à plat sur la table. Elle les regarde depuis deux mois.
+Il y a maintenant deux bols dans la cendre.
+
+Et puis, un matin de gel, un inconnu monte le chemin. Un soldat, avec une béquille. Le chien aboie. Tout le monde sort.
+— Je cherche une ferme, dit l'homme. Il y a un frêne.
+Il lève la tête. Il voit l'arbre. Il se met à rire comme on tousse.
+— Il ne disait que ça. Pendant une semaine. On croyait que c'était un nom de femme.
+Litugena a traversé la cour. Elle le tient par le manteau, à deux mains.
+— Vivant, dit l'homme très vite. Il est vivant. Il est à Vetera. Il lui manque deux doigts, et il ne parle pas beaucoup. Mais il est vivant.
+
+Il y a un moment où personne ne sait où se mettre. Cintugnatos serre le poteau de la barrière. Matugenos, onze ans, court autour de l'arbre, sans raison, à toute vitesse. Divixta va chercher la bière, parce qu'il faut bien que quelqu'un soit normal.
+Le soldat reste trois jours. Il mange énormément. Il raconte ce qu'il peut, et on entend bien ce qu'il saute.
+Le dernier soir, Litugena prend l'un des deux bols et elle le retourne sur l'étagère.
+Elle n'ose pas regarder Nertomara.
+C'est Nertomara qui la prend dans ses bras. Elle la serre fort, avec ses épaules de rameuse. Elle est heureuse, elle est vraiment heureuse pour elle.
+Puis elle va s'accroupir devant le feu, toute seule, et elle remplit l'autre.
+V:Inventé. Attesté : il y eut une poignée de survivants, et certains prisonniers furent rachetés des dizaines d'années plus tard. Une pierre tombale trouvée à Xanten porte le nom d'un centurion, Marcus Caelius, « tombé dans la guerre de Varus ». Le tombeau est vide : son frère y a fait graver qu'on pourrait y mettre ses os, si on les retrouvait.
+R:bellicus|Vivant, à Vetera. Sa famille l'a cru mort pendant deux mois.
+R:litugena|Elle a appris que son fils était vivant. Elle a retourné le bol.
+R:nertomara|Heureuse pour Litugena. Elle continue de remplir son bol, seule.
+R:matugenos|Onze ans. Il a couru autour de l'arbre quand il a su que son frère vivait.
+@10b|D|rome|rome|Le 16 janvier|La Concorde
+{tibere:Tibère} inaugure un temple. Il l'a payé avec l'argent de ses guerres. Il l'a consacré à la Concorde, la déesse des gens qui s'entendent bien.
+Toute la famille est là. {auguste:Auguste}, qui a fini par se raser. {livie:Livie}, droite comme une épée. {germanicus:Germanicus}, et sa femme Agrippine, qui a déjà [agrippine:deux garçons] et un regard de général.
+Tout le monde sourit pour les sculpteurs. Il manque une Julia. Il manque l'autre Julia. Il manque trois petits-fils. Dans le discours, on parle beaucoup d'union.
+
+Auguste cherche quelque chose à dire à Tibère. Il l'a insulté dans son dos pendant vingt ans. « Pauvre peuple romain, broyé par des mâchoires aussi lentes. » C'est de lui.
+Mais depuis Teutoburg, il lui écrit presque chaque jour. *Porte-toi bien. Si tu tombes malade, ta mère et moi en mourrons, et le peuple romain sera en danger.*
+Il s'approche. Il lui tapote le bras, maladroitement.
+— Tu as maigri, dit-il.
+Tibère a cinquante ans. Il attend une phrase de cet homme depuis qu'il en a neuf.
+— Un peu, dit-il.
+C'est tout. Mais ce soir-là, Livie remarque que son fils a mangé.
+V:Attesté : l'inauguration du temple de la Concorde le 16 janvier de l'an 10, la plaisanterie sur les mâchoires et les lettres inquiètes d'Auguste (Suétone). Le petit échange est inventé.
+R:tibere|Il a inauguré un temple à la Concorde. Auguste lui a dit qu'il avait maigri.
+R:auguste|Vieilli, il écrit presque chaque jour à Tibère, qu'il a longtemps méprisé.
+@10c|M|lugdunum|atelier|Au printemps|Dans le sac de ferraille
+Une fois par mois, un colporteur passe vendre du vieux métal. Lucius le fond. Des poignées cassées, des clous, des morceaux de statue, un œil, une fois.
+Il a renversé le sac sur l'établi. Le petit Lucius, huit ans, trie : le jaune, le rouge, le vert. Il est fier, il a un tablier à sa taille.
+— Papa. Celle-là, elle est à nous.
+— Montre.
+— Il y a le marteau.
+
+C'est une feuille de frêne. Sous la feuille, une petite vague. L'épingle est tordue, comme si on l'avait arrachée.
+Philon s'est arrêté de limer. Prisca descend l'escalier, Cassia sur la hanche, et elle voit leurs visages avant de voir la main.
+Lucius retourne le bronze. Le petit marteau est là, net. Il se souvient du bruit. *Tac.*
+— Où as-tu eu ça ? demande Philon au colporteur, très calmement.
+— Un lot. Le régisseur d'un domaine. Un type toujours souriant, avec des clés. Il vend ce que les hommes ont sur eux en arrivant.
+
+L'homme est parti. Il fait nuit. On n'a pas allumé la lampe au couple enlacé, on a allumé l'autre, la moche.
+La broche est au milieu de la table. Ils sont trois autour. Le candélabre de Taurus a payé cette table. Il a payé le toit. Il a payé le grec du petit, qui ira à l'école en ville, comme un fils de quelqu'un.
+— On sait depuis trois ans, dit Prisca.
+— On ne savait pas, dit Lucius. On avait entendu.
+— On sait depuis trois ans.
+— Si je parle, il me ruine. Et personne ne me croira. Un bronzier contre un prêtre de l'autel. Et l'autre sera mort avant le procès, tu le sais très bien, ils le feront disparaître, on l'aura tué !
+C'est vrai. Tout ce qu'il dit est vrai. C'est ça qui est insupportable.
+
+Philon n'a rien dit. Il tourne la broche entre ses doigts. Il a quarante-cinq ans, et trente ans plus tôt, sur un quai, quelqu'un l'avait vu passer avec une corde au cou. Une femme. Elle avait un panier de figues. Elle avait ouvert la bouche comme pour parler, et puis elle avait regardé ses figues.
+Il n'a jamais oublié son visage. Il a oublié celui du marchand.
+— Moi, dit-il, je n'ai pas de clients.
+Il pose la broche. Il se lève et prend son manteau.
+Lucius se met devant la porte. Ils se regardent. Un long moment.
+Puis Lucius tend la main, et il lui donne la clé.
+V:Inventé. Mais pose-toi la question à leur place : ce que la loi permet, ce qu'on risque, ce qu'on sait sans vouloir le savoir. Il existait des recours. Un affranchi pouvait témoigner, contre un notable c'était se mettre en danger.
+R:lucius|Il a retrouvé dans un sac de ferraille la broche de Vindulos. Il a eu peur. Puis il a donné la clé à Philon.
+R:prisca|Elle a dit : « On sait depuis trois ans. »
+R:philon|Il est parti dans la nuit, avec la clé et la broche. Lui n'a pas de clients à perdre.
+R:lucius2|Huit ans. C'est lui qui a reconnu le marteau.
+@10d|P|tuilerie|tuilerie|La même nuit|La terre rouge
+Il s'appelle Quatorze.
+Ici, on a un numéro, un collier et une place dans la rangée. [tuile:On creuse l'argile le matin, on la piétine à midi, on moule l'après-midi], deux cent vingt tuiles par homme. Le soir, on descend une échelle dans une cave longue avec des fenêtres étroites, trop hautes pour les mains. On remonte l'échelle. On entend la clé.
+Des vingt et un du début, il en reste douze.
+
+Au début, il criait. *Je suis libre ! Je m'appelle Vindulos ! Je suis du Frêne !*
+— Ils disent tous ça, avait répondu l'homme aux clés, en souriant.
+Il a couru, une fois. On l'a rattrapé avant la rivière. On lui a mis un fer rouge sur le front, trois lettres. Il ne sait pas lire. Il a demandé au voisin.
+— Ça dit que tu t'es sauvé, dit le voisin.
+Alors il a parlé. Pour ne pas oublier les mots. Il parle de l'herbe, des vaches, du sel qu'on met avec les doigts. Les autres le croyaient fou. Et puis, un soir, il n'a rien dit, il était malade, et une voix dans le noir a demandé :
+— Et le fromage ? Il en est où ?
+
+Une petite fille est venue, l'automne dernier. Elle avait une robe propre et elle parlait gaulois. Il lui a demandé si elle aimait le fromage. Elle a dit oui. C'est la seule personne à qui il ait fait sourire en cinq ans.
+Il a vingt-huit ans. Il a fait le calcul. Son enfant doit en avoir quatre. Il ne sait pas si c'est un garçon ou une fille. Il lui parle quand même.
+
+Ce soir, il est resté dehors plus tard que les autres, pour étayer la fosse. L'orage a fait tomber un grand chêne au bord du trou. Il monte sur la terre, avec sa chaîne. Il regarde par où, d'habitude, il y avait le chêne.
+La lune est grosse.
+Il y a la pente. Il y a le bois. Il y a un bout de rivière, comme une lame. Et derrière la rivière, sur la colline d'en face, tout petit, tout noir contre le ciel, il y a un arbre.
+Un seul arbre, immense, et dessous, un point orange. Un feu.
+
+Il connaît cet arbre.
+Il connaît chaque branche de cet arbre. Il est tombé de la troisième, à sept ans.
+Cinq ans. Il était parti au bout du monde. Il croyait qu'on l'avait emmené au bout du monde.
+Il était à deux heures de marche.
+Le bruit qui sort de lui n'est pas un mot. L'homme aux clés tourne la tête.
+
+Là-bas, sous l'arbre, une femme s'accroupit devant le feu et remplit un bol.
+Au même instant, il n'y a pas un souffle de vent, et toutes les feuilles du frêne se mettent à bouger.
+Sur le chemin, dans le noir, un homme de quarante-cinq ans marche avec une broche dans la main. Il arrive à l'endroit où les traces tournaient à gauche.
+Il s'arrête.
+V:Attesté : les cachots souterrains aux fenêtres étroites et trop hautes pour les mains sont décrits par l'agronome Columelle, qui conseille d'en construire. Les fugitifs étaient marqués au fer ou au fil d'encre sur le front. Certaines tuiles antiques portent des comptes gravés : deux cent vingt par jour et par homme.
+R:vindulos|Vivant. Enchaîné depuis cinq ans dans la tuilerie des Taurus, à deux heures de marche de chez lui. Il vient de reconnaître son arbre.
+R:nertomara|Elle remplit le bol tous les soirs depuis cinq ans.
+R:philon|Il marche dans la nuit vers les terres de Taurus, la broche dans la main.

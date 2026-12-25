@@ -1,7 +1,8 @@
 [
 {"id":"lugdunum","n":"Lugdunum","auj":"Lyon","lon":4.82,"lat":45.76,"r":1},
-{"id":"frene","n":"Le Frêne","auj":"ferme au nord de Lyon (lieu inventé)","lon":4.775,"lat":45.872,"r":3},
+{"id":"frene","n":"Le Frêne","auj":"ferme au nord de Lyon (lieu inventé)","lon":4.858,"lat":45.884,"r":3},
 {"id":"taureau","n":"Villa des Taurus","auj":"domaine au nord de Lyon (lieu inventé)","lon":4.722,"lat":45.905,"r":3},
+{"id":"tuilerie","n":"La tuilerie","auj":"derrière le bois des Taurus (lieu inventé)","lon":4.765,"lat":45.893,"r":9},
 {"id":"condate","n":"Condate","auj":"sanctuaire des Trois Gaules, Lyon","lon":4.829,"lat":45.772,"r":3},
 {"id":"vienna","n":"Vienna","auj":"Vienne","lon":4.875,"lat":45.525,"r":2},
 {"id":"augustodunum","n":"Augustodunum","auj":"Autun","lon":4.299,"lat":46.951,"r":1},
