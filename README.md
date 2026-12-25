@@ -10,3 +10,5 @@ L'histoire de France comme un roman, année par année, avec trois familles inve
 
 ## Sources de la carte
 Natural Earth (domaine public), Terrain Tiles (Mapzen, AWS), frontières anciennes : [historical-basemaps](https://github.com/aourednik/historical-basemaps) d'A. Ourednik, GPL-3.0.
+
+Portraits des figures : `portraits/` (vraies œuvres, Wikimedia Commons), légendes faites par `atelier/portraits.py`. Les images à écarter vont dans `atelier/portraits-refuses.txt`.

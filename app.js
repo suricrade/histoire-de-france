@@ -34,12 +34,12 @@ let E = VIDE();
 try { Object.assign(E, JSON.parse(localStorage.getItem(CLE) || '{}')); } catch {}
 const sauve = () => { E.ts = Date.now(); try { localStorage.setItem(CLE, JSON.stringify(E)); } catch {} };
 
-let F, L, CH, ROIS, DRAP, CRED, FR, FI, A, G, QZ, par = {}, fic = {}, mom = {}, vue = 'menu', page = null, carteAn, grande, libre = false;
+let F, L, CH, ROIS, DRAP, CRED, FR, FI, PORT = {}, A, G, QZ, par = {}, fic = {}, mom = {}, vue = 'menu', page = null, carteAn, grande, libre = false;
 const j = async n => { const r = await fetch('data/' + n + '.json'); if (!r.ok) throw Error(n); return r.json(); };
 const anN = () => libre ? E.anL : E.an, annee = () => A[anN() - 1], DER = () => A.length;
 
 async function demarre() {
-  let rec, ims; [F, L, CH, ROIS, DRAP, CRED, FR, FI, rec, ims] = await Promise.all(['figures','lieux','chapitres','dirigeants','drapeaux','credits','frise','fiches','recit-01','images'].map(j)); Images.charge(ims);
+  let rec, ims; [F, L, CH, ROIS, DRAP, CRED, FR, FI, rec, ims, PORT] = await Promise.all(['figures','lieux','chapitres','dirigeants','drapeaux','credits','frise','fiches','recit-01','images','portraits'].map(j)); Images.charge(ims);
   setTimeout(async () => { for (const u of Images.toutes()) await fetch(u).catch(() => {}); }, 4000); // gardées pour la lecture hors ligne
   G = rec.gens; A = rec.ans; QZ = rec.quiz;
   for (const p of [...F, ...G]) par[p.id] = p; for (const f of FI) fic[f.id] = f;
@@ -133,7 +133,9 @@ function visite(k) {
 // Ce que tu sais des gens, à cet instant de l'histoire
 function vuR(id, an) { const r = []; for (const a of A) { if (a.a > an) break; for (const s of a.s) if (a.a < an || libre || E.lus[s.id]) for (const [i, t] of s.r) if (i === id) r.push([a.a, t]); } return r; }
 const finDe = (p, an) => { const v = vuR(p.id, an).map(r => r[0]); if (p.d != null && Math.floor(p.d) <= an && (Math.floor(p.d) < an || v.includes(Math.floor(p.d)))) return 'mort'; if (p.dis && Math.floor(p.dis) <= an && v.includes(Math.floor(p.dis))) return 'disparu'; return ''; };
-const tete = p => p.fam ? lettre(p.n, p.fam) : `<svg class="medaille" viewBox="0 0 42 42" aria-hidden="true"><circle cx="21" cy="21" r="20" fill="#38323b"/><text x="21" y="29" text-anchor="middle" fill="#fff" font-family="Big Shoulders Display,Impact" font-weight="900" font-size="24">${esc((NOM[p.id] || p.n)[0])}</text></svg>`;
+const visage = p => PORT[p.id] ? `<img class="medaille photo" src="portraits/${PORT[p.id].f}" alt="" loading="lazy" style="${p.niv ? `--m:${{O:'#dba400',A:'#929ca8',B:'#b4682f'}[p.niv]}` : ''}">` : '';
+const tableau = p => { const o = PORT[p.id]; return o ? `<figure class="portrait"><button data-img="portraits/${o.f}" aria-label="Agrandir"><img src="portraits/${o.f}" alt="Portrait"></button><figcaption>${o.i ? '<b>Visage imaginé après sa mort.</b> ' : ''}${esc(o.s)}</figcaption></figure>` : ''; };
+const tete = p => visage(p) || (p.fam ? lettre(p.n, p.fam) : `<svg class="medaille" viewBox="0 0 42 42" aria-hidden="true"><circle cx="21" cy="21" r="20" fill="#38323b"/><text x="21" y="29" text-anchor="middle" fill="#fff" font-family="Big Shoulders Display,Impact" font-weight="900" font-size="24">${esc((NOM[p.id] || p.n)[0])}</text></svg>`);
 const etat = (p, an) => { const f = finDe(p, an), a = p.ba ? 'environ ' : ''; return f === 'mort' ? `Mort${p.id === 'varus' || p.fam ? '' : '(e)'} à ${a}${plur(age(p.b, Math.floor(p.d)), 'an')}` : f === 'disparu' ? 'Disparu' : `${a}${plur(age(p.b, an), 'an')}`; };
 function gens() {
   const an = anN(), l = G.filter(p => vuR(p.id, an).length), h = Object.keys(ROLE).map(i => par[i]).filter(p => vuR(p.id, an).length);
@@ -143,11 +145,11 @@ function gens() {
 function ouvre(h) { $('fiche-corps').innerHTML = h; const d = $('fiche'); if (!d.open) d.showModal(); d.scrollTop = 0; }
 function ficheVecue(p) {
   const an = M && !libre ? M.an : anN(), r = vuR(p.id, an), li = (n, l) => (l = l.filter(x => x && vuR(x.id, an).length)).length ? `<div><b>${n}</b><div class="liens">${l.map(x => `<button data-p="${x.id}">${esc(x.n)}</button>`).join('')}</div></div>` : '', loc = !finDe(p, an) && p.p ? p.p.filter(s => s[0] <= tempsCarte()).pop() : null;
-  ouvre(`<div class="haut">${tete(p)}<span>${p.fam ? FAM[p.fam][0] : 'Personne réelle'}</span></div><h2>${esc(NOM[p.id] || p.n)}</h2><p class="etat">${etat(p, an)}</p><p>${esc(p.fam ? p.role : ROLE[p.id] || 'Tu n’as pas encore croisé cette personne dans l’histoire.')}${loc ? `. ${p.fam ? 'Vit' : 'Se trouve'} à cet endroit : ${esc(Carte.lieu(loc[1]).n)}` : ''}.</p>`
+  ouvre(`<div class="haut">${tete(p)}<span>${p.fam ? FAM[p.fam][0] : 'Personne réelle'}</span></div><h2>${esc(NOM[p.id] || p.n)}</h2>${tableau(p)}<p class="etat">${etat(p, an)}</p><p>${esc(p.fam ? p.role : ROLE[p.id] || 'Tu n’as pas encore croisé cette personne dans l’histoire.')}${loc ? `. ${p.fam ? 'Vit' : 'Se trouve'} à cet endroit : ${esc(Carte.lieu(loc[1]).n)}` : ''}.</p>`
     + (r.length ? `<h3>Son histoire jusqu’ici</h3><ul class="resume">${r.map(([a, t]) => `<li><time>An ${a}</time><span>${esc(t)}</span></li>`).join('')}</ul>` : '') + (p.fam ? li('Parents', [par[p.pere], par[p.mere]]) + li('En couple avec', p.id === 'vindulos' || p.id === 'nertomara' ? an >= 3 ? [par[p.co]] : [] : [par[p.co]]) + li('Enfants', G.filter(e => e.pere === p.id || e.mere === p.id)) : ''));
 }
 function ficheMenu(p) {
-  ouvre(`<div class="haut">${medaille(p.niv)}<span>Figure ${NIV[p.niv].toLowerCase()}${p.fr ? ', liée à la France' : ', reste du monde'}</span></div><h2>${esc(p.n)}</h2><p class="etat">${deA(p)}</p><p>${esc(p.role)}.</p>${p.vie ? `<p>${esc(p.vie)}</p>` : '<p class="petit">Sa fiche complète s’écrira avec son siècle.</p>'}${p.mort ? `<p><b>Fin de vie :</b> ${esc(p.mort)}.</p>` : ''}`
+  ouvre(`<div class="haut">${medaille(p.niv)}<span>Figure ${NIV[p.niv].toLowerCase()}${p.fr ? ', liée à la France' : ', reste du monde'}</span></div><h2>${esc(p.n)}</h2>${tableau(p)}<p class="etat">${deA(p)}</p><p>${esc(p.role)}.</p>${p.vie ? `<p>${esc(p.vie)}</p>` : '<p class="petit">Sa fiche complète s’écrira avec son siècle.</p>'}${p.mort ? `<p><b>Fin de vie :</b> ${esc(p.mort)}.</p>` : ''}`
     + (p.p ? `<h3>Son parcours</h3><ul class="resume">${p.p.map(s => { const l = L.find(l => l.id === s[1]); return `<li><time>${anA(s[0])}</time><span>${esc(l.n)}${l.auj !== l.n ? ` <small>(${esc(l.auj)})</small>` : ''}</span></li>`; }).join('')}</ul>` : ''));
 }
 function ficheVie(id) { const f = fic[id]; if (!f) return; E.vues[id] = 1; sauve(); ouvre(`<div class="haut"><span class="theme">${esc(f.th)}</span></div><h2>${esc(f.t)}</h2><p class="long">${riche(f.x)}</p>`); }
@@ -186,12 +188,12 @@ function pages() {
   }
   if (mp === 'figures') { P.innerHTML = `<input type="search" id="cherche" placeholder="Chercher un nom" aria-label="Chercher un nom" value="${esc(fq)}"><div class="scroll puces">${['O','A','B'].map(k => puce('fn', k, NIV[k], fn === k, {O:'#dba400',A:'#929ca8',B:'#b4682f'}[k])).join('')}${puce('fz', '1', 'France', fz === '1')}${puce('fz', '0', 'Monde', fz === '0')}</div><div class="scroll siecles"><button data-fs="0" aria-pressed="${!fs_}">Tous</button>${CH.map(c => `<button data-fs="${c.n}" aria-pressed="${fs_ === c.n}">${rom(c.n)}</button>`).join('')}</div><div id="res"></div>`; $('cherche').addEventListener('input', e => { fq = e.target.value; resultats(); }); resultats(); }
   if (mp === 'rois') { let g = '', h = '<div class="rois">'; for (const r of ROIS) { if (r.g !== g) { h += (g ? '</ul>' : '') + `<h3>${esc(r.g)}</h3><ul>`; g = r.g; } h += `<li><time>${r.a}${r.b ? ' – ' + r.b : ' – …'}</time>${r.id ? `<button data-pm="${r.id}">${esc(r.n)}</button>` : `<span>${esc(r.n)}</span>`}</li>`; } P.innerHTML = h + '</ul></div>'; }
-  if (mp === 'drapeaux') P.innerHTML = DRAP.map(d => `<div class="drap">${d.f ? `<button data-img="${d.f}" aria-label="Agrandir"><img src="drapeaux/${d.f}" alt="${esc(d.n)}"></button>` : '<div class="sans">Aucun connu</div>'}<div><h3>${esc(d.n)}</h3><b>${esc(d.q)}</b> <span class="fiable">${esc(d.v)}</span><p>${esc(d.t)}</p></div>${d.i ? `<figure><button data-img="${d.i}" aria-label="Agrandir"><img src="drapeaux/${d.i}" alt="${esc(d.l)}"></button><figcaption>${esc(d.l)}</figcaption></figure>` : ''}</div>`).join('') + `<h3>D’où viennent les images</h3><ul class="credits">${CRED.map(c => `<li>${esc(c)}</li>`).join('')}</ul>`;
+  if (mp === 'drapeaux') P.innerHTML = DRAP.map(d => `<div class="drap">${d.f ? `<button data-img="drapeaux/${d.f}" aria-label="Agrandir"><img src="drapeaux/${d.f}" alt="${esc(d.n)}"></button>` : '<div class="sans">Aucun connu</div>'}<div><h3>${esc(d.n)}</h3><b>${esc(d.q)}</b> <span class="fiable">${esc(d.v)}</span><p>${esc(d.t)}</p></div>${d.i ? `<figure><button data-img="drapeaux/${d.i}" aria-label="Agrandir"><img src="drapeaux/${d.i}" alt="${esc(d.l)}"></button><figcaption>${esc(d.l)}</figcaption></figure>` : ''}</div>`).join('') + `<h3>D’où viennent les images</h3><ul class="credits">${CRED.map(c => `<li>${esc(c)}</li>`).join('')}</ul>`;
   if (mp === 'quiz') quiz();
   if (mp === 'reglages') P.innerHTML = `<div class="regl"><button id="r-taille"><b>Taille du texte</b> : ${E.taille}. Touche pour changer.</button>${E.libre ? '' : '<button id="r-libre"><b>Ouvrir le mode libre tout de suite</b><br>Sans passer le quiz. Ça raconte la suite.</button>'}<button id="r-zero"><b>Recommencer depuis l’an 1</b><br>Efface tout ce que tu as vécu.</button></div><h3>D’où viennent les informations</h3><p>Les trois familles sont inventées. Le reste s’appuie surtout sur Suétone, Tacite, Dion Cassius, Flavius Josèphe, Strabon, César, Pline, les Évangiles et l’archéologie. À la fin de chaque moment, « Ce qui est vrai » sépare l’attesté, la légende et l’inventé. Une erreur de détail reste possible.</p><p>Les images des lieux et des scènes sont imaginées, pas des documents d’époque.</p><p>Carte : relief Terrain Tiles (Mapzen, AWS), côtes et fleuves Natural Earth, frontières historical-basemaps (A. Ourednik, GPL-3). Les forêts et les champs sont imaginés, et les limites des provinces sont approximatives.</p>`;
 }
 function resultats() { const q = plat(fq.trim()), l = F.filter(p => (!q || plat(p.n).includes(q)) && (!fn || p.niv === fn) && (!fz || String(p.fr) === fz) && (q || !fs_ || p.ch === fs_)).sort((a, b) => a.ch - b.ch || 'OAB'.indexOf(a.niv) - 'OAB'.indexOf(b.niv) || a.b - b.b);
-  $('res').innerHTML = `<p class="petit">${plur(l.length, 'figure')}</p><ul class="gens">${l.map(p => `<li><button data-pm="${p.id}">${medaille(p.niv)}<span><strong>${esc(p.n)}</strong><small>${deA(p)}. ${esc(p.role)}</small></span></button></li>`).join('')}</ul>` + (l.length ? '' : '<p>Aucun nom avec ces filtres.</p>'); }
+  $('res').innerHTML = `<p class="petit">${plur(l.length, 'figure')}</p><ul class="gens">${l.map(p => `<li><button data-pm="${p.id}">${visage(p) || medaille(p.niv)}<span><strong>${esc(p.n)}</strong><small>${deA(p)}. ${esc(p.role)}</small></span></button></li>`).join('')}</ul>` + (l.length ? '' : '<p>Aucun nom avec ces filtres.</p>'); }
 const mele = (q, n) => q.r.map((r, i) => ({r, ok: !i, k: ((n + 3) * (i + 7) * 37) % 101})).sort((a, b) => a.k - b.k);
 function quiz() {
   const q = E.quiz ||= {}, n = Object.keys(q).length, bon = Object.entries(q).filter(([i, r]) => mele(QZ[i], +i)[r].ok).length, min = 8;
@@ -203,7 +205,7 @@ const confirme = (b, t, f) => { if (b.dataset.sur) return f(); b.dataset.sur = 1
 
 function clics(e) {
   const b = e.target.closest('button,[role=button]'); if (!b) { if (e.target === $('fiche')) $('fiche').close(); if (e.target.closest('#decor') && Images.visitable(M.d)) visite(M.d); return; } const d = b.dataset, i = b.id;
-  if (d.v) return aller(d.v); if (d.img) return ouvre(`<img class="grand" src="drapeaux/${d.img}" alt="">`); if (d.s) return lire(d.s); if (d.f) return ficheVie(d.f); if (d.p) return fiche(d.p); if (d.pm) return ficheMenu(par[d.pm]); if (d.lieu) return visite(d.lieu);
+  if (d.v) return aller(d.v); if (d.img) return ouvre(`<img class="grand" src="${d.img}" alt="">`); if (d.s) return lire(d.s); if (d.f) return ficheVie(d.f); if (d.p) return fiche(d.p); if (d.pm) return ficheMenu(par[d.pm]); if (d.lieu) return visite(d.lieu);
   if (d.z) return cadre(d.z); if (d.th) { th = th === d.th ? '' : d.th; return carnet(); }
   if (d.mp) { if (b.classList.contains('ferme')) return ouvre('<h2>Pas encore</h2><p>Le quiz s’ouvre quand tu as vécu tous les moments de l’an 10.</p>'); mp = d.mp; return aller('page'); }
   if (d.ty) { types.has(d.ty) ? types.delete(d.ty) : types.add(d.ty); return pages(); } if (d.sa) return $('si-' + d.sa).scrollIntoView({block: 'start'});
