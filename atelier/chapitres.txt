@@ -1,0 +1,21 @@
+1|La paix et le feu|La Gaule romaine, d'Auguste à Trajan
+2|L'âge des villes|Aqueducs, arènes et martyrs de Lyon
+3|L'empire se fissure|Invasions et empire des Gaules
+4|La croix et l'épée|L'Empire devient chrétien
+5|La chute de Rome|Attila, Clovis et la fin d'un monde
+6|Les fils de Clovis|Un royaume coupé en morceaux
+7|Rois et maires du palais|De Dagobert aux rois sans pouvoir
+8|L'ascension des Carolingiens|De Charles Martel à Charlemagne
+9|L'empire brisé|Vikings et partage de Verdun
+10|La naissance des Capétiens|Normandie, châteaux, Hugues Capet
+11|Seigneurs et croisés|De l'an mil à la prise de Jérusalem
+12|Le temps des cathédrales|Aliénor, Philippe Auguste, Notre-Dame
+13|Le siècle de Saint Louis|Bouvines, Cathares, université
+14|La peste et la guerre|Templiers, Peste noire, guerre de Cent Ans
+15|Jeanne et la reconquête|Azincourt, Jeanne d'Arc, Louis XI
+16|Renaissance et massacres|François Ier, guerres de Religion
+17|Le Roi-Soleil|Richelieu, Molière, Versailles
+18|Les Lumières et la guillotine|Voltaire, Louis XVI, Révolution
+19|Empires et usines|Napoléon, Hugo, la Commune
+20|Le siècle de fer|Deux guerres mondiales et la paix
+21|Notre temps|De l'an 2001 à 2027

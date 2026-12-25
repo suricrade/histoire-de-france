@@ -1,0 +1,152 @@
+#Empereurs romains
+auguste|Auguste|-27|14
+tibere|Tibère|14|37
+caligula|Caligula|37|41
+claude|Claude|41|54
+neron|Néron|54|68
+galba|Galba|68|69
+othon|Othon|69|69
+vitellius|Vitellius|69|69
+vespasien|Vespasien|69|79
+titus|Titus|79|81
+domitien|Domitien|81|96
+nerva|Nerva|96|98
+trajan|Trajan|98|117
+|Hadrien|117|138
+|Antonin le Pieux|138|161
+|Marc Aurèle|161|180
+|Commode|180|192
+|Septime Sévère|193|211
+|Caracalla|211|217
+|Héliogabale|218|222
+|Sévère Alexandre|222|235
+|Gordien III|238|244
+|Philippe l'Arabe|244|249
+|Dèce|249|251
+|Valérien et Gallien|253|260
+#Empire des Gaules
+|Postumus|260|269
+|Victorinus|269|271
+|Tetricus|271|274
+#Derniers empereurs d'Occident
+|Aurélien|274|275
+|Probus|276|282
+|Dioclétien et Maximien|285|305
+|Constance Chlore|305|306
+|Constantin|306|337
+|Constant|337|350
+|Constance II et Julien en Gaule|353|361
+|Julien|361|363
+|Valentinien Ier|364|375
+|Gratien|375|383
+|Magnus Maximus|383|388
+|Valentinien II|388|392
+|Théodose Ier|394|395
+|Honorius|395|423
+|Valentinien III|425|455
+|Avitus|455|456
+|Majorien|457|461
+|Romulus Augustule, le dernier|475|476
+#Rois francs mérovingiens
+|Childéric Ier|457|481
+|Clovis|481|511
+|Thierry, Clodomir, Childebert et Clotaire|511|558
+|Clotaire Ier, seul roi|558|561
+|Caribert, Gontran, Chilpéric et Sigebert|561|613
+|Clotaire II, seul roi|613|629
+|Dagobert Ier|629|639
+|Clovis II et Sigebert III|639|657
+|Les rois « fainéants »|657|751
+#Rois et empereurs carolingiens
+|Pépin le Bref|751|768
+|Charlemagne|768|814
+|Louis le Pieux|814|840
+|Charles le Chauve|843|877
+|Louis II le Bègue|877|879
+|Louis III et Carloman II|879|884
+|Charles le Gros|885|888
+|Eudes, un Robertien|888|898
+|Charles III le Simple|898|922
+|Robert Ier, un Robertien|922|923
+|Raoul de Bourgogne|923|936
+|Louis IV d'Outremer|936|954
+|Lothaire|954|986
+|Louis V|986|987
+#Capétiens
+|Hugues Capet|987|996
+|Robert II le Pieux|996|1031
+|Henri Ier|1031|1060
+|Philippe Ier|1060|1108
+|Louis VI le Gros|1108|1137
+|Louis VII le Jeune|1137|1180
+|Philippe Auguste|1180|1223
+|Louis VIII le Lion|1223|1226
+|Louis IX, Saint Louis|1226|1270
+|Philippe III le Hardi|1270|1285
+|Philippe IV le Bel|1285|1314
+|Louis X le Hutin|1314|1316
+|Jean Ier le Posthume, cinq jours|1316|1316
+|Philippe V le Long|1316|1322
+|Charles IV le Bel|1322|1328
+#Valois
+|Philippe VI|1328|1350
+|Jean II le Bon|1350|1364
+|Charles V le Sage|1364|1380
+|Charles VI le Fol|1380|1422
+|Charles VII|1422|1461
+|Louis XI|1461|1483
+|Charles VIII|1483|1498
+|Louis XII|1498|1515
+|François Ier|1515|1547
+|Henri II|1547|1559
+|François II|1559|1560
+|Charles IX|1560|1574
+|Henri III|1574|1589
+#Bourbons
+|Henri IV|1589|1610
+|Louis XIII|1610|1643
+|Louis XIV|1643|1715
+|Louis XV|1715|1774
+|Louis XVI|1774|1792
+#Révolution et Premier Empire
+|La Convention|1792|1795
+|Le Directoire|1795|1799
+|Bonaparte, Premier consul|1799|1804
+|Napoléon Ier|1804|1815
+#Derniers rois
+|Louis XVIII|1814|1824
+|Charles X|1824|1830
+|Louis-Philippe Ier|1830|1848
+#Deuxième République et Second Empire
+|Louis-Napoléon Bonaparte, président|1848|1852
+|Napoléon III|1852|1870
+#Troisième République
+|Adolphe Thiers|1871|1873
+|Patrice de Mac Mahon|1873|1879
+|Jules Grévy|1879|1887
+|Sadi Carnot|1887|1894
+|Jean Casimir-Perier|1894|1895
+|Félix Faure|1895|1899
+|Émile Loubet|1899|1906
+|Armand Fallières|1906|1913
+|Raymond Poincaré|1913|1920
+|Paul Deschanel|1920|1920
+|Alexandre Millerand|1920|1924
+|Gaston Doumergue|1924|1931
+|Paul Doumer|1931|1932
+|Albert Lebrun|1932|1940
+#État français et Libération
+|Philippe Pétain|1940|1944
+|Gouvernement provisoire, Charles de Gaulle puis Gouin, Bidault et Blum|1944|1947
+#Quatrième République
+|Vincent Auriol|1947|1954
+|René Coty|1954|1959
+#Cinquième République
+|Charles de Gaulle|1959|1969
+|Georges Pompidou|1969|1974
+|Valéry Giscard d'Estaing|1974|1981
+|François Mitterrand|1981|1995
+|Jacques Chirac|1995|2007
+|Nicolas Sarkozy|2007|2012
+|François Hollande|2012|2017
+|Emmanuel Macron|2017|

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Histoire de France</title>
+<meta name="claude:search" content="Une appli pour vivre l'histoire de France comme un roman, siècle par siècle. On suit trois familles inventées et les vrais dirigeants, avec une carte du monde en relief qui avance avec la lecture, une encyclopédie de figures classées or, argent et bronze, des arbres de famille, les drapeaux, les rois et des quiz. Rouge, noir et blanc.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="assets/polices.css">
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icone-192.png">
+<link rel="apple-touch-icon" href="assets/icone-180.png">
+<meta name="theme-color" content="#0d0c0f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Histoire">
+</head>
+<body>
+<main id="vues">
+  <section id="v-accueil" class="vue">
+    <header class="facade">
+      <img src="facade.jpg" alt="Un chien noir coiffé d'un bicorne à cocarde, sur fond rouge">
+      <div class="titre"><h1>Histoire de France</h1><p id="ou-jen-suis"></p><button id="reprendre" class="gros">Commencer</button></div>
+    </header>
+    <div class="bande">
+      <h2>Les chapitres</h2>
+      <p class="petit">Un chapitre par siècle. Chaque siècle se lit en une heure ou plus.</p>
+      <ol id="liste-chapitres"></ol>
+    </div>
+  </section>
+
+  <section id="v-lire" class="vue" hidden>
+    <div class="scene-carte" id="scene-carte">
+      <canvas id="mini" aria-label="Carte de la scène"></canvas>
+      <div class="horloge"><span id="an-lire">An 1</span><small id="lieu-lire"></small></div>
+      <button id="replier" class="rond" aria-label="Réduire ou agrandir la carte"></button>
+      <button id="regne" class="regne"></button>
+    </div>
+    <div class="outils">
+      <div class="scroll puces" id="filtres" role="group" aria-label="Point de vue"></div>
+      <div class="frise" id="frise" role="slider" tabindex="0" aria-label="Frise du siècle" aria-valuemin="1" aria-valuemax="100"><i id="frise-lu"></i><b id="frise-ici"></b></div>
+    </div>
+    <div id="texte" tabindex="-1"><article id="recit"></article></div>
+  </section>
+
+  <section id="v-carte" class="vue" hidden>
+    <canvas id="grande" aria-label="Carte du monde"></canvas>
+    <div class="scroll puces sur-carte" id="couches" role="group" aria-label="Qui afficher"></div>
+    <div class="zoom"><button id="z-plus" aria-label="Zoomer">+</button><button id="z-moins" aria-label="Dézoomer">−</button><button id="z-france">Gaule</button><button id="z-monde">Monde</button></div>
+    <div class="temps">
+      <button id="jouer" class="rond" aria-label="Faire défiler les années"></button>
+      <div class="curseur"><strong id="an-carte">An 1</strong><input id="annee" type="range" min="1" max="100" step="1" value="1" aria-label="Année"></div>
+      <span id="evenement"></span>
+    </div>
+  </section>
+
+  <section id="v-gens" class="vue" hidden>
+    <div class="bande">
+      <h2 id="titre-gens">Figures historiques</h2>
+      <div class="onglets" id="onglets-gens"><button data-g="figures">Figures</button><button data-g="familles">Familles</button><button data-g="deces">Décès</button></div>
+      <div id="gens"></div>
+    </div>
+  </section>
+
+  <section id="v-reperes" class="vue" hidden>
+    <div class="bande">
+      <h2 id="titre-rep">Dirigeants</h2>
+      <div class="onglets" id="onglets-rep"><button data-r="rois">Dirigeants</button><button data-r="drapeaux">Drapeaux</button><button data-r="quiz">Quiz</button><button data-r="reglages">Réglages</button></div>
+      <div id="reperes"></div>
+    </div>
+  </section>
+</main>
+<nav id="barre"></nav>
+<dialog id="fiche"><button id="fermer" class="rond" aria-label="Fermer"></button><div id="fiche-corps"></div></dialog>
+<script src="carte.js"></script>
+<script src="app.js"></script>
+<script>if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});</script>
+</body>
+</html>

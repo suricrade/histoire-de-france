@@ -1,0 +1,66 @@
+lugdunum|Lugdunum|Lyon|4.820|45.760|1
+frene|Le Frêne|ferme au nord de Lyon (lieu inventé)|4.775|45.872|3
+taureau|Villa des Taurus|domaine au nord de Lyon (lieu inventé)|4.722|45.905|3
+condate|Condate|sanctuaire des Trois Gaules, Lyon|4.829|45.772|3
+vienna|Vienna|Vienne|4.875|45.525|2
+augustodunum|Augustodunum|Autun|4.299|46.951|1
+vesontio|Vesontio|Besançon|6.024|47.237|1
+massilia|Massilia|Marseille|5.370|43.296|1
+narbo|Narbo Martius|Narbonne|3.004|43.184|1
+nemausus|Nemausus|Nîmes|4.360|43.837|2
+arelate|Arelate|Arles|4.628|43.677|2
+arausio|Arausio|Orange|4.808|44.138|3
+vasio|Vasio|Vaison-la-Romaine|5.075|44.241|3
+forumjulii|Forum Julii|Fréjus|6.736|43.433|2
+tolosa|Tolosa|Toulouse|1.444|43.604|1
+burdigala|Burdigala|Bordeaux|-0.579|44.838|1
+mediolanum|Mediolanum Santonum|Saintes|-0.633|45.746|2
+lutecia|Lutèce|Paris|2.345|48.850|1
+durocortorum|Durocortorum|Reims|4.032|49.254|1
+treveri|Augusta Treverorum|Trèves|6.641|49.756|1
+gesoriacum|Gesoriacum|Boulogne-sur-Mer|1.614|50.726|1
+colonia|Ara Ubiorum|Cologne|6.957|50.938|1
+mogontiacum|Mogontiacum|Mayence|8.271|50.000|1
+vetera|Vetera|Xanten|6.450|51.660|2
+andematunnum|Andematunnum|Langres|5.334|47.862|2
+augustonemetum|Augustonemetum|Clermont-Ferrand|3.087|45.777|2
+condatomagos|Condatomagos|Millau|3.078|44.098|3
+teutoburg|Forêt de Teutoburg|Kalkriese, Allemagne|8.130|52.410|1
+ardenne|Forêt d'Ardenne|Ardennes|5.600|50.050|3
+rome|Rome|Rome|12.486|41.892|0
+nola|Nola|près de Naples|14.528|40.926|3
+capri|Capri|Capri|14.243|40.550|2
+misene|Misène|baie de Naples|14.085|40.787|3
+pompei|Pompéi|Pompéi|14.487|40.750|2
+antium|Antium|Anzio|12.629|41.448|3
+tomis|Tomis|Constanța, Roumanie|28.650|44.173|1
+jerusalem|Jérusalem|Jérusalem|35.230|31.777|0
+bethleem|Bethléem|Bethléem|35.207|31.705|3
+nazareth|Nazareth|Nazareth|35.303|32.702|2
+capharnaum|Capharnaüm|lac de Tibériade|35.575|32.881|2
+cesaree|Césarée|Césarée, Israël|34.892|32.500|2
+tarse|Tarse|Tarse, Turquie|34.895|36.917|2
+damas|Damas|Damas|36.306|33.511|1
+antioche|Antioche|Antakya, Turquie|36.160|36.202|0
+ephese|Éphèse|Éphèse, Turquie|27.341|37.941|1
+corinthe|Corinthe|Corinthe|22.880|37.906|1
+athenes|Athènes|Athènes|23.727|37.984|0
+nicopolis|Nicopolis|Grèce|20.734|39.008|2
+cheronee|Chéronée|Grèce|22.843|38.494|3
+alexandrie|Alexandrie|Alexandrie|29.905|31.200|0
+corduba|Corduba|Cordoue|-4.779|37.888|1
+italica|Italica|près de Séville|-6.044|37.444|2
+calagurris|Calagurris|Calahorra, Espagne|-1.965|42.305|3
+bilbilis|Bilbilis|Calatayud, Espagne|-1.605|41.380|3
+camulodunum|Camulodunum|Colchester|0.901|51.892|1
+londinium|Londinium|Londres|-0.090|51.512|1
+caledonie|Calédonie|Écosse|-3.900|56.600|2
+come|Côme|Côme|9.085|45.810|2
+gaza|Reate|Rieti, Italie|12.862|42.404|3
+luoyang|Luoyang|Luoyang, Chine|112.454|34.620|0
+changan|Chang'an|Xi'an, Chine|108.940|34.341|1
+aquinum|Aquinum|Aquino, Italie|13.700|41.490|3
+hierapolis|Hiérapolis|Pamukkale, Turquie|29.127|37.925|2
+gamala|Judée|Judée|35.000|31.600|3
+rhodes|Rhodes|Rhodes|28.217|36.434|2
+cesmau|Césarée de Maurétanie|Cherchell, Algérie|2.190|36.607|1

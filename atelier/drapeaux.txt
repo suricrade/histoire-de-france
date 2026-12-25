@@ -1,0 +1,14 @@
+-27|Le vexillum romain|vexillum|Pas encore de drapeau de pays. Chaque légion marche derrière un aigle doré et un carré de tissu rouge accroché à une barre : le vexillum. Perdre son aigle est la pire des hontes. Le dessin est une reconstitution : les couleurs variaient.
+481|Les enseignes des Francs|none|Les Francs ont des enseignes de guerre, mais aucun drapeau de royaume n'est connu avec certitude. On ne va pas t'en inventer un.
+1124|L'oriflamme de Saint-Denis|oriflamme|Une bannière rouge gardée à l'abbaye de Saint-Denis. Louis VI va la chercher en 1124 avant de partir en guerre. Quand elle est levée, on ne fait pas de prisonniers.
+1211|Les fleurs de lis semées|lis|Un champ bleu couvert de fleurs de lis dorées : l'emblème des rois capétiens, attesté au début du 13ᵉ siècle.
+1376|Les trois fleurs de lis|lis3|Sous Charles V, on passe à trois fleurs de lis seulement, en l'honneur de la Trinité.
+1638|Le pavillon blanc|blanc|Le blanc devient la couleur du commandement royal, en mer et à la guerre. La France n'a toujours pas de drapeau national unique.
+1790|Le premier tricolore|rbb|La Révolution réunit le blanc du roi et le bleu et rouge de Paris. Au début, l'ordre change : le rouge est souvent le long de la hampe.
+1794|Bleu, blanc, rouge|bbr|Le 15 février 1794, la Convention fixe l'ordre actuel : bleu à la hampe, blanc au milieu, rouge flottant.
+1815|Le retour du drapeau blanc|blanc|Les Bourbons reviennent, le drapeau blanc aussi. Le tricolore devient le drapeau de l'opposition.
+1830|Le tricolore revient|bbr|Après les Trois Glorieuses, le tricolore revient, et il ne partira plus.
+1940|La croix de Lorraine|fl|La France libre du général de Gaulle ajoute une croix de Lorraine rouge au tricolore, face à la croix gammée.
+1944|Le tricolore de la Libération|bbr|Le tricolore flotte de nouveau sur Paris le 25 août 1944. La Constitution de 1946 en fait l'emblème national.
+1976|Un bleu plus clair|bbrc|Valéry Giscard d'Estaing éclaircit le bleu, pour mieux aller avec le drapeau européen.
+2020|Le bleu marine revient|bbr|Emmanuel Macron remet le bleu marine à l'Élysée. Presque personne ne le remarque avant l'année suivante.

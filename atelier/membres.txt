@@ -1,0 +1,37 @@
+cintugnatos|Cintugnatos|P|-28|21.58|Paysan, chef de la ferme du Frêne|Tué à la bataille d'Autun|||litugena|Têtu et drôle. Son nom veut dire « premier-né ».|-28:frene;21.5:augustodunum
+litugena|Litugena|P|-24|37.9|Paysanne, sage-femme du hameau|Usée par l'âge, dans son lit|||cintugnatos|Elle a aidé à naître la moitié du hameau.|-24:frene
+bellicus|Bellicus|P|-9|21.59|Fils aîné du Frêne|Tué à la bataille d'Autun, dans une armure de fer|cintugnatos|litugena||Le grand frère. Il veut voir le monde.|-9:frene;8:vetera;9.68:teutoburg;10:vetera;14.9:frene;21.5:augustodunum
+matugenos|Matugenos|P|-2|47.4|Paysan|Mort des coups reçus à la villa des Taurus|cintugnatos|litugena|aia|Il parle peu. Il compte tout.|-2:frene
+suadugena|Suadugena|P|3|64.95|La plus jeune fille du Frêne|Morte dans l'incendie de Lyon|cintugnatos|litugena||La petite dernière, partie travailler en ville à 18 ans.|3:frene;21.7:lugdunum
+aia|Aia|P|4|33.2|Tisseuse|Morte en accouchant, à 28 ans|||matugenos|Elle chantait en filant la laine.|4:frene
+adiega|Adiega|P|25|88.1|Paysanne, guérisseuse|Vieillesse|matugenos|aia||Elle connaît les plantes, et ne baisse jamais les yeux.|25:frene;43:taureau;45.6:frene
+cintusmus|Cintusmus|P|28|68.38|Batelier et paysan|Tué à la bataille de Besançon|matugenos|aia|banona|Fort comme un bœuf et doux avec tout le monde.|28:frene;43:lugdunum;47:frene;68.3:vienna;68.37:vesontio
+banona|Banona|P|33|71.1|Paysanne|Fièvre d'hiver|||cintusmus|Fille de pêcheur de la Saône.|33:lugdunum;52:frene
+andecamulos|Andecamulos|P|46.3|96.1|Paysan|Poumons malades|taurus2|adiega|potita|Sourcils droits, menton carré. Il retient tout ce qu'on lui dit.|46:frene
+matugena|Matugena|P|56|~|Paysanne||cintusmus|banona||Personne ne raconte aussi mal les histoires.|56:frene
+potita|Potita|P|52|94.2|Paysanne|Tumeur|||andecamulos|Elle rit fort et négocie mieux que tous les hommes du hameau.|52:lugdunum;74:frene
+cintugnatus|Cintugnatus|P|76|~|Paysan||andecamulos|potita||Il porte le nom de son arrière-arrière-grand-père, avec une fin en latin.|76:frene
+lucius|Lucius Cassius Faber|M|-22|35.5|Bronzier, fondateur de l'atelier|Poumons brûlés par la fumée des fours|||prisca|Fils d'un légionnaire installé à Lyon. Faber veut dire « forgeron ».|-22:lugdunum
+prisca|Prisca|M|-15|41.6|Tient la boutique et les comptes|Mort de chagrin et de maladie|||lucius|C'est elle qui sait lire les contrats.|-15:lugdunum
+lucius2|Lucius le Jeune|M|2|64.95|Bronzier|Mort dans l'incendie de Lyon|lucius|prisca|fortunata|Prudent, bon artisan, mauvais menteur.|2:lugdunum
+cassia|Cassia|M|5|70.3|Marchande de lampes|Maladie|lucius|prisca||Jamais mariée, jamais regretté.|5:lugdunum
+marcus|Marcus Cassius|M|12|39.95|Apprenti orateur|Noyé dans le Rhône sur ordre de Caligula|lucius|prisca||Le rêveur. Il récitait Virgile en livrant les lampes.|12:lugdunum
+fortunata|Fortunata|M|8|64.95|Polisseuse à l'atelier|Morte dans l'incendie de Lyon|||lucius2|Personne ne connaît son vrai nom.|8:massilia;16:lugdunum
+quintus|Quintus Cassius Faber|M|34|90.2|Bronzier|Vieillesse|lucius2|fortunata|marcella|Il ne lâche jamais son marteau.|34:lugdunum
+marcella|Marcella|M|40|~|Tient la boutique||||quintus|Fille d'un marin de la Saône.|40:lugdunum
+gaius|Gaius Cassius|M|58|79.82|Bronzier|Tué par l'éruption du Vésuve à Pompéi, à 21 ans|quintus|marcella||Il voulait voir la mer.|58:lugdunum;77.4:pompei
+titusf|Titus Cassius Faber|M|62|~|Bronzier||quintus|marcella|aurelia|Le cadet. Il lit des poèmes en soufflant la forge.|62:lugdunum
+primilla|Primilla|M|67|72.6|Enfant|Fièvre, à 5 ans|quintus|marcella||Elle dormait avec une lampe en forme de souris.|67:lugdunum
+aurelia|Aurelia|M|70|~|Potière||||titusf|Elle signe ses vases.|70:lugdunum
+luciusp|Lucius|M|95|~|Enfant||titusf|aurelia||Le petit dernier de l'atelier.|95:lugdunum
+taurus|Caius Julius Taurus|R|-36|22.9|Grand propriétaire, prêtre à l'autel des Trois Gaules|Mort dans son lit|||vitalis|Petit-fils d'un chef gaulois rallié à César.|-36:taureau
+vitalis|Julia Vitalis|R|-22|44.1|Maîtresse du domaine|Vieillesse|||taurus|Elle a connu trois empereurs et n'en a aimé aucun.|-22:taureau
+severus|Caius Julius Severus|R|-3|40.05|Notable de Lyon|Exécuté sur ordre de Caligula|taurus|vitalis|valeria|Il aimait surtout qu'on l'aime.|-3:taureau;24:lugdunum
+taurina|Julia Taurina|R|2|58.5|Prêtresse|Maladie|taurus|vitalis||Elle parle gaulois en cachette avec les vieux du domaine.|2:taureau
+valeria|Valeria|R|6|66.2|Femme de Severus|Maladie|||severus|Cousine du sénateur Valerius Asiaticus, de Vienne.|6:vienna;21.8:lugdunum;40.2:taureau
+taurus2|Caius Julius Taurus le Jeune|R|22.4|68.38|Héritier du domaine|Suicide à la bataille de Besançon|severus|valeria|claudia|Beau parleur et violent. On ne lui a jamais dit non.|22:lugdunum;40.2:taureau;68.2:vienna;68.37:vesontio
+severa|Julia Severa|R|27|90.5|Lettrée, mémoire de la famille|Vieillesse|severus|valeria||Elle note tout sur ses tablettes. Tout.|27:lugdunum;40.2:taureau
+claudia|Claudia|R|32|83.4|Maîtresse du domaine|Maladie|||taurus2|Mariée à 18 ans à un homme qu'elle n'avait vu que deux fois.|32:augustodunum;50:taureau
+florens|Caius Julius Florens|R|52|~|Grand propriétaire viticole||taurus2|claudia|pompeia|Il croit au vin plus qu'aux batailles.|52:taureau
+pompeia|Pompeia|R|62|~|Maîtresse du domaine||||florens|Fille d'un armateur d'Arles.|62:arelate;80:taureau
+luciusj|Lucius Julius Taurus|R|83|~|Fils de la maison||florens|pompeia||Il étudie à Autun.|83:taureau;97:augustodunum
