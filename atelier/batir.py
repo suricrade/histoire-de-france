@@ -31,7 +31,9 @@ for l in open('dirigeants.txt'):
     if l[0]=='#': g=l[1:];continue
     i,n,a,b=l.split('|');R.append(dict(id=i,n=n,a=int(a),b=int(b) if b else None,g=g))
 dump('dirigeants.json',R)
-dump('drapeaux.json',[dict(a=int(a),n=n,k=k,t=t) for a,n,k,t in L('drapeaux.txt')])
+IMG={f.rsplit('.',1)[0]:f for f in os.listdir('../drapeaux')}
+dump('drapeaux.json',[dict(a=int(a),n=n,v=v,t=t,f=IMG[k] if k!='none' else '',**(dict(i=IMG[i.split('|')[0]],l=i.split('|')[1]) if i else {})) for a,n,k,v,t,i in [x+['']*(6-len(x)) if len(x)<7 else x[:5]+[x[5]+'|'+x[6]] for x in L('drapeaux.txt')]])
+dump('credits.json',[l.strip() for l in open('credits.txt',encoding='utf8') if l.strip()])
 dump('chapitres.json',[dict(n=int(a),t=b,s=c) for a,b,c in L('chapitres.txt')])
 ev=[dict(a=int(a),t=t) for a,t in L('frise.txt')];assert [e['a'] for e in ev]==sorted(e['a'] for e in ev);dump('frise.json',ev)
 fi=[dict(id=a,th=b,t=c,x=d) for a,b,c,d in L('fiches.txt')];dump('fiches.json',fi);fids={f['id'] for f in fi}

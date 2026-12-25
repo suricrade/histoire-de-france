@@ -21,18 +21,6 @@ const medaille = n => { const c = {O:['#f2c12e','#a87400'],A:['#c9d0d8','#6c7682
 const lettre = (n, f) => `<svg class="medaille" viewBox="0 0 42 42" aria-hidden="true"><circle cx="21" cy="21" r="20" fill="${{P:'#8f5410',M:'#155f9e',R:'#742480'}[f]}"/><text x="21" y="29" text-anchor="middle" fill="#fff" font-family="Big Shoulders Display,Impact" font-weight="900" font-size="24">${esc(n[0])}</text></svg>`;
 
 // Drapeaux
-const lis = (x, y, s) => `<path transform="translate(${x} ${y}) scale(${s})" fill="#f2c12e" d="M0-14c4 5 5 9 2 14h3c-1-5 3-9 7-7 4 3 1 8-3 7 1 3-2 5-5 3H3c0 3 1 6 3 9l-6 4-6-4c2-3 3-6 3-9h-1c-3 2-6 0-5-3-4 1-7-4-3-7 4-2 8 2 7 7h3c-3-5-2-9 2-14z"/>`;
-const bandes = (a, b, c) => `<path fill="${a}" d="M0 0h50v100H0z"/><path fill="${b}" d="M50 0h50v100H50z"/><path fill="${c}" d="M100 0h50v100h-50z"/>`;
-const drapeau = k => { const f = {
-  vexillum: '<path d="M10 14h130" stroke="#8a5a20" stroke-width="6"/><path d="M75 0v14" stroke="#8a5a20" stroke-width="6"/><path fill="#a5121c" d="M20 16h110v66l-10 8-12-8-12 8-11-8-10 8-10-8-11 8-12-8-12 8-10-8-10 8z"/><path fill="none" stroke="#f2c12e" stroke-width="3" d="M27 23h96v52H27z"/><text x="75" y="60" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="27" fill="#f2c12e">SPQR</text>',
-  none: '<path fill="none" stroke="#8886" stroke-width="3" stroke-dasharray="8 7" d="M3 3h144v94H3z"/><text x="75" y="64" text-anchor="middle" font-size="42" font-family="Georgia,serif" fill="#888">?</text>',
-  oriflamme: '<path fill="#c31a1f" d="M0 8h95l55 14-42 10 42 17-42 13 42 17-55 13H0z"/><path fill="none" stroke="#f2c12e" stroke-width="3" d="M4 12v76"/>',
-  lis: '<path fill="#17479e" d="M0 0h150v100H0z"/>' + [0,1,2,3,4].flatMap(r => [0,1,2,3,4,5].map(c => lis(c * 30 + (r % 2 ? 15 : 0), 6 + r * 23, .72))).join(''),
-  lis3: '<path fill="#17479e" d="M0 0h150v100H0z"/>' + lis(48, 32, 1.7) + lis(102, 32, 1.7) + lis(75, 72, 1.7),
-  blanc: '<path fill="#fff" stroke="#999" d="M.5.5h149v99H.5z"/>', rbb: bandes('#d3202e','#fff','#17336b'), bbr: bandes('#0b2a63','#fff','#d3202e'), bbrc: bandes('#1f50b5','#fff','#ec2f3d'),
-  fl: bandes('#0b2a63','#fff','#d3202e') + '<path fill="#d3202e" d="M71 16h8v12h12v7H79v13h17v7H79v29h-8V55H54v-7h17V35H59v-7h12z"/>'}[k];
-  return `<svg viewBox="0 0 150 100" role="img" aria-label="Drapeau">${f}</svg>`; };
-
 // Années
 const anA = (a, ap) => a == null ? '?' : (ap ? 'vers ' : '') + (a < 0 ? `${-Math.trunc(a)} av. J.-C.` : Math.floor(a));
 const age = (b, an) => Math.max(0, an - Math.trunc(b) - (b < 0 ? 1 : 0));
@@ -46,12 +34,12 @@ let E = VIDE();
 try { Object.assign(E, JSON.parse(localStorage.getItem(CLE) || '{}')); } catch {}
 const sauve = () => { E.ts = Date.now(); try { localStorage.setItem(CLE, JSON.stringify(E)); } catch {} };
 
-let F, L, CH, ROIS, DRAP, FR, FI, A, G, QZ, par = {}, fic = {}, mom = {}, vue = 'menu', page = null, carteAn, grande, libre = false;
+let F, L, CH, ROIS, DRAP, CRED, FR, FI, A, G, QZ, par = {}, fic = {}, mom = {}, vue = 'menu', page = null, carteAn, grande, libre = false;
 const j = async n => { const r = await fetch('data/' + n + '.json'); if (!r.ok) throw Error(n); return r.json(); };
 const anN = () => libre ? E.anL : E.an, annee = () => A[anN() - 1], DER = () => A.length;
 
 async function demarre() {
-  let rec; [F, L, CH, ROIS, DRAP, FR, FI, rec] = await Promise.all(['figures','lieux','chapitres','dirigeants','drapeaux','frise','fiches','recit-01'].map(j));
+  let rec; [F, L, CH, ROIS, DRAP, CRED, FR, FI, rec] = await Promise.all(['figures','lieux','chapitres','dirigeants','drapeaux','credits','frise','fiches','recit-01'].map(j));
   G = rec.gens; A = rec.ans; QZ = rec.quiz;
   for (const p of [...F, ...G]) par[p.id] = p; for (const f of FI) fic[f.id] = f;
   for (const a of A) for (const s of a.s) mom[s.id] = {...s, an: a.a};
@@ -195,7 +183,7 @@ function pages() {
   }
   if (mp === 'figures') { P.innerHTML = `<input type="search" id="cherche" placeholder="Chercher un nom" aria-label="Chercher un nom" value="${esc(fq)}"><div class="scroll puces">${['O','A','B'].map(k => puce('fn', k, NIV[k], fn === k, {O:'#dba400',A:'#929ca8',B:'#b4682f'}[k])).join('')}${puce('fz', '1', 'France', fz === '1')}${puce('fz', '0', 'Monde', fz === '0')}</div><div class="scroll siecles"><button data-fs="0" aria-pressed="${!fs_}">Tous</button>${CH.map(c => `<button data-fs="${c.n}" aria-pressed="${fs_ === c.n}">${rom(c.n)}</button>`).join('')}</div><div id="res"></div>`; $('cherche').addEventListener('input', e => { fq = e.target.value; resultats(); }); resultats(); }
   if (mp === 'rois') { let g = '', h = '<div class="rois">'; for (const r of ROIS) { if (r.g !== g) { h += (g ? '</ul>' : '') + `<h3>${esc(r.g)}</h3><ul>`; g = r.g; } h += `<li><time>${r.a}${r.b ? ' – ' + r.b : ' – …'}</time>${r.id ? `<button data-pm="${r.id}">${esc(r.n)}</button>` : `<span>${esc(r.n)}</span>`}</li>`; } P.innerHTML = h + '</ul></div>'; }
-  if (mp === 'drapeaux') P.innerHTML = DRAP.map(d => `<div class="drap">${drapeau(d.k)}<div><h3>${esc(d.n)}</h3><b>${d.a < 0 ? 'Depuis 27 av. J.-C.' : 'Vers ' + d.a}</b><p>${esc(d.t)}</p></div></div>`).join('');
+  if (mp === 'drapeaux') P.innerHTML = DRAP.map(d => `<div class="drap">${d.f ? `<button data-img="${d.f}" aria-label="Agrandir"><img src="drapeaux/${d.f}" alt="${esc(d.n)}"></button>` : '<div class="sans">Aucun connu</div>'}<div><h3>${esc(d.n)}</h3><b>${d.a < 0 ? 'Depuis 27 av. J.-C.' : 'Vers ' + d.a}</b> <span class="fiable">${esc(d.v)}</span><p>${esc(d.t)}</p></div>${d.i ? `<figure><button data-img="${d.i}" aria-label="Agrandir"><img src="drapeaux/${d.i}" alt="${esc(d.l)}"></button><figcaption>${esc(d.l)}</figcaption></figure>` : ''}</div>`).join('') + `<h3>D’où viennent les images</h3><ul class="credits">${CRED.map(c => `<li>${esc(c)}</li>`).join('')}</ul>`;
   if (mp === 'quiz') quiz();
   if (mp === 'reglages') P.innerHTML = `<div class="regl"><button id="r-taille"><b>Taille du texte</b> : ${E.taille}. Touche pour changer.</button>${E.libre ? '' : '<button id="r-libre"><b>Ouvrir le mode libre tout de suite</b><br>Sans passer le quiz. Ça raconte la suite.</button>'}<button id="r-zero"><b>Recommencer depuis l’an 1</b><br>Efface tout ce que tu as vécu.</button></div><h3>D’où viennent les informations</h3><p>Les trois familles sont inventées. Le reste s’appuie surtout sur Suétone, Tacite, Dion Cassius, Flavius Josèphe, Strabon, César, Pline, les Évangiles et l’archéologie. À la fin de chaque moment, « Ce qui est vrai » sépare l’attesté, la légende et l’inventé. Une erreur de détail reste possible.</p><p>Les lieux dessinés sont des reconstitutions, pas des relevés de fouilles.</p><p>Carte : relief Terrain Tiles (Mapzen, AWS), côtes et fleuves Natural Earth, frontières historical-basemaps (A. Ourednik, GPL-3). Les forêts et les champs sont imaginés, et les limites des provinces sont approximatives.</p>`;
 }
@@ -212,7 +200,7 @@ const confirme = (b, t, f) => { if (b.dataset.sur) return f(); b.dataset.sur = 1
 
 function clics(e) {
   const b = e.target.closest('button,[role=button]'); if (!b) { if (e.target === $('fiche')) $('fiche').close(); if (e.target.closest('#decor')) visite(M.d); return; } const d = b.dataset, i = b.id;
-  if (d.v) return aller(d.v); if (d.s) return lire(d.s); if (d.f) return ficheVie(d.f); if (d.p) return fiche(d.p); if (d.pm) return ficheMenu(par[d.pm]); if (d.lieu) return visite(d.lieu);
+  if (d.v) return aller(d.v); if (d.img) return ouvre(`<img class="grand" src="drapeaux/${d.img}" alt="">`); if (d.s) return lire(d.s); if (d.f) return ficheVie(d.f); if (d.p) return fiche(d.p); if (d.pm) return ficheMenu(par[d.pm]); if (d.lieu) return visite(d.lieu);
   if (d.z) return cadre(d.z); if (d.th) { th = th === d.th ? '' : d.th; return carnet(); }
   if (d.mp) { if (b.classList.contains('ferme')) return ouvre('<h2>Pas encore</h2><p>Le quiz s’ouvre quand tu as vécu tous les moments de l’an 10.</p>'); mp = d.mp; return aller('page'); }
   if (d.ty) { types.has(d.ty) ? types.delete(d.ty) : types.add(d.ty); return pages(); } if (d.sa) return $('si-' + d.sa).scrollIntoView({block: 'start'});

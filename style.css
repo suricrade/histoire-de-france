@@ -127,7 +127,9 @@ input[type=search]{width:100%;height:46px;font:16px var(--ui);padding:0 14px;bor
 .pers.mt{background:var(--fond2);border-color:var(--ligne)}
 .rois h3{font-size:26px;margin:26px 0 4px}.rois li{display:grid;grid-template-columns:104px 1fr;gap:10px;padding:9px 0;border-bottom:1px solid var(--ligne);align-items:center}.rois ul{list-style:none;margin:0;padding:0}
 .rois time{color:var(--gris);font-variant-numeric:tabular-nums;font-size:15px}.rois .futur{color:var(--gris)}.rois .ici{font-weight:700;color:var(--lien)}.rois button{padding:0;text-align:left;text-decoration:underline;text-underline-offset:3px;min-height:0}
-.drap{display:grid;grid-template-columns:minmax(0,130px) 1fr;gap:18px;padding:18px 0;border-bottom:1px solid var(--ligne)}.drap svg{width:100%;height:auto;display:block}.drap h3{font-size:25px}.drap p{margin:.3em 0 0}.drap.futur svg{filter:grayscale(1);opacity:.25}
+.drap{display:grid;grid-template-columns:minmax(0,130px) 1fr;gap:18px;padding:20px 0;border-bottom:1px solid var(--ligne);align-items:start}.drap button{padding:0;min-height:0;display:block;width:100%}.drap>button img{max-width:100%;max-height:190px;display:block;box-shadow:0 0 0 1px var(--ligne)}.grand{display:block;max-width:100%;max-height:70vh;margin:52px auto 0;box-shadow:0 0 0 1px var(--ligne)}.drap h3{font-size:25px;margin:0 0 4px}.drap p{margin:.4em 0 0}
+.fiable{color:var(--gris);font-size:14.5px}.sans{aspect-ratio:1.5;display:grid;place-items:center;border:2px dashed var(--ligne);color:var(--gris);font-size:15px}
+.drap figure{grid-column:1/-1;margin:0}.drap figure img{width:100%;display:block}.drap figcaption{font-size:14.5px;color:var(--gris);margin-top:6px}.credits{padding-left:18px;font-size:14.5px;color:var(--gris)}
 .regl{display:grid;gap:12px;margin:18px 0}.regl button{border:1.5px solid var(--ligne);border-radius:4px;padding:12px 16px;text-align:left}.regl [aria-pressed=true]{background:var(--ink);color:var(--bg)}
 /* fiche */
 dialog{border:0;padding:0;margin:auto auto 0;width:100%;max-width:620px;max-height:82%;background:var(--bg);color:var(--ink);border-radius:14px 14px 0 0;overflow-y:auto;overscroll-behavior:contain}

@@ -8,3 +8,4 @@
 - Faire réfléchir aux inégalités et aux systèmes politiques par les situations, sans donner la leçon.
 - Un passé non rattrapé se retrouve en résumé sur la fiche de chaque personnage (lignes `R:`).
 - Tout doit être dit dans l'appli : un mot obscur a sa fiche dans `fiches.txt`.
+- Drapeaux et images historiques : jamais redessinés. On prend la vraie image (Wikimedia Commons), avec auteur et licence dans `credits.txt`, et on dit si c'est une pièce authentique, exact ou une reconstitution. Rien de connu = pas d'image.
