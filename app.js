@@ -39,7 +39,8 @@ const j = async n => { const r = await fetch('data/' + n + '.json'); if (!r.ok) 
 const anN = () => libre ? E.anL : E.an, annee = () => A[anN() - 1], DER = () => A.length;
 
 async function demarre() {
-  let rec; [F, L, CH, ROIS, DRAP, CRED, FR, FI, rec] = await Promise.all(['figures','lieux','chapitres','dirigeants','drapeaux','credits','frise','fiches','recit-01'].map(j));
+  let rec, ims; [F, L, CH, ROIS, DRAP, CRED, FR, FI, rec, ims] = await Promise.all(['figures','lieux','chapitres','dirigeants','drapeaux','credits','frise','fiches','recit-01','images'].map(j)); Images.charge(ims);
+  setTimeout(async () => { for (const u of Images.toutes()) await fetch(u).catch(() => {}); }, 4000); // gardées pour la lecture hors ligne
   G = rec.gens; A = rec.ans; QZ = rec.quiz;
   for (const p of [...F, ...G]) par[p.id] = p; for (const f of FI) fic[f.id] = f;
   for (const a of A) for (const s of a.s) mom[s.id] = {...s, an: a.a};
@@ -89,12 +90,12 @@ function suivante() { E.an++; E.ouvert = E.an; sauve(); aller('annee'); passage(
 function hub() {
   const a = annee(), lu = s => libre ? false : !!E.lus[s.id], reste = a.s.filter(s => !E.lus[s.id]).length;
   $('an-hub').textContent = 'An ' + a.a; $('intro').textContent = a.x; $('temps-libre').hidden = !libre; if (libre) { $('an-moins').disabled = a.a === 1; $('an-plus').disabled = a.a === DER(); }
-  $('moments').innerHTML = a.s.map(s => `<li><button data-s="${s.id}" class="${lu(s) ? 'lu' : ''}" style="--c:var(--${s.v})"><i>${Dessins.svg(s.d, nuit(s), '260 40 560 560')}</i><span><small>${esc(POV[s.v])}</small><strong>${esc(s.t)}</strong><small class="ou">${esc(s.q)}, ${esc(Carte.lieu(s.l)?.n || L.find(l => l.id === s.l).n)}</small></span><b>${lu(s) ? 'Vécu' : E.pg[s.id] && !libre ? 'En cours' : s.m + ' min'}</b></button></li>`).join('');
-  const lx = [...new Set([...LIEUX_LIBRES, ...a.s.filter(s => libre || E.lus[s.id] || s.d !== 'tuilerie').map(s => s.d)])];
-  $('lieux').innerHTML = lx.map(k => `<button data-lieu="${k}">${Dessins.svg(k, false, '200 0 800 600')}<b>${esc(Dessins.noms[k])}</b></button>`).join('');
+  $('moments').innerHTML = a.s.map(s => `<li><button data-s="${s.id}" class="${lu(s) ? 'lu' : ''}" style="--c:var(--${s.v})"><i>${Images.moment(s, 0, nuit(s))}</i><span><small>${esc(POV[s.v])}</small><strong>${esc(s.t)}</strong><small class="ou">${esc(s.q)}, ${esc(Carte.lieu(s.l)?.n || L.find(l => l.id === s.l).n)}</small></span><b>${lu(s) ? 'Vécu' : E.pg[s.id] && !libre ? 'En cours' : s.m + ' min'}</b></button></li>`).join('');
+  const lx = [...new Set([...LIEUX_LIBRES, ...a.s.filter(s => libre || E.lus[s.id] || s.d !== 'tuilerie').map(s => s.d)])].filter(Images.visitable);
+  $('lieux').innerHTML = lx.map(k => `<button data-lieu="${k}">${Images.lieu(k, false, true)}<b>${esc(Images.noms[k])}</b></button>`).join('');
   $('fin-annee').innerHTML = libre ? '' : a.a < DER() ? `<button class="plein large" id="suite-an">${reste ? 'Laisser passer l’année' : `Passer à l’an ${a.a + 1}`}</button><p class="petit">${reste ? `Il te reste ${plur(reste, 'moment')} à vivre. On ne revient pas en arrière.` : 'Tu as tout vécu cette année.'}</p>` : reste ? '' : `<h3>C’est tout ce qui est écrit pour l’instant</h3><p>L’an 11 arrive. En attendant, le quiz ouvre le mode libre.</p><button class="plein large" id="va-quiz">Passer le quiz</button>`;
   carteAn ||= new Carte.Vue($('mini'), {marge: [34, 30, 78, 30], pin: p => p.length === 1 ? lire(p[0].id) : ouvre(`<h2>${esc(Carte.lieu(p[0].l).n)}</h2><ul class="moments">${p.map(q => $('moments').querySelector(`[data-s="${q.id}"]`).parentNode.outerHTML).join('')}</ul>`)});
-  carteAn.t = a.a + .5; carteAn.pins = a.s.map(s => ({id: s.id, l: s.l, d: s.d, v: s.v, lu: lu(s)})); requestAnimationFrame(() => { carteAn.taille(); if (carteAn.pour !== a.a) { carteAn.pour = a.a; cadre('lyon', 0); } });
+  carteAn.t = a.a + .5; carteAn.pins = a.s.map(s => ({id: s.id, l: s.l, im: (Images.moment(s, 0, nuit(s)).match(/src="([^"]+)/) || [])[1], v: s.v, lu: lu(s)})); requestAnimationFrame(() => { carteAn.taille(); if (carteAn.pour !== a.a) { carteAn.pour = a.a; cadre('lyon', 0); } });
 }
 const cadre = (z, ms) => { document.querySelectorAll('#zones button').forEach(b => b.setAttribute('aria-pressed', b.dataset.z === z)); z === 'lyon' ? carteAn.cadre(4.68, 45.73, 4.93, 45.93, ms) : z === 'gaule' ? carteAn.cadre(-4, 41, 14, 53, ms) : carteAn.cadre(-8, 12, 114, 58, ms); };
 const nuit = s => /soir|nuit/i.test(s.q);
@@ -104,10 +105,11 @@ let M = null, pg = 0, ret = 'annee';
 const riche = s => esc(s).replace(/\{(\w+):([^}]*)\}/g, (_, i, t) => `<span role="button" tabindex="0" class="nom" data-p="${i}">${t}</span>`).replace(/\[(\w+):([^\]]*)\]/g, (_, i, t) => `<span role="button" tabindex="0" class="mot" data-f="${i}">${t}</span>`).replace(/\*([^*]+)\*/g, '<i>$1</i>');
 function lire(id) {
   M = mom[id]; pg = libre || E.lus[id] ? 0 : E.pg[id] || 0; if ($('fiche').open) $('fiche').close(); $('lecture').hidden = false;
-  $('decor').innerHTML = Dessins.svg(M.d, nuit(M)); $('decor').dataset.lieu = M.d; $('lecture').style.setProperty('--c', `var(--${M.v})`); feuille();
+  $('decor').innerHTML = ''; $('voir').hidden = !Images.visitable(M.d); $('lecture').style.setProperty('--c', `var(--${M.v})`); feuille();
 }
 function feuille() {
-  const n = M.x.length, fin = pg === n, T = $('page');
+  const n = M.x.length, fin = pg === n, T = $('page'), im = Images.moment(M, Math.min(pg, n - 1), nuit(M)), dec = $('decor');
+  if (dec.innerHTML !== im) dec.innerHTML = im; dec.classList.toggle('vide', !im);
   $('points').innerHTML = [...Array(n + 1)].map((_, i) => `<i class="${i <= pg ? 'on' : ''}"></i>`).join('');
   T.innerHTML = fin ? finMoment() : (pg ? '' : `<header><small>${esc(POV[M.v])}</small><h2>${esc(M.t)}</h2><p>${esc(M.q)} de l’an ${M.an}, ${esc(L.find(l => l.id === M.l).n)}</p></header>`) + M.x[pg].map(p => `<p>${riche(p)}</p>`).join('');
   T.scrollTop = 0; T.classList.remove('entre'); void T.offsetWidth; T.classList.add('entre');
@@ -121,9 +123,10 @@ function finMoment() {
 }
 function ferme() { $('lecture').hidden = true; M = null; if (vue === 'annee') hub(); }
 
-// Un lieu dessiné, à explorer
+// Un lieu à explorer
 function visite(k) {
-  $('lieu').hidden = false; $('lieu-nom').textContent = Dessins.noms[k]; const d = $('lieu-dessin'); d.innerHTML = `<div>${Dessins.svg(k, false)}${Dessins.points(k).map(([x, y, t, f]) => `<button data-f="${f}" style="left:${x / 12}%;top:${y / 6}%"><i></i><b>${esc(t)}</b></button>`).join('')}</div>`; $('lieu-liste').innerHTML = [...new Set(Dessins.points(k).map(p => p[3]))].map(f => `<button data-f="${f}">${esc(fic[f].t)}</button>`).join('');
+  if (!Images.visitable(k)) return; const P = Images.points[k];
+  $('lieu').hidden = false; $('lieu-nom').textContent = Images.noms[k]; const d = $('lieu-dessin'); d.innerHTML = `<div>${Images.lieu(k, false, true)}${P.map(([x, y, t, f]) => `<button data-f="${f}" style="left:${x}%;top:${y}%"><i></i><b>${esc(t)}</b></button>`).join('')}</div>`; $('lieu-liste').innerHTML = [...new Set(P.map(p => p[3]))].map(f => `<button data-f="${f}">${esc(fic[f].t)}</button>`).join('');
   requestAnimationFrame(() => { d.scrollLeft = (d.scrollWidth - d.clientWidth) / 2; });
 }
 
@@ -185,7 +188,7 @@ function pages() {
   if (mp === 'rois') { let g = '', h = '<div class="rois">'; for (const r of ROIS) { if (r.g !== g) { h += (g ? '</ul>' : '') + `<h3>${esc(r.g)}</h3><ul>`; g = r.g; } h += `<li><time>${r.a}${r.b ? ' – ' + r.b : ' – …'}</time>${r.id ? `<button data-pm="${r.id}">${esc(r.n)}</button>` : `<span>${esc(r.n)}</span>`}</li>`; } P.innerHTML = h + '</ul></div>'; }
   if (mp === 'drapeaux') P.innerHTML = DRAP.map(d => `<div class="drap">${d.f ? `<button data-img="${d.f}" aria-label="Agrandir"><img src="drapeaux/${d.f}" alt="${esc(d.n)}"></button>` : '<div class="sans">Aucun connu</div>'}<div><h3>${esc(d.n)}</h3><b>${esc(d.q)}</b> <span class="fiable">${esc(d.v)}</span><p>${esc(d.t)}</p></div>${d.i ? `<figure><button data-img="${d.i}" aria-label="Agrandir"><img src="drapeaux/${d.i}" alt="${esc(d.l)}"></button><figcaption>${esc(d.l)}</figcaption></figure>` : ''}</div>`).join('') + `<h3>D’où viennent les images</h3><ul class="credits">${CRED.map(c => `<li>${esc(c)}</li>`).join('')}</ul>`;
   if (mp === 'quiz') quiz();
-  if (mp === 'reglages') P.innerHTML = `<div class="regl"><button id="r-taille"><b>Taille du texte</b> : ${E.taille}. Touche pour changer.</button>${E.libre ? '' : '<button id="r-libre"><b>Ouvrir le mode libre tout de suite</b><br>Sans passer le quiz. Ça raconte la suite.</button>'}<button id="r-zero"><b>Recommencer depuis l’an 1</b><br>Efface tout ce que tu as vécu.</button></div><h3>D’où viennent les informations</h3><p>Les trois familles sont inventées. Le reste s’appuie surtout sur Suétone, Tacite, Dion Cassius, Flavius Josèphe, Strabon, César, Pline, les Évangiles et l’archéologie. À la fin de chaque moment, « Ce qui est vrai » sépare l’attesté, la légende et l’inventé. Une erreur de détail reste possible.</p><p>Les lieux dessinés sont des reconstitutions, pas des relevés de fouilles.</p><p>Carte : relief Terrain Tiles (Mapzen, AWS), côtes et fleuves Natural Earth, frontières historical-basemaps (A. Ourednik, GPL-3). Les forêts et les champs sont imaginés, et les limites des provinces sont approximatives.</p>`;
+  if (mp === 'reglages') P.innerHTML = `<div class="regl"><button id="r-taille"><b>Taille du texte</b> : ${E.taille}. Touche pour changer.</button>${E.libre ? '' : '<button id="r-libre"><b>Ouvrir le mode libre tout de suite</b><br>Sans passer le quiz. Ça raconte la suite.</button>'}<button id="r-zero"><b>Recommencer depuis l’an 1</b><br>Efface tout ce que tu as vécu.</button></div><h3>D’où viennent les informations</h3><p>Les trois familles sont inventées. Le reste s’appuie surtout sur Suétone, Tacite, Dion Cassius, Flavius Josèphe, Strabon, César, Pline, les Évangiles et l’archéologie. À la fin de chaque moment, « Ce qui est vrai » sépare l’attesté, la légende et l’inventé. Une erreur de détail reste Les images des lieux et des scènes sont imaginées, pas des documents d’époque.</p><p>Carte : relief Terrain Tiles (Mapzen, AWS), côtes et fleuves Natural Earth, frontières historical-basemaps (A. Ourednik, GPL-3). Les forêts et les champs sont imaginés, et les limites des provinces sont approximatives.</p>`;
 }
 function resultats() { const q = plat(fq.trim()), l = F.filter(p => (!q || plat(p.n).includes(q)) && (!fn || p.niv === fn) && (!fz || String(p.fr) === fz) && (q || !fs_ || p.ch === fs_)).sort((a, b) => a.ch - b.ch || 'OAB'.indexOf(a.niv) - 'OAB'.indexOf(b.niv) || a.b - b.b);
   $('res').innerHTML = `<p class="petit">${plur(l.length, 'figure')}</p><ul class="gens">${l.map(p => `<li><button data-pm="${p.id}">${medaille(p.niv)}<span><strong>${esc(p.n)}</strong><small>${deA(p)}. ${esc(p.role)}</small></span></button></li>`).join('')}</ul>` + (l.length ? '' : '<p>Aucun nom avec ces filtres.</p>'); }
@@ -199,7 +202,7 @@ function fiche(id) { const p = par[id]; if (p) (vue === 'page' || vue === 'menu'
 const confirme = (b, t, f) => { if (b.dataset.sur) return f(); b.dataset.sur = 1; b.innerHTML = `<b>${t}</b>`; };
 
 function clics(e) {
-  const b = e.target.closest('button,[role=button]'); if (!b) { if (e.target === $('fiche')) $('fiche').close(); if (e.target.closest('#decor')) visite(M.d); return; } const d = b.dataset, i = b.id;
+  const b = e.target.closest('button,[role=button]'); if (!b) { if (e.target === $('fiche')) $('fiche').close(); if (e.target.closest('#decor') && Images.visitable(M.d)) visite(M.d); return; } const d = b.dataset, i = b.id;
   if (d.v) return aller(d.v); if (d.img) return ouvre(`<img class="grand" src="drapeaux/${d.img}" alt="">`); if (d.s) return lire(d.s); if (d.f) return ficheVie(d.f); if (d.p) return fiche(d.p); if (d.pm) return ficheMenu(par[d.pm]); if (d.lieu) return visite(d.lieu);
   if (d.z) return cadre(d.z); if (d.th) { th = th === d.th ? '' : d.th; return carnet(); }
   if (d.mp) { if (b.classList.contains('ferme')) return ouvre('<h2>Pas encore</h2><p>Le quiz s’ouvre quand tu as vécu tous les moments de l’an 10.</p>'); mp = d.mp; return aller('page'); }

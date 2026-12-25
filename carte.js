@@ -19,7 +19,7 @@ const Carte = (() => {
   const tuile = (z, x, y) => { const n = z + '/' + x + '_' + y; let i = tuiles.get(n); if (i) { tuiles.delete(n); tuiles.set(n, i); return i; } i = new Image(); i.onload = reveil; i.src = 'carte/t/' + n + '.webp'; tuiles.set(n, i); if (tuiles.size > 110) tuiles.delete(tuiles.keys().next().value); return i; };
   const contient = (b, x, y) => x >= b[0] && x <= b[0] + b[2] && y >= b[1] && y <= b[1] + b[3];
   const kmax = (x, y) => { const z = Math.max(0, ...niv.filter(n => contient(boite(n), x, y)).map(n => n[0])); return z > 11 ? 115 : z > 10 ? 70 : z > 9 ? 40 : z > 8 ? 22 : z > 6 ? 6.5 : 1.8; };
-  const vignettes = {}, vignette = k => { if (!vignettes[k]) { const i = vignettes[k] = new Image(); i.onload = reveil; i.src = 'data:image/svg+xml,' + encodeURIComponent(Dessins.svg(k, false, '300 0 600 600').replace('<svg', '<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160"')); } return vignettes[k]; };
+  const vignettes = {}, vignette = u => { if (u && !vignettes[u]) { const i = vignettes[u] = new Image(); i.onload = reveil; i.src = u; } return vignettes[u]; };
   async function charger(L) {
     if (lance) return; lance = true;
     for (const l of L) lieux[l.id] = {...l, p: xy(l.lon, l.lat)};
@@ -138,9 +138,9 @@ const Carte = (() => {
     epingles(pris) { // les moments à vivre, avec l'image du lieu
       const c = this.c, g = []; if (!this.pins) return;
       for (const p of this.pins) { const [x, y] = this.ec(...lieux[p.l].p); if (x < -30 || y < -30 || x > this.w + 30 || y > this.h + 30) continue; const z = g.find(z => Math.hypot(z.x - x, z.y - y) < 46); if (z) z.p.push(p); else g.push({x, y, p: [p]}); }
-      for (const z of g) { const a = z.p.find(p => !p.lu) || z.p[0], r = 24, fini = z.p.every(p => p.lu), n = z.p.filter(p => !p.lu).length, i = vignette(a.d);
+      for (const z of g) { const a = z.p.find(p => !p.lu) || z.p[0], r = 24, fini = z.p.every(p => p.lu), n = z.p.filter(p => !p.lu).length, i = vignette(a.im);
         c.fillStyle = '#0006'; c.beginPath(); c.arc(z.x + 1, z.y + 4, r + 4, 0, 7); c.fill(); c.fillStyle = fini ? '#8b858d' : COUL2[a.v]; c.beginPath(); c.arc(z.x, z.y, r + 4, 0, 7); c.fill(); c.fillStyle = '#fff'; c.beginPath(); c.arc(z.x, z.y, r + 1, 0, 7); c.fill();
-        c.save(); c.beginPath(); c.arc(z.x, z.y, r - 1, 0, 7); c.clip(); if (i.complete && i.naturalWidth) c.drawImage(i, z.x - r, z.y - r, r * 2, r * 2); if (fini) { c.fillStyle = '#ffffff90'; c.fillRect(z.x - r, z.y - r, r * 2, r * 2); } c.restore();
+        c.save(); c.beginPath(); c.arc(z.x, z.y, r - 1, 0, 7); c.clip(); if (i && i.complete && i.naturalWidth) { const h = i.naturalHeight; c.drawImage(i, (i.naturalWidth - h) / 2, 0, h, h, z.x - r, z.y - r, r * 2, r * 2); } else { c.fillStyle = COUL2[a.v]; c.fillRect(z.x - r, z.y - r, r * 2, r * 2); } if (fini) { c.fillStyle = '#ffffff90'; c.fillRect(z.x - r, z.y - r, r * 2, r * 2); } c.restore();
         if (n) { c.fillStyle = '#d0141f'; c.beginPath(); c.arc(z.x + 19, z.y - 19, 11, 0, 7); c.fill(); this.mot(n, z.x + 19, z.y - 18, '700 14px Barlow,Arial,sans-serif', '#fff'); }
         pris.push([z.x - r - 5, z.y - r - 9, z.x + r + 9, z.y + r + 5]); this.zones.push({x: z.x, y: z.y, r: r + 2, pins: z.p}); }
     }

@@ -37,6 +37,8 @@ for x in L('drapeaux.txt'):
     q,a,n,k,v,t=x[:6]; D.append(dict(q=q,a=int(a),n=n,v=v,t=t,f=IMG[k] if k!='none' else ''))
     if len(x)>7: D[-1].update(i=IMG[x[6]],l=x[7])
 D.sort(key=lambda d:d['a']); dump('drapeaux.json',D)
+import hashlib
+dump('images.json',{f[:-5]:hashlib.md5(open('../images/'+f,'rb').read()).hexdigest()[:8] for f in sorted(os.listdir('../images')) if f.endswith('.webp')})
 dump('credits.json',[l.strip() for l in open('credits.txt',encoding='utf8') if l.strip()])
 dump('chapitres.json',[dict(n=int(a),t=b,s=c) for a,b,c in L('chapitres.txt')])
 ev=[dict(a=int(a),t=t) for a,t in L('frise.txt')];assert [e['a'] for e in ev]==sorted(e['a'] for e in ev);dump('frise.json',ev)
