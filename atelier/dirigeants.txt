@@ -41,6 +41,7 @@ trajan|Trajan|98|117
 |Constance Chlore|305|306
 |Constantin|306|337
 |Constant|337|350
+|Magnence|350|353
 |Constance II et Julien en Gaule|353|361
 |Julien|361|363
 |Jovien|363|364
@@ -75,6 +76,7 @@ trajan|Trajan|98|117
 |Pépin le Bref|751|768
 |Charlemagne|768|814
 |Louis le Pieux|814|840
+|Guerre entre ses fils|840|843
 |Charles le Chauve|843|877
 |Louis II le Bègue|877|879
 |Louis III et Carloman II|879|884
