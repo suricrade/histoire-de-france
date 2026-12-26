@@ -45,7 +45,7 @@ av178|Statue de Worms, 19e siècle|i
 av181|Fresque d’Andrea di Bonaiuto, Florence, 14e siècle|i
 av198|Son gisant, basilique de Saint-Denis|
 av211|Ses armoiries. Aucun portrait d’elle n’est connu|
-av222|Son tombeau|
+av222|Dessin de son tombeau|
 av225|Statue de Mayence|i
 av282|Son suicide, tableau de Silvestre David Mirys, 1805|im
 av350|Portrait peint après sa mort, 1854|
@@ -60,12 +60,12 @@ av177|Statue tardive|i
 av186|Gravure ancienne|i
 av193|Fresque de Subiaco, 13e siècle|
 av197|Son gisant, basilique de Saint-Denis|
-av200|Représentation tardive|i
+av200|Statue de l’Hôtel de Ville de Paris, 19e siècle|i
 av212|Miniature d’un manuscrit|i
-av242|Gravure ancienne|
+av242|Portrait peint|
 av243|Tableau de Théophile Hamel, 19e siècle|i
 av201|Enluminure de son époque|
-av202|Enluminure de son époque|
+av202|Détail d’un manuscrit de ses œuvres, 14e siècle|
 av309|Peintre inconnu, 18e siècle|
 av311|Dessin publié par Alexandre de Girardin, 19e siècle|
 av315|Portrait de son époque|
@@ -100,3 +100,14 @@ av124|Pièce d’argent à son nom, frappée à Paris|
 av180|Pièce de cuivre à son nom|
 av159|Enluminure du 12e siècle|
 av195|Son sceau|
+av208|Son gisant, cathédrale de Canterbury|
+av219|Vierge peinte par Jean Fouquet, vers 1456. On dit qu’il lui a donné son visage|
+av223|Autoportrait de Jean Fouquet, vers 1450|
+av281|Détail d’une gravure de son propre livre, 1613|
+av287|Portrait présumé, 1723|
+av291|Louis-Michel van Loo, 1767|
+av272|Portrait de son époque|
+av283|Gravure ancienne|
+av286|Autoportrait, 1659|
+av209|Fresque du Bargello, Florence, 14e siècle|
+av218|Sculpture de son palais, à Bourges|
