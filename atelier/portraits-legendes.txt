@@ -16,3 +16,71 @@ asiaticus|Sa mort, tableau de Raffaele Postiglione|im
 judas|Le remords de Judas, José Ferraz de Almeida Júnior, 1880|im
 sabinus|Tableau d’Étienne-Barthélémy Garnier, 1810|im
 eponine|Tableau d’Étienne-Barthélémy Garnier, 1810|im
+primus|Buste de Marc Arcis, musée des Augustins, Toulouse|i
+agricola|Statue des thermes romains de Bath, 19e siècle|i
+tacite|Statue du parlement de Vienne, vers 1900|i
+quintilien|Gravure d’Étienne-Jehandier Desrochers, 18e siècle|i
+juvenal|Gravure ancienne|i
+plutarque|Buste antique d’un philosophe, peut-être lui|
+wangmang|Gravure chinoise, vers 1600|i
+av86|Statue de Notre-Dame de Paris|i
+av92|Tête antique, Rome|
+av95|Monument de Milan, 17e siècle|i
+av111|Vitrail irlandais|i
+av105|Relief d’un sarcophage romain, où l’on a cru le reconnaître|
+av120|Porte de la mosquée du Prophète, à Médine. Beaucoup de musulmans évitent de montrer son visage|
+av127|Vitrail|i
+av132|Statue du jardin du Luxembourg, Paris, 19e siècle|i
+av133|Vitrail de la gare de Metz, 20e siècle|i
+av138|Tableau de Charles de Steuben, 19e siècle|i
+av143|L’épitaphe cachée dans son livre, 843. Aucun portrait d’elle n’est connu|
+av146|Statue de Madrid|i
+av147|Vitrail de Saint-Remi, Reims|i
+av155|Buste moderne|i
+av162|Statue du jardin du Luxembourg, Paris, 19e siècle|i
+av164|Statue de Burgos, 20e siècle|i
+av167|Son gisant, abbaye de Fontevraud|
+av174|Son gisant, abbaye de Fontevraud|
+av178|Statue de Worms, 19e siècle|i
+av181|Fresque d’Andrea di Bonaiuto, Florence, 14e siècle|i
+av198|Son gisant, basilique de Saint-Denis|
+av211|Ses armoiries. Aucun portrait d’elle n’est connu|
+av222|Son tombeau|
+av225|Statue de Mayence|i
+av282|Son suicide, tableau de Silvestre David Mirys, 1805|im
+av350|Portrait peint après sa mort, 1854|
+av382|Souvenir à la station de métro Guy Môquet, Paris|
+av74|Vitrail de Lucien Bégule, vers 1900|i
+av87|Enluminure du Moyen Âge|i
+av96|Enluminure du 14e siècle|i
+av108|Enluminure du 14e siècle|i
+av163|Enluminure du Moyen Âge|i
+av171|Tableau de Juan Correa de Vivar, 16e siècle|i
+av177|Gravure ancienne|i
+av186|Gravure ancienne|i
+av193|Fresque, Assise, 13e siècle|i
+av197|Son gisant, basilique de Saint-Denis|
+av200|Représentation tardive|i
+av212|Miniature d’un manuscrit|i
+av242|Gravure ancienne|
+av243|Tableau de Théophile Hamel, 19e siècle|i
+av201|Enluminure de son époque|
+av202|Enluminure de son époque|
+av309|Peintre inconnu, 18e siècle|
+av311|Dessin publié par Alexandre de Girardin, 19e siècle|
+av315|Portrait de son époque|
+av345|Louis-Auguste Bisson, 1849|
+av346|August Prinzhofer, 1845|
+av324|François Gérard, 1807-1808|
+av348|Photographie|
+av343|Photographie|
+av353|Gravure, 1896|i
+av356|Henry Maull et John Fox, vers 1854|
+av394|Photographie, 1931|
+av130|Miniature, vers 1112|i
+av131|Pièce d’argent frappée de son vivant, Mayence, 812-814|
+av140|Bible de Vivien, vers 845|
+av137|Lettrine d’un manuscrit|
+av134|Enluminure de Fulda, 9e siècle|
+av157|Tapisserie de Bayeux, années 1070|
+av172|Peinture, 1300|i

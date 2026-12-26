@@ -1,6 +1,7 @@
 # Légendes des portraits : data/portraits.json, d'après portraits-source.json (id -> fichier Commons, licence, auteur, date).
+# Tant que portraits/id.webp n'existe pas, le téléphone charge l'image chez Wikimedia (autorisé) et la garde.
 # Usage : python3 portraits.py   (après batir.py)
-import json,re,os
+import json,re,os,html
 S=json.load(open('portraits-source.json'));F={f['id']:f for f in json.load(open('../data/figures.json'))}
 NON=set(open('portraits-refuses.txt').read().split()) if os.path.exists('portraits-refuses.txt') else set()
 # id|légende|i (imaginé après la mort) m (montre la suite : menu seulement)
@@ -16,9 +17,14 @@ def date(t):
     if m: return int(m[-1]),re.sub(r'\b0(\d{3})\b',lambda k:'an '+k[1].lstrip('0') if len(t)==4 else k[1],t)
     m=re.search(r'\b(\d{2,3})\b',t);return (int(m[1]),t) if m and re.search('ap\\.|entre|vers',t) else (None,'')
 o={}
-for i,(fich,lic,aut,dat) in S.items():
-    if i in NON or i not in F or not os.path.exists('../portraits/%s.webp'%i): continue
+for i,(fich,lic,aut,dat,url) in S.items():
+    if i in NON or i not in F: continue
+    ici=os.path.exists('../portraits/%s.webp'%i)
     f=F[i];y,d=date(dat)
+    m=re.fullmatch(r'(\D*?)\b([IVX]+)e siècle.*',d)
+    if m: d='%de siècle'%rom(m[2])
+    elif d and (len(d)>24 or re.search('[a-zA-Z.]{3}|-\\d\\d$',re.sub('[Vv]ers|entre|années|avant|après','',d))): d=str(y)
+    d=re.sub(r'\bVers','vers',d);aut=html.unescape(aut);aut=re.sub(r'[Aa]nonyme.*|[Aa]nonymous.*|.*non identifié.*|.*pas pu être.*|Unidentified.*|Unknown.*|Inconnu.*|Original téléversé par |photographer: |Photographe inconnu|User:|\[1\].*|\(Life time.*?\)|w:| 2006$|Lieu de naiss.*','',aut);aut=aut.split(' / ')[0]
     aut=re.sub(r'(Auteur|Artiste) inconnu.*|Anonyme.*|Unknown.*','',aut).strip(' ,;.');aut='' if re.search(r'Propre travail|http|talk\)',aut) else aut[:70]
     mort=f['d'] if f['d'] is not None else 9999
     # date moderne et personne ancienne : l'auteur cité est le photographe de l'œuvre
@@ -27,7 +33,7 @@ for i,(fich,lic,aut,dat) in S.items():
     if i in MAIN: s=MAIN[i][0]+('' if libre or not aut else '. Photo : '+aut)
     elif photo: s='Photo de l’œuvre : '+aut if aut else 'Œuvre ancienne, auteur inconnu'
     else: s=', '.join(x for x in [aut or 'Auteur inconnu',d] if x)
-    r=dict(f=i+'.webp',s='%s. Wikimedia Commons, %s.'%(s,'domaine public' if re.search('Public|CC0|restric',lic) else lic.replace('Attribution','libre avec mention de l’auteur')))
+    r=dict(f='portraits/'+i+'.webp' if ici else url,s='%s. Wikimedia Commons, %s.'%(s,'domaine public' if re.search('Public|CC0|restric',lic) else lic.replace('Attribution','libre avec mention de l’auteur')))
     if i in MAIN:
         for c in MAIN[i][1]: r[c]=1
     elif y and y<=2030 and not photo and y>mort+30: r['i']=1
