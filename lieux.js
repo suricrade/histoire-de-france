@@ -2,7 +2,7 @@
 // l-frene (un lieu), l-lyon-nuit (le même la nuit), s-1d-0 (un moment, à partir de telle page).
 const Images = (() => {
   let liste = {};
-  const noms = {frene: 'La ferme du Frêne', maison: 'Dans la maison', lyon: 'Une rue de Lugdunum', atelier: 'L’atelier des Faber', bains: 'Les bains', villa: 'La villa des Taurus', rome: 'Rome', nazareth: 'Nazareth', foret: 'Au-delà du Rhin', tuilerie: 'La terre rouge'};
+  const noms = {frene: 'La ferme du Frêne', maison: 'Dans la maison', lyon: 'Une rue de Lugdunum', atelier: 'L’atelier des Faber', bains: 'Les bains', villa: 'La villa des Taurus', rome: 'Les rues de Rome', palais: 'Le palais d’Auguste', forum: 'Le forum de Rome', autel: 'L’autel des Trois Gaules', quais: 'Les quais de la Saône', vienna: 'Vienna', massilia: 'Massilia', jerusalem: 'Jérusalem', changan: 'Chang’an, en Chine', camp: 'Le camp de Vetera', nazareth: 'Nazareth', foret: 'Au-delà du Rhin', tuilerie: 'La terre rouge'};
   // Points à toucher, en pourcentage de l'image
   const points = {
     frene: [[50, 20, 'L’arbre', 'source'], [84, 36, 'La maison', 'maison'], [18, 47, 'Le grenier', 'manger'], [34, 78, 'Les cochons', 'porc'], [73, 77, 'L’eau', 'source'], [48, 62, 'Le banc du vieux', 'druide'], [14, 85, 'Les bêtes', 'chien'], [67, 60, 'Cheveux et habits', 'cheveux'], [92, 62, 'Être belle ici', 'beaute']],

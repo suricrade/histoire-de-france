@@ -30,7 +30,7 @@ R:carantos|Il a donné à Nertomara une cuillère sculptée d'une vague. Il refu
 R:matugenos|Il compte tout avec des cailloux. Il en a mis un de trop.
 R:bellicus|Il commande une armée de moutons contre les Germains.
 R:nertomara|Heureuse. Elle épouille son mari.
-@4b|D|rome|rome|Le 26 juin|Il ne reste plus que lui
+@4b|D|rome|palais|Le 26 juin|Il ne reste plus que lui
 La lettre est arrivée en mars. Caius est mort en Asie, d'une blessure stupide, dix-huit mois après son frère. Il avait vingt-deux ans.
 {auguste:Auguste} a tout gagné, sauf un fils. Il avait un neveu : mort à dix-neuf ans. Un gendre et ami, Agrippa : mort. Deux petits-fils : morts.
 Dans la maison sur la colline, on a rangé les affaires des garçons. Dans un coffre, il y a deux cahiers d'écriture. Deux enfants qui imitent la main de leur grand-père. On ne distingue plus qui a écrit quoi.
@@ -334,7 +334,7 @@ C'est la première fois qu'il le dit. {jesus:Le garçon} le regarde, étonné, e
 V:Attesté : la chute d'Archélaos, le recensement de Quirinius en l'an 6 et le soulèvement de Judas le Galiléen (Flavius Josèphe). Que Jésus l'ait écouté n'est écrit nulle part. Mais il a grandi à quelques heures de marche de là.
 R:jesus|Une dizaine d'années. Il a entendu un révolté crier qu'on n'a qu'un seul maître.
 R:archelaus|Prince de Judée si brutal que ses sujets l'ont dénoncé. Rome l'a chassé.
-@6e|M|vienna|lyon|En octobre|Un roi en promotion
+@6e|M|vienna|vienna|En octobre|Un roi en promotion
 — C'est lui ?
 — C'est lui.
 Sur le quai de Vienna, à une journée de marche au sud de Lugdunum, tout le monde fait semblant de décharger des amphores pour mieux regarder. L'homme qui descend de la barque porte une tunique brodée tachée de sel et une barbe d'Oriental. Quatre soldats l'encadrent.

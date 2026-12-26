@@ -16,9 +16,10 @@ Format : 1344 x 768. `python3 images.py source.png nom` puis `python3 batir.py`,
 Début de chaque description : `Cinematic film still from a historical drama, 35mm, natural light.`
 
 ## Ordre
-1. Lieux manquants : atelier, lyon, villa, rome, nazareth, bains, foret, tuilerie.
-1 bis. Lieux qui partagent l'image d'un autre et méritent la leur : l'autel de Condate, Vienna, Massilia, Jérusalem et son Temple, Chang'an.
-2. An 1, une image par moment, puis une par page. Ensuite an 2, an 3...
+Règle : un lieu réel = son image à lui. Jamais Rome à la place de Marseille, ni Lyon à la place de Vienne.
+1. Les lieux de l'histoire (ans 1 à 10), clé `d` des moments : lyon (jour), atelier, palais (la maison simple d'Auguste sur le Palatin), rome (rue populaire, immeubles), nazareth, villa, autel (Condate : deux colonnes, victoires, procession), quais (Saône, soir), forum, bains, massilia (vieux port grec), jerusalem (le Temple d'Hérode, blanc et or), changan (terre battue, bois, dynastie Han), vienna (quai du Rhône, temple), camp (Vetera : bois, terre, pluie, tentes de cuir), foret, tuilerie.
+2. Les lieux à visiter pour sentir l'époque : le marché, la taverne, la boulangerie, le forum de Lugdunum, les latrines publiques, l'école sous le portique, l'appartement en étage, le port aux amphores, le potier, la route et ses voyageurs, le champ à la moisson, la source sacrée, la nécropole au bord de la route, l'étable, le chantier d'aqueduc.
+3. An 1, une image par moment, puis une par page. Ensuite an 2, an 3...
 
 ## Personnages (an 1 ; vieillir d'année en année), à recopier mot pour mot
 - Cintugnatos : lean tall Gaulish farmer aged 31, long drooping straw-coloured moustache, shaved chin, shoulder-length straw hair, gaunt weathered face, brown and ochre checked wool tunic, grey wool trousers

@@ -106,7 +106,7 @@ En bas, on entend Philon demander si tout va bien.
 V:Attesté : le théâtre de Lyon est augustéen, les comptoirs de cuisine de rue sont partout dans les villes romaines, les lampes à scène érotique sont un objet banal. Les logements étroits au-dessus des boutiques sont connus surtout à Pompéi et Ostie : on les imagine ici.
 R:prisca|Elle a annoncé sa grossesse à Lucius.
 R:lucius|Il va être père. Il s'est cogné à la poutre en l'apprenant.
-@1e|R|condate|villa|Le premier août|Soixante peuples
+@1e|R|condate|autel|Le premier août|Soixante peuples
 Soixante peuples gaulois montent la pente en procession, et Caius Julius Taurus transpire sous sa toge.
 Une toge, c'est cinq mètres de laine blanche qu'on ne peut pas mettre seul, qui tombe dès qu'on lève le bras et qui signale à tout le monde qu'on n'a rien à porter soi-même. C'est exactement pour ça qu'on l'aime.
 Chaque 1ᵉʳ août, les délégués de toute la Gaule chevelue se réunissent ici, à Condate, là où la Saône rejoint le Rhône. [autel:Un autel immense], deux colonnes surmontées de Victoires, les noms des soixante peuples gravés. On sacrifie à Rome et à l'empereur. On discute. On se plaint, poliment. On mange énormément.
@@ -124,7 +124,7 @@ R:taurus|Riche propriétaire, petit-fils d'un guerrier rallié à César. Il rep
 R:vitalis|Vingt-deux ans. Elle se tait beaucoup et n'en pense pas moins.
 R:severus|Trois ans. Il s'est endormi pendant la cérémonie.
 R:hilarus|Esclave des Taurus. Son nom veut dire « le joyeux ». Il ne l'a pas choisi.
-@1f|P|condate|lyon|Le même soir, en contrebas|La fille du passeur
+@1f|P|condate|quais|Le même soir, en contrebas|La fille du passeur
 Vindulos est venu vendre des fromages. Il lui en reste neuf et il s'en fiche complètement.
 Il s'est lavé les cheveux à [cheveux:l'eau de chaux], ce matin, pour les éclaircir. Ils tiennent droit comme une crinière. Il a la peau du crâne en feu et il se trouve irrésistible.
 La fille, de l'autre côté du cochon, le regarde. Vindulos rentre le ventre. Il n'en a pas, mais on ne sait jamais.
@@ -156,7 +156,7 @@ Le vieux hoche la tête. Ça veut dire « la grande force ». Il lève les yeux 
 V:Attesté : les cheveux éclaircis à l'eau de chaux (Diodore), Nertomarus et Nertomara, de vrais noms gaulois. On ne connaît presque rien des rencontres entre jeunes paysans gaulois : cette soirée est imaginée à partir de ce qu'on sait des fêtes et des marchés.
 R:vindulos|À la fête du 1ᵉʳ août, il a rencontré Nertomara, la fille du passeur. Il est fichu.
 R:nertomara|Fille du passeur de la Saône. Elle a déjà jeté deux hommes à l'eau.
-@1g|D|rome|rome|En septembre|L'homme aux quatre tuniques
+@1g|D|rome|palais|En septembre|L'homme aux quatre tuniques
 Le maître du monde se réveille mal. Il a un petit lit bas, dans une petite chambre, la même depuis quarante ans, été comme hiver. {auguste:Auguste} a soixante-deux ans. [auguste:Il dort sept heures, en morceaux.] Quand il n'y arrive pas, il fait venir quelqu'un pour lui lire des histoires.
 On s'attend à un géant. C'est un homme plutôt petit, qui porte des semelles épaisses. Les dents écartées, abîmées. Les sourcils qui se touchent. Des yeux clairs dont il est très fier : il aime que les gens baissent les leurs, comme devant le soleil.
 L'hiver, il met quatre tuniques l'une sur l'autre, plus une chemise de laine, plus des bandes autour des cuisses. Le maître du monde est frileux.
@@ -279,7 +279,7 @@ Elle arrache un bouton de son manteau et le jette. On ne l'entend pas toucher le
 V:Attesté : la dot égalée par le mari et gardée au survivant, c'est César qui l'écrit, à propos des Gaulois en général. Les offrandes jetées dans les sources sont retrouvées par centaines par les archéologues. Inventé : le reste, et surtout l'arbre.
 R:vindulos|Il a demandé Nertomara en mariage au milieu de la Saône. Elle a dit oui.
 R:nertomara|Fiancée à Vindulos. Elle apporte une vache, une barque et un chaudron.
-@2d|D|massilia|rome|Le 20 août|Le premier petit-fils
+@2d|D|massilia|massilia|Le 20 août|Le premier petit-fils
 La chambre donne sur le port de Marseille. Il fait une chaleur blanche. Lucius César a dix-huit ans, des cernes violets, et une fièvre que six médecins regardent sans la comprendre.
 Il partait en Espagne rejoindre l'armée. C'était une étape. On devait repartir le lendemain.
 Il demande de la neige. On lui en trouve, en plein août, descendue des Alpes à dos de mulet dans de la paille. C'est la dernière chose qu'il demande.
@@ -297,7 +297,7 @@ V:Attesté : Lucius César est mort à Marseille le 20 août de l'an 2, et Tibè
 R:auguste|Il a perdu Lucius, l'un de ses deux héritiers, mort de fièvre à Marseille.
 R:tibere|Autorisé à rentrer de Rhodes, à condition de ne se mêler de rien.
 R:livie|On murmure que la mort du jeune Lucius l'arrange.
-@2e|W|changan|rome|À l'automne, à l'autre bout du monde|Cinquante-neuf millions
+@2e|W|changan|changan|À l'automne, à l'autre bout du monde|Cinquante-neuf millions
 À neuf mille kilomètres de Lugdunum, un homme pose son pinceau. Il vient d'écrire un nombre sur une latte de bambou : cinquante-neuf millions, cinq cent quatre-vingt-quatorze mille, neuf cent soixante-dix-huit.
 C'est le nombre de Chinois. Quelqu'un les a comptés. Tous.
 La capitale s'appelle [chine:Chang'an]. Ses murs entourent encore plus de terrain que ceux de Rome, et chacune des deux villes n'a de l'autre qu'une légende. À Rome, on dit que la soie pousse sur des arbres, chez un peuple très loin à l'est. Ici, on dit qu'il y a à l'ouest un grand royaume, honnête, où les gens ressemblent un peu à des Chinois.
@@ -397,7 +397,7 @@ V:Attesté : le raclage à l'huile et au strigile, la vente de la crasse des gla
 R:prisca|Elle cherche comment ne pas tomber enceinte chaque année. On lui a conseillé le miel, la laine, et d'éternuer.
 R:lucius|Il sent la forge. On l'a mis au bain.
 R:philon|Il gratte le dos de son maître.
-@3d|D|rome|rome|Un matin de foule|Le feu et l'eau
+@3d|D|rome|palais|Un matin de foule|Le feu et l'eau
 Ils sont des milliers devant le palais, et ils crient un prénom de femme.
 *Julia !*
 Julia est la fille d'{auguste:Auguste}. Sa seule enfant. Quarante et un ans, drôle, cultivée, insolente. Il l'a mariée trois fois, à qui l'arrangeait. La troisième fois, avec {tibere:Tibère}, qui en aimait une autre.

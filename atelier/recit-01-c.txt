@@ -128,7 +128,7 @@ V:Attesté : les auxiliaires gaulois, des milliers d'hommes au service de Rome, 
 R:bellicus|Engagé à seize ans dans l'armée romaine, sur le Rhin. Il emporte une cuillère de son grand-père et la description de son oncle.
 R:cintugnatos|Son fils aîné est parti à l'armée.
 R:matugenos|Il a passé une journée dans l'arbre pour empêcher son frère de partir. Il commande maintenant les moutons et le chien.
-@8b|W|jerusalem|nazareth|À Pâque|Trois jours
+@8b|W|jerusalem|jerusalem|À Pâque|Trois jours
 Ils sont montés à Jérusalem pour la fête, comme chaque année. Quatre jours de marche, à plusieurs familles, avec des ânes, des chants et des ampoules.
 Le garçon a douze ans, treize peut-être. Il n'a presque pas parlé en route.
 Quand la ville apparaît, on se tait. [temple:Le Temple] est là-haut, blanc et or, si brillant au soleil qu'on doit détourner les yeux. On dit qu'il y a cent mille personnes de plus dans les rues. Ça sent l'agneau grillé, l'encens et le sang.
@@ -182,7 +182,7 @@ V:Attesté : l'exil d'Ovide à la fin de l'an 8, « un poème et une erreur » (
 R:prisca|Elle cache chez elle un livre interdit d'Ovide. Elle a dit à Lucius : « On se tait déjà assez dans cette maison. »
 R:ovide|Le poète le plus célèbre de Rome a été exilé au bord de la mer Noire, pour « un poème et une erreur ».
 R:auguste|Il a exilé sa petite-fille Julia et le poète Ovide.
-@8d|P|vetera|foret|En novembre|Des chaussures
+@8d|P|vetera|camp|En novembre|Des chaussures
 Bellicus a des chaussures. Avec des clous dessous. Quatre-vingt-dix clous. Il les a comptés, comme aurait fait Matugenos.
 Il est à Vetera, sur le Rhin. Un camp grand comme une ville, tout en bois et en lignes droites. En face, de l'autre côté de l'eau grise, il y a des arbres. Jusqu'où ? Personne ne sait. Ça s'appelle la Germanie.
 On se lève avant le jour. On marche trente kilomètres avec trente kilos. On plante des pieux, on creuse un fossé, on dort dedans, on rebouche le fossé. On recommence.
@@ -207,7 +207,7 @@ R:bellicus|Soldat à Vetera, sur le Rhin. Il a des chaussures à clous, sept com
 R:arminius|Prince germain et officier romain, homme de confiance de Varus. Il regarde beaucoup l'autre rive.
 R:varus|Gouverneur de Germanie. Il croit que les Germains s'habituent aux impôts.
 =9|Bonne nouvelle : la guerre des Balkans est finie. On prépare des fêtes à Rome. Les couronnes de laurier sont déjà coupées.
-@9b|W|changan|rome|En janvier|L'homme vertueux
+@9b|W|changan|changan|En janvier|L'homme vertueux
 Le petit empereur est mort il y a trois ans. Il avait treize ans. On parle d'un vin épicé, offert pour la fête.
 On en a choisi un autre. Un bébé. Et cette année, {wangmang:Wang Mang} lui prend les mains, il pleure, de vraies larmes, et il explique que le Ciel lui ordonne de monter sur le trône à sa place.
 Le vieux fonctionnaire aux bambous baisse la tête avec les autres.
@@ -224,7 +224,7 @@ Le vieux range son pinceau.
 — Une idée juste ? dit-il. Ça dépend. Combien de gens sont payés pour qu'elle échoue ?
 V:Attesté : le coup d'État, les larmes, la réforme des terres et l'interdiction de vendre des esclaves, avec la comparaison des enclos à bétail (Livre des Han). Certains y ont vu un socialiste avant l'heure, d'autres un hypocrite. Les historiens se disputent encore.
 R:wangmang|Il a pris le trône de Chine en pleurant. Il interdit la vente des terres et des esclaves.
-@9a|D|rome|rome|En été|Faites des enfants
+@9a|D|rome|forum|En été|Faites des enfants
 {auguste:Auguste} a fait mettre les hommes en deux groupes, sur le forum. À gauche, les mariés. À droite, les célibataires.
 Il regarde à droite. Il y en a beaucoup plus. Il est furieux.
 — Comment dois-je vous appeler ? Des hommes ? Vous n'en faites pas le travail. Des citoyens ? Vous laissez mourir la cité !
@@ -268,7 +268,7 @@ V:Attesté : la trahison d'Arminius, l'avertissement du chef Ségeste, trois jou
 R:bellicus|Rescapé du massacre de Teutoburg. Il a perdu deux doigts et tous ses compagnons de tente.
 R:arminius|Il a trahi Varus et détruit trois légions en trois jours.
 R:varus|Trompé par Arminius, il s'est tué sur son épée dans la forêt de Teutoburg.
-@9d|D|rome|rome|En octobre|Rends-moi mes légions
+@9d|D|rome|palais|En octobre|Rends-moi mes légions
 Les couronnes de laurier étaient prêtes. Cinq jours après l'annonce de la victoire dans les Balkans, un cavalier entre dans Rome. Il n'a pas dormi.
 {auguste:Auguste} écoute. Il se lève. Il marche jusqu'à la porte et il se cogne la tête contre le bois. Une fois. Deux fois.
 — Varus ! Rends-moi mes légions !
@@ -336,7 +336,7 @@ R:bellicus|Vivant, à Vetera. Sa famille l'a cru mort pendant deux mois.
 R:litugena|Elle a appris que son fils était vivant. Elle a retourné le bol.
 R:nertomara|Heureuse pour Litugena. Elle continue de remplir son bol, seule.
 R:matugenos|Onze ans. Il a couru autour de l'arbre quand il a su que son frère vivait.
-@10b|D|rome|rome|Le 16 janvier|La Concorde
+@10b|D|rome|forum|Le 16 janvier|La Concorde
 {tibere:Tibère} inaugure un temple. Il l'a payé avec l'argent de ses guerres. Il l'a consacré à la Concorde, la déesse des gens qui s'entendent bien.
 Toute la famille est là. {auguste:Auguste}, qui a fini par se raser. {livie:Livie}, droite comme une épée. {germanicus:Germanicus}, et sa femme Agrippine, qui a déjà [agrippine:deux garçons] et un regard de général.
 Tout le monde sourit pour les sculpteurs. Il manque une Julia. Il manque l'autre Julia. Il manque trois petits-fils. Dans le discours, on parle beaucoup d'union.
