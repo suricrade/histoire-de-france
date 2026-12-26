@@ -23,8 +23,8 @@ quintilien|Gravure d’Étienne-Jehandier Desrochers, 18e siècle|i
 juvenal|Gravure ancienne|i
 plutarque|Buste antique d’un philosophe, peut-être lui|
 wangmang|Gravure chinoise, vers 1600|i
-av86|Statue de Notre-Dame de Paris|i
-av92|Tête antique, Rome|
+av86|Statue de Notre-Dame de Paris : la légende dit qu’il a porté sa tête|im
+av92|Statue antique, Rome|
 av95|Monument de Milan, 17e siècle|i
 av111|Vitrail irlandais|i
 av105|Relief d’un sarcophage romain, où l’on a cru le reconnaître|
@@ -51,9 +51,9 @@ av282|Son suicide, tableau de Silvestre David Mirys, 1805|im
 av350|Portrait peint après sa mort, 1854|
 av382|Souvenir à la station de métro Guy Môquet, Paris|
 av74|Vitrail de Lucien Bégule, vers 1900|i
-av87|Enluminure du Moyen Âge|i
+av87|Son martyre, enluminure du Moyen Âge|im
 av96|Enluminure du 14e siècle|i
-av108|Enluminure du 14e siècle|i
+av108|Vitrail du 14e siècle|i
 av163|Enluminure du Moyen Âge|i
 av171|Tableau de Juan Correa de Vivar, 16e siècle|i
 av177|Gravure ancienne|i
@@ -84,3 +84,6 @@ av137|Lettrine d’un manuscrit|
 av134|Enluminure de Fulda, 9e siècle|
 av157|Tapisserie de Bayeux, années 1070|
 av172|Peinture, 1300|i
+av101|Son baptême, ivoire sculpté, 9e siècle|i
+av109|Le baptême de Clovis, Maître de Saint Gilles, vers 1500|i
+av106|Son anneau, qui portait son visage|
