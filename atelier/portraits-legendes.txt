@@ -49,7 +49,7 @@ av222|Dessin de son tombeau|
 av225|Statue de Mayence|i
 av282|Son suicide, tableau de Silvestre David Mirys, 1805|im
 av350|Portrait peint après sa mort, 1854|
-av382|Souvenir à la station de métro Guy Môquet, Paris|
+av382|Affiche avec sa photo, station de métro Guy Môquet, Paris|
 av74|Vitrail de Lucien Bégule, vers 1900|i
 av87|Son martyre, enluminure du Moyen Âge|im
 av96|Enluminure du 14e siècle|i
@@ -67,8 +67,8 @@ av243|Tableau de Théophile Hamel, 19e siècle|i
 av201|Enluminure de son époque|
 av202|Détail d’un manuscrit de ses œuvres, 14e siècle|
 av309|Peintre inconnu, 18e siècle|
-av311|Dessin publié par Alexandre de Girardin, 19e siècle|
-av315|Portrait de son époque|
+av311|Tableau attribué à Alexandre de Girardin, 19e siècle|
+av315|Gravure ancienne|
 av345|Louis-Auguste Bisson, 1849|
 av346|August Prinzhofer, 1845|
 av324|François Gérard, 1807-1808|
@@ -111,3 +111,8 @@ av283|Gravure ancienne|
 av286|Autoportrait, 1659|
 av209|Fresque du Bargello, Florence, 14e siècle|
 av218|Sculpture de son palais, à Bourges|
+av304|Tableau de Jean-Marc Nattier, 1755|
+av351|Les frères Lumière ensemble, vers 1895|
+av352|Les frères Lumière ensemble, vers 1895|
+av342|Autoportrait, 1887|
+av385|Photographies de la police, 17 avril 1919|
