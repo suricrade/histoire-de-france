@@ -31,12 +31,12 @@ av105|Relief d’un sarcophage romain, où l’on a cru le reconnaître|
 av120|Porte de la mosquée du Prophète, à Médine. Beaucoup de musulmans évitent de montrer son visage|
 av127|Vitrail|i
 av132|Statue du jardin du Luxembourg, Paris, 19e siècle|i
-av133|Vitrail de la gare de Metz, 20e siècle|i
-av138|Tableau de Charles de Steuben, 19e siècle|i
+av133|Statue de la gare de Metz, début du 20e siècle|i
+av138|Détail d’un tableau de Charles de Steuben, 19e siècle|i
 av143|L’épitaphe cachée dans son livre, 843. Aucun portrait d’elle n’est connu|
 av146|Statue de Madrid|i
 av147|Vitrail de Saint-Remi, Reims|i
-av155|Buste moderne|i
+av155|Illustration moderne|i
 av162|Statue du jardin du Luxembourg, Paris, 19e siècle|i
 av164|Statue de Burgos, 20e siècle|i
 av167|Son gisant, abbaye de Fontevraud|
@@ -54,11 +54,11 @@ av74|Vitrail de Lucien Bégule, vers 1900|i
 av87|Son martyre, enluminure du Moyen Âge|im
 av96|Enluminure du 14e siècle|i
 av108|Vitrail du 14e siècle|i
-av163|Enluminure du Moyen Âge|i
+av163|Tableau du 19e siècle|i
 av171|Tableau de Juan Correa de Vivar, 16e siècle|i
-av177|Gravure ancienne|i
+av177|Statue tardive|i
 av186|Gravure ancienne|i
-av193|Fresque, Assise, 13e siècle|i
+av193|Fresque de Subiaco, 13e siècle|
 av197|Son gisant, basilique de Saint-Denis|
 av200|Représentation tardive|i
 av212|Miniature d’un manuscrit|i
@@ -83,7 +83,20 @@ av140|Bible de Vivien, vers 845|
 av137|Lettrine d’un manuscrit|
 av134|Enluminure de Fulda, 9e siècle|
 av157|Tapisserie de Bayeux, années 1070|
-av172|Peinture, 1300|i
+av172|Vitrail de la basilique de Saint-Denis|
 av101|Son baptême, ivoire sculpté, 9e siècle|i
 av109|Le baptême de Clovis, Maître de Saint Gilles, vers 1500|i
 av106|Son anneau, qui portait son visage|
+av149|Dessin de son sceau|
+av166|Son sceau|
+av175|Son sceau|
+av176|Son sceau|
+av168|Son sceau, 1180|
+av184|Son sceau, 1211|
+av136|Pièce d’or de son règne. Aucun portrait de lui n’est connu|
+av135|Pièce d’argent à son nom. Aucun portrait sûr de lui n’est connu|
+av150|Pièce d’argent à son nom|
+av124|Pièce d’argent à son nom, frappée à Paris|
+av180|Pièce de cuivre à son nom|
+av159|Enluminure du 12e siècle|
+av195|Son sceau|
