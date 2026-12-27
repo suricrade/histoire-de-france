@@ -27,3 +27,9 @@
 - Arbres (`arbre.js`) : une ligne par génération, le couple relié par « mariés », les enfants descendent du milieu du couple. Ceux qui vivent là sans être de la famille sont rangés à part.
 - Le sens et l'origine de chaque prénom sont dans `noms-01.txt` et s'affichent sur la fiche. Un Gaulois non citoyen n'a qu'un nom, un citoyen romain en a trois, une Romaine porte celui de son père.
 - Chaque vraie personne nommée est écrite en or, argent ou bronze, partout et à chaque fois (automatique). Quelqu'un de réel nommé en passant va dans `cites-01.txt`, sans date de mort ni suite si l'histoire n'y est pas encore. Or : connu de presque tous aujourd'hui. Argent : connu des amateurs. Bronze : presque oublié.
+
+## Incarner (retour sur l'an 1)
+- Ce n'est pas la belle vie : peur de l'impôt, de la dette, de la faim, de l'accouchement, du maître. Chaque scène dit ce que quelqu'un veut, et ce qu'il risque. On pleure, on désire, on a honte, et on le voit.
+- Un dialogue doit sonner vrai : on répond à ce qu'on vous dit. Pas de devinette, pas de bon mot gratuit, pas de blague qui revient (comme le nez sur la pièce).
+- Un objet inconnu se décrit avant de servir : ce que c'est, sa taille, où est le dessin.
+- Le désir et la séduction font partie de la vie, entre adultes, dits clairement et sans scène pornographique. Le corps de chacun est décrit une fois dans l'histoire et en détail dans `corps-01.txt` (pour un enfant : taille et santé seulement).

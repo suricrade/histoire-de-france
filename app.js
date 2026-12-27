@@ -153,7 +153,7 @@ function gens() {
   if (!reels && fam.length) Arbre.montre($('proches'), fam);
 }
 // La fiche d'un personnage inventé, telle qu'elle est à cet instant de l'histoire
-const LIGNES = [['nom', 'Son nom'], ['allure', 'À quoi il ressemble', 'À quoi elle ressemble'], ['habits', 'Ses habits'], ['caractere', 'Son caractère'], ['aime', 'Ce qu’il aime', 'Ce qu’elle aime'], ['craint', 'Ce qu’il craint', 'Ce qu’elle craint'], ['journee', 'Une journée']];
+const LIGNES = [['nom', 'Son nom'], ['allure', 'À quoi il ressemble', 'À quoi elle ressemble'], ['corps', 'Son corps'], ['habits', 'Ses habits'], ['caractere', 'Son caractère'], ['aime', 'Ce qu’il aime', 'Ce qu’elle aime'], ['craint', 'Ce qu’il craint', 'Ce qu’elle craint'], ['journee', 'Une journée']];
 const ELLES = ['divixta','litugena','nertomara','suadugena','prisca','cassia','vitalis','taurina','secunda'];
 const qui = (p, an) => Object.assign({}, ...(PE[p.id] || []).filter(e => !e.m || mom[e.m].an < an || mom[e.m].an === an && (libre || E.lus[e.m])));
 const portraitEcrit = (p, an) => { const q = qui(p, an), e = +ELLES.includes(p.id); return `<p><b>Métier :</b> ${esc(q.metier)}.</p><dl class="perso">${LIGNES.filter(l => q[l[0]]).map(l => `<dt>${l[1 + (e && l[2] ? 1 : 0)]}</dt><dd>${esc(q[l[0]])}.</dd>`).join('')}</dl><div class="vrai"><strong>À l’époque</strong>${esc(q.epoque)}.</div>`; };

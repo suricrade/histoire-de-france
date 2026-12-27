@@ -1,0 +1,26 @@
+# id|moment (vide = dès le début)|taille, poids, silhouette, visage, cheveux. Adultes et enfants ; pour un enfant, seulement sa taille et sa santé.
+carantos||1 m 64, 58 kilos. Il a rapetissé avec l'âge et son dos s'est courbé. Maigre, les épaules encore larges, la peau tannée comme du cuir. Le crâne dégarni sur le dessus, de longs cheveux blancs derrière. Un long visage, de grandes oreilles, six dents
+divixta||1 m 54, 60 kilos. Large de hanches, le ventre mou de neuf grossesses, une grosse poitrine tombante d'avoir beaucoup allaité. Le visage carré, le nez fort, des mains d'homme. Il lui manque quatre dents
+cintugnatos||1 m 70, 63 kilos. Sec, les côtes visibles, des muscles longs et durs, un peu de poils blonds sur le torse. Le visage étroit, les pommettes hautes, un grand front. Tous ses cheveux
+litugena||1 m 55, 53 kilos. Petite et solide, les hanches larges, les mollets musclés. Une poitrine lourde et tombante, aux aréoles larges et brunes depuis ses grossesses, des vergetures blanches sur le ventre. Le visage rond, le nez court
+vindulos||1 m 71, 67 kilos. Les épaules larges, le ventre plat, bien musclé, la peau claire qui brûle au soleil. La mâchoire carrée, le nez droit, une petite cicatrice au menton, toutes ses dents
+vindulos|10d|1 m 71, à peine plus de 50 kilos. On lui voit les côtes et les os des épaules, mais il a le dos et les bras durs comme du bois. Les cheveux rasés, la barbe sale, deux dents cassées
+nertomara||1 m 66, 70 kilos : très grande pour l'époque. Le dos et les bras musclés par la rame, la taille épaisse, les hanches larges, les cuisses fortes. Une poitrine ronde et ferme, aux aréoles petites et roses. Le visage large, les joues rouges, les sourcils épais
+bellicus||Petit pour ses neuf ans, et mince. Il mange à sa faim la moitié de l'année
+bellicus|8a|1 m 67, 56 kilos. Il a poussé trop vite, il est tout en bras et en jambes. Le visage encore doux, le nez de son père
+bellicus|9c|1 m 67, 60 kilos, plus musclé qu'avant. Deux doigts en moins. Le visage s'est creusé
+matugenos||Tout petit, les joues rondes, les jambes un peu arquées
+matugenos|8a|Petit et maigre pour son âge, mais solide
+suadugena||Petite, le ventre rond les mois où l'on mange mal
+carantillos||Un bébé costaud
+lucius||1 m 63, 68 kilos. Pas grand, mais large du dos et des bras, avec un petit ventre. Poilu, le torse brun. Le visage rond, le menton court, le front qui se dégarnit déjà sur les côtés
+prisca||1 m 52, 46 kilos. Petite et fine, la taille marquée, des hanches rondes. De petits seins, aux aréoles brunes. Le visage en triangle, de grands yeux noirs, le nez un peu busqué, des sourcils épais que toutes les Romaines lui envient
+lucius2||Un enfant solide, bien nourri, plus grand que ceux du Frêne au même âge
+cassia||Petite et ronde, bien nourrie
+philon||1 m 68, 62 kilos. Mince et droit, les bras secs et précis. Très poilu, la barbe serrée. Le visage long, les yeux enfoncés, quelques cheveux gris sur les tempes. Une marque de fer, ancienne, à la cheville
+taurus||1 m 68, 84 kilos. Le ventre rond, les bras mous, la peau douce et claire. Le visage plein, un double menton. Il commence à perdre ses cheveux et il les coiffe vers l'avant, comme César
+vitalis||1 m 57, 47 kilos. Mince, les épaules étroites, la peau très blanche, sans un poil, comme le veut la mode de Rome. Une petite poitrine, haute, aux aréoles pâles. Le visage fin, le cou long, le menton pointu
+severus||Grand pour son âge et bien nourri
+taurina||Grande pour son âge, bien nourrie
+secunda||1 m 53, 50 kilos. Maigre du dos et des bras, avec une poitrine gonflée de lait et des aréoles larges et foncées. Le visage plat et doux, les yeux cernés
+hilarus||1 m 66, 57 kilos. Mince et souple, presque sans poils, la peau pleine de taches de rousseur. Le visage pointu, les cheveux roux coupés très court. De vieilles traces de fouet dans le dos
