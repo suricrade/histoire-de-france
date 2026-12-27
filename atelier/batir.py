@@ -67,6 +67,26 @@ for bloc in re.split(r'^@',brut,flags=re.M)[1:]:
     b=bloc.split('\n=')[0];corps=b.split('\n',1)[1];corps=re.split(r'^V:',corps,flags=re.M)[0]
     S[k]['x']=[p.strip().split('\n') for p in re.split(r'\n\s*\n',corps) if p.strip()];k+=1
 mots=0
+# vraies personnes : chaque fois qu'on les nomme, le nom devient {id:nom} et prend la couleur or, argent ou bronze
+CI=[];formes={'Auguste':'auguste','Livie':'livie','Tibère':'tibere','Varus':'varus','Yeshoua':'jesus','Jésus':'jesus','Maryam':'marie','Germanicus':'germanicus','Wang Mang':'wangmang','Arminius':'arminius','Archélaos':'archelaus','Ovide':'ovide','Licinus':'licinus'};ici={'3e':{'Antipas':'antipas'},'10b':{'Agrippine':'agrippine1'}}
+for i,n,lv,da,ro,t,fs in L('cites-01.txt')[1:]:
+    assert lv in 'OAB' and (i not in figs or figs[i]['niv']==lv),i;CI.append(dict(id=i,n=n,niv=lv,da=da,ro=ro,t=t))
+    for f in fs.split(';'):
+        if ':' in f: m,f=f.split(':');ici.setdefault(m,{})[f]=i
+        else: formes[f]=i
+cids={c['id'] for c in CI};PAS={'6d':{'César'}} # là, « César » veut dire l'empereur
+def nomme(t,m=''):
+    d={**formes,**ici.get(m,{})}
+    for x in PAS.get(m,()): d.pop(x)
+    return re.sub(r'(\[[^\]]*\]|\{[^}]*\})|(?<!\w)('+'|'.join(sorted(map(re.escape,d),key=len,reverse=True))+r')(?!\w)',lambda k:k[1] or '{%s:%s}'%(d[k[2]],k[2]),t)
+dejanom=set()
+for s in S:
+    s['x']=[[nomme(p,s['id']) for p in pg] for pg in s['x']];s['vrai']=nomme(s['vrai'],s['id'])
+    c=[i for i in dict.fromkeys(re.findall(r'\{(\w+):',' '.join(p for pg in s['x'] for p in pg))) if i not in gids]
+    s['c']=c;s['n']=[i for i in c if i in cids and i not in dejanom];dejanom|=set(c)
+    s['c']+=[i for i in dict.fromkeys(re.findall(r'\{(\w+):',s['vrai'])) if i not in gids and i not in c]
+for a in AN: a['x']=nomme(a['x'])
+for f in fi: f['x']=nomme(f['x'])
 # mots difficiles : le premier de chaque moment devient ¤numéro:mot¤ et s'explique au toucher
 MOTS=[l.split('|') for l in open('mots.txt').read().strip().split('\n')]
 dump('mots.json',[[t,d] for _,t,d in MOTS])
@@ -81,8 +101,8 @@ def explique(t,deja,sauf=()):
         deja.add(n);utiles.add(n);return '¤%d:%s¤'%(n,f)
     return RM.sub(g,t)
 for s in S:
-    t=' '.join(p for pg in s['x'] for p in pg);n=len(t.split());mots+=n;s['m']=max(1,round(n/200))
-    for i in re.findall(r'\{(\w+):',t): assert i in figs or i in gids,i
+    t=' '.join(p for pg in s['x'] for p in pg);n=len(re.sub(r'\{\w+:','{',t).split());mots+=n;s['m']=max(1,round(n/200))
+    for i in re.findall(r'\{(\w+):',t): assert i in figs or i in gids or i in cids,i
     for i in re.findall(r'\[(\w+):',t): assert i in fids,i
     assert s['vrai'] and s['r'],s['id']
     deja=set();s['x']=[[explique(p,deja) for p in pg] for pg in s['x']];s['vrai']=explique(s['vrai'],deja)
@@ -100,5 +120,5 @@ assert set(PE)==gids,gids-set(PE)
 quiz=[dict(q=a,r=[b,c,d,e],e=f) for a,b,c,d,e,f in L('quiz-01.txt')] if os.path.exists('quiz-01.txt') else []
 SENS=dict(l.rstrip('\n').split('|') for l in open('noms-01.txt'));assert set(SENS)==gids
 for i in PE: PE[i][0]['nom']=SENS[i]
-dump('recit-01.json',dict(gens=G,ans=AN,quiz=quiz,persos=PE))
+dump('recit-01.json',dict(gens=G,ans=AN,quiz=quiz,persos=PE,cites=CI))
 print(len(S),'moments,',mots,'mots,',len(fi),'fiches,',len(F),'figures,',len(quiz),'questions')

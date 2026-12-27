@@ -339,7 +339,7 @@ R:matugenos|Onze ans. Il a couru autour de l'arbre quand il a su que son frère 
 @10b|D|rome|forum|Le 16 janvier|La Concorde
 {tibere:Tibère} inaugure un temple. Il l'a payé avec l'argent de ses guerres. Il l'a consacré à la Concorde, la déesse des gens qui s'entendent bien.
 Toute la famille est là. {auguste:Auguste}, qui a fini par se raser. {livie:Livie}, droite comme une épée. {germanicus:Germanicus}, et sa femme Agrippine, qui a déjà [agrippine:deux garçons] et un regard de général.
-Tout le monde sourit pour les sculpteurs. Il manque une Julia. Il manque l'autre Julia. Il manque trois petits-fils. Dans le discours, on parle beaucoup d'union.
+Tout le monde sourit pour les sculpteurs. Il manque une {julie:Julia}. Il manque l'autre {julie2:Julia}. Il manque trois petits-fils. Dans le discours, on parle beaucoup d'union.
 
 Auguste cherche quelque chose à dire à Tibère. Il l'a insulté dans son dos pendant vingt ans. « Pauvre peuple romain, broyé par des mâchoires aussi lentes. » C'est de lui.
 Mais depuis Teutoburg, il lui écrit presque chaque jour. *Porte-toi bien. Si tu tombes malade, ta mère et moi en mourrons, et le peuple romain sera en danger.*

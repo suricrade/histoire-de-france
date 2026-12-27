@@ -74,7 +74,6 @@ citerne|Citerne|Un grand réservoir creusé dans le sol pour garder l'eau de plu
 Sepphoris|Sepphoris|Une ville de Galilée, à une heure de marche de Nazareth.
 Galilée|Galilée|Une région au nord d'Israël aujourd'hui. Nazareth s'y trouve.
 Judée|Judée|Le pays autour de Jérusalem.
-Hérode|Hérode|Le roi de Judée, mort quelques années avant l'an 1. Il régnait avec l'accord de Rome.
 chacal|Chacal|Un animal sauvage qui ressemble à un petit loup.
 foins|Les foins|En juin, on coupe l'herbe et on la fait sécher pour nourrir les bêtes en hiver.
 faux courtes|Faux|Un manche avec une longue lame courbe, pour couper l'herbe.
@@ -124,7 +123,6 @@ registre|Registre|Un cahier ou une tablette où l'on note tout, ligne par ligne.
 épilepsie|Épilepsie|Une maladie qui donne des crises où le corps se met à trembler.
 notable,notables|Notable|Quelqu'un de riche et d'important dans sa ville.
 chevalier,chevaliers|Chevalier|Ici, pas un homme en armure : un Romain riche, juste en dessous des sénateurs.
-Hannibal|Hannibal|Le grand ennemi de Rome, deux cents ans plus tôt. Il avait traversé les Alpes avec des éléphants.
 enrôle,enrôlé,enrôlement|Enrôler|Faire entrer quelqu'un dans l'armée.
 Saturnales|Saturnales|La grande fête romaine de décembre, où les maîtres servent les esclaves.
 auxiliaires|Auxiliaire|Un soldat de l'armée romaine qui n'est pas citoyen romain.
@@ -148,15 +146,6 @@ colporteur|Colporteur|Un vendeur qui va à pied de maison en maison.
 ferraille|Ferraille|Du vieux métal cassé.
 étayer|Étayer|Mettre des poteaux de bois pour empêcher un trou de s'écrouler.
 centurion|Centurion|Un officier romain qui commande environ 80 hommes.
-Suétone|Suétone|Un écrivain romain né vers l'an 70. Il a raconté la vie des empereurs, avec beaucoup de détails intimes.
-Tacite|Tacite|Un grand historien romain, né vers l'an 56.
-Dion Cassius|Dion Cassius|Un historien romain qui écrit en grec, environ deux cents ans après l'an 1.
-Flavius Josèphe|Flavius Josèphe|Un historien juif du 1ᵉʳ siècle. C'est grâce à lui qu'on connaît la Judée de cette époque.
-Strabon|Strabon|Un voyageur et géographe grec, qui vit justement au temps d'Auguste.
-Pline|Pline|Un Romain du 1ᵉʳ siècle qui a écrit une énorme encyclopédie.
-Diodore|Diodore|Un historien grec qui a décrit les Gaulois, un peu avant l'an 1.
-Velleius|Velleius|Un officier romain qui a écrit l'histoire de son temps. Il a servi sous Tibère.
-Soranos|Soranos|Un médecin grec qui a écrit un livre sur les accouchements, vers l'an 100.
 Macrobe|Macrobe|Un écrivain romain qui vit quatre cents ans plus tard.
 Columelle|Columelle|Un Romain du 1ᵉʳ siècle qui a écrit un manuel pour diriger une ferme.
 Valère Maxime|Valère Maxime|Un écrivain romain du 1ᵉʳ siècle, amateur d'anecdotes.
