@@ -17,7 +17,9 @@ Début de chaque description : `Cinematic film still from a historical drama, 35
 
 ## Ordre
 Règle : un lieu réel = son image à lui. Jamais Rome à la place de Marseille, ni Lyon à la place de Vienne.
-1. Les lieux de l'histoire (ans 1 à 10), clé `d` des moments : lyon (jour), atelier, palais (la maison simple d'Auguste sur le Palatin), rome (rue populaire, immeubles), nazareth, villa, autel (Condate : deux colonnes, victoires, procession), quais (Saône, soir), forum, bains, massilia (vieux port grec), jerusalem (le Temple d'Hérode, blanc et or), changan (terre battue, bois, dynastie Han), vienna (quai du Rhône, temple), camp (Vetera : bois, terre, pluie, tentes de cuir), foret, tuilerie.
+Déjà faits : frene, maison, lyon (jour et nuit), atelier, nazareth, villa. Ratés à refaire : palais (éviter canapé, lampe en verre, porte à poignée : le mettre sur un tabouret pliant, sans porte), rome (éviter rideau de fer, persiennes, tuyaux : dire « archaeological reconstruction, like ancient Ostia and Pompeii »).
+
+1. Les lieux de l'histoire (ans 1 à 10), clé `d` des moments : palais (la maison simple d'Auguste sur le Palatin), rome (rue populaire, immeubles), autel (Condate : deux colonnes, victoires, procession), quais (Saône, soir), forum, bains, massilia (vieux port grec), jerusalem (le Temple d'Hérode, blanc et or), changan (terre battue, bois, dynastie Han), vienna (quai du Rhône, temple), camp (Vetera : bois, terre, pluie, tentes de cuir), foret, tuilerie.
 2. Les lieux à visiter pour sentir l'époque : le marché, la taverne, la boulangerie, le forum de Lugdunum, les latrines publiques, l'école sous le portique, l'appartement en étage, le port aux amphores, le potier, la route et ses voyageurs, le champ à la moisson, la source sacrée, la nécropole au bord de la route, l'étable, le chantier d'aqueduc.
 3. An 1, une image par moment, puis une par page. Ensuite an 2, an 3...
 

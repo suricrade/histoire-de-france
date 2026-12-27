@@ -7,7 +7,10 @@ const Images = (() => {
   const points = {
     frene: [[50, 20, 'L’arbre', 'source'], [84, 36, 'La maison', 'maison'], [18, 47, 'Le grenier', 'manger'], [34, 78, 'Les cochons', 'porc'], [73, 77, 'L’eau', 'source'], [48, 62, 'Le banc du vieux', 'druide'], [14, 85, 'Les bêtes', 'chien'], [67, 60, 'Cheveux et habits', 'cheveux'], [92, 62, 'Être belle ici', 'beaute']],
     maison: [[51, 68, 'Le chaudron', 'manger'], [30, 63, 'Les paillasses', 'dormir'], [21, 34, 'Les jambons', 'porc'], [72, 38, 'Les bêtes', 'chien'], [76, 62, 'Le métier à tisser', 'cheveux'], [50, 88, 'La veillée', 'veillee'], [20, 73, 'À table', 'table'], [40, 54, 'La nuit à sept', 'intimite']],
-    lyon: [[13, 55, 'Le comptoir', 'cuisine'], [61, 64, 'S’habiller', 'cheveux'], [55, 46, 'La lampe', 'lampe'], [80, 25, 'Vivre en étage', 'incendie'], [35, 78, 'La rue', 'routes'], [68, 38, 'La porte', 'bronze']]
+    lyon: [[22, 63, 'Le comptoir', 'cuisine'], [30, 53, 'S’habiller', 'cheveux'], [64, 34, 'Vivre en étage', 'incendie'], [50, 85, 'La rue', 'routes'], [66, 56, 'Le mulet', 'chien'], [83, 70, 'Aller à l’eau', 'fontaine'], [8, 86, 'L’amphore', 'prix'], [92, 45, 'La maison d’en face', 'citoyen']],
+    atelier: [[81, 78, 'Le creuset', 'bronze'], [73, 51, 'Les brûlures', 'medecin'], [92, 20, 'Le maître', 'citoyen'], [13, 45, 'Les lampes', 'lampe'], [42, 66, 'Les broches', 'cheveux'], [58, 44, 'La place de Philon', 'esclave'], [21, 25, 'La rue', 'prix']],
+    nazareth: [[52, 74, 'La citerne', 'fontaine'], [80, 60, 'La maison', 'nazareth2'], [41, 36, 'La grotte', 'nazareth'], [68, 72, 'Un artisan', 'tekton'], [41, 85, 'Les enfants', 'enfants'], [77, 37, 'Le four', 'table'], [85, 78, 'L’âne', 'chien'], [61, 63, 'La prière', 'juifs']],
+    villa: [[46, 75, 'Le bassin', 'villa'], [56, 55, 'Vitalis', 'beaute2'], [70, 60, 'Hilarus', 'ergastule'], [47, 60, 'La servante', 'esclave'], [25, 30, 'Les tuiles', 'tuile'], [86, 42, 'La salle à manger', 'banquet'], [15, 54, 'Le sol tiède', 'chauffage'], [55, 13, 'Les champs', 'impot']]
   };
   const url = n => `images/${n}.webp?v=${liste[n]}`, balise = (n, sombre) => `<img src="${url(n)}" alt="" class="${sombre ? 'sombre' : ''}">`;
   const dedans = k => k === 'maison' || k === 'atelier' || k === 'bains';
