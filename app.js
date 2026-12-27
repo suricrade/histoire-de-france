@@ -2,7 +2,7 @@
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/ ([?!:;»])/g, '\u00a0$1').replace(/« /g, '«\u00a0').replace(/^— /, '—\u00a0').replace(/[&<>"']/g, c => '&#' + c.charCodeAt() + ';');
 const POV = {P:'Ceux du Frêne',M:'Les Faber',R:'Les Taurus',D:'Le pouvoir',W:'Ailleurs dans le monde'};
-const FAM = {P:['Ceux du Frêne','Des paysans, au nord de Lugdunum.'],M:['Les Faber','Des artisans du bronze, à Lugdunum.'],R:['Les Taurus','De grands propriétaires gaulois devenus romains.']};
+const FAM = {P:['Ceux du Frêne','La famille pauvre : des paysans.'],M:['Les Faber','La famille moyenne : des artisans.'],R:['Les Taurus','La famille riche : de grands propriétaires.']};
 const NIV = {O:'Or',A:'Argent',B:'Bronze'};
 // Ce qu'on a le droit de savoir d'une figure pendant l'histoire
 const ROLE = {auguste:'Maître de Rome',livie:'Femme d’Auguste',tibere:'Général romain, fils de Livie',germanicus:'Jeune prince romain, neveu de Tibère',jesus:'Un enfant de Nazareth',marie:'Mère de Yeshoua',licinus:'Ancien percepteur des Gaules',archelaus:'Prince de Judée',ovide:'Poète à la mode',varus:'Gouverneur romain',arminius:'Prince germain, officier de Rome',wangmang:'Ministre en Chine'};
@@ -153,7 +153,7 @@ function gens() {
   if (!reels && fam.length) Arbre.montre($('proches'), fam);
 }
 // La fiche d'un personnage inventé, telle qu'elle est à cet instant de l'histoire
-const LIGNES = [['allure', 'À quoi il ressemble', 'À quoi elle ressemble'], ['habits', 'Ses habits'], ['caractere', 'Son caractère'], ['aime', 'Ce qu’il aime', 'Ce qu’elle aime'], ['craint', 'Ce qu’il craint', 'Ce qu’elle craint'], ['journee', 'Une journée']];
+const LIGNES = [['nom', 'Son nom'], ['allure', 'À quoi il ressemble', 'À quoi elle ressemble'], ['habits', 'Ses habits'], ['caractere', 'Son caractère'], ['aime', 'Ce qu’il aime', 'Ce qu’elle aime'], ['craint', 'Ce qu’il craint', 'Ce qu’elle craint'], ['journee', 'Une journée']];
 const ELLES = ['divixta','litugena','nertomara','suadugena','prisca','cassia','vitalis','taurina','secunda'];
 const qui = (p, an) => Object.assign({}, ...(PE[p.id] || []).filter(e => !e.m || mom[e.m].an < an || mom[e.m].an === an && (libre || E.lus[e.m])));
 const portraitEcrit = (p, an) => { const q = qui(p, an), e = +ELLES.includes(p.id); return `<p><b>Métier :</b> ${esc(q.metier)}.</p><dl class="perso">${LIGNES.filter(l => q[l[0]]).map(l => `<dt>${l[1 + (e && l[2] ? 1 : 0)]}</dt><dd>${esc(q[l[0]])}.</dd>`).join('')}</dl><div class="vrai"><strong>À l’époque</strong>${esc(q.epoque)}.</div>`; };

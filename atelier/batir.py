@@ -98,5 +98,7 @@ for l in open('persos-01.txt'):
     PE.setdefault(x[0],[]).append(dict(m=x[1],**{c:v for c,v in zip(CH,x[2:]) if v}))
 assert set(PE)==gids,gids-set(PE)
 quiz=[dict(q=a,r=[b,c,d,e],e=f) for a,b,c,d,e,f in L('quiz-01.txt')] if os.path.exists('quiz-01.txt') else []
+SENS=dict(l.rstrip('\n').split('|') for l in open('noms-01.txt'));assert set(SENS)==gids
+for i in PE: PE[i][0]['nom']=SENS[i]
 dump('recit-01.json',dict(gens=G,ans=AN,quiz=quiz,persos=PE))
 print(len(S),'moments,',mots,'mots,',len(fi),'fiches,',len(F),'figures,',len(quiz),'questions')
