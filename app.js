@@ -141,15 +141,16 @@ const visage = p => PORT[p.id] ? `<img class="medaille photo" src="${esc(PORT[p.
 const tableau = p => { const o = PORT[p.id]; return o ? `<figure class="portrait"><button data-img="${esc(o.f)}" aria-label="Agrandir"><img src="${esc(o.f)}" data-secours="x" alt="Portrait"></button><figcaption>${o.i ? '<b>Visage imaginé bien plus tard.</b> ' : ''}${esc(o.s)}</figcaption></figure>` : ''; };
 const tete = p => ((libre || !PORT[p.id]?.m) && visage(p)) || (p.fam ? lettre(p.court || p.n, p.fam) : `<svg class="medaille" viewBox="0 0 42 42" aria-hidden="true"><circle cx="21" cy="21" r="20" fill="#38323b"/><text x="21" y="29" text-anchor="middle" fill="#fff" font-family="Big Shoulders Display,Impact" font-weight="900" font-size="24">${esc((NOM[p.id] || p.n)[0])}</text></svg>`);
 const etat = (p, an) => { const f = finDe(p, an), a = p.ba ? 'environ ' : ''; return f === 'mort' ? `Mort${p.id === 'varus' || p.fam ? '' : '(e)'} à ${a}${plur(age(p.b, Math.floor(p.d)), 'an')}` : f === 'disparu' ? 'Disparu' : `${a}${plur(age(p.b, an), 'an')}`; };
+let reels = false;
 function gens() {
   const an = anN(), l = G.filter(p => vuR(p.id, an).length), h = Object.keys(ROLE).map(i => par[i]).filter(p => vuR(p.id, an).length);
   const li = p => `<li><button data-p="${p.id}" class="${finDe(p, an) === 'mort' ? 'mt' : ''}">${tete(p)}<span><strong>${esc(NOM[p.id] || p.n)}</strong><small>${etat(p, an)}. ${esc(p.fam ? p.role : ROLE[p.id])}</small></span></button></li>`;
-  const vus = new Set(l.map(p => p.id)), maries = p => (p.id !== 'vindulos' && p.id !== 'nertomara') || vuR('nertomara', an).some(r => /^Mariée/.test(r[1]));
-  const boite = p => `<button data-p="${p.id}" class="pers ${finDe(p, an)}">${tete(p)}<span><b>${esc(p.court || p.n)}</b><small>${etat(p, an)}</small></span></button>`;
-  const arbre = f => { const mis = new Set(), m = l.filter(p => p.fam === f), noeud = p => { mis.add(p.id); const c = p.co && vus.has(p.co) && maries(p) && !mis.has(p.co) ? par[p.co] : null; if (c) mis.add(c.id); const e = m.filter(x => !mis.has(x.id) && (x.pere === p.id || x.mere === p.id)); return `<li><div class="couple">${boite(p)}${c ? '<i>et</i>' + boite(c) : ''}</div>${e.length ? `<ul>${e.map(x => mis.has(x.id) ? '' : noeud(x)).join('')}</ul>` : ''}</li>`; };
-    const lie = p => m.some(x => x.pere === p.id || x.mere === p.id) || p.co && vus.has(p.co) && maries(p), racine = m.filter(p => !vus.has(p.pere) && !vus.has(p.mere)), r = racine.filter(p => lie(p) && !(p.co && vus.has(par[p.co].pere))).map(p => mis.has(p.id) ? '' : noeud(p)).join(''), seuls = m.filter(p => !mis.has(p.id));
-    return `<section class="arbre" style="--c:var(--${f})"><h3>${FAM[f][0]}</h3><p>${FAM[f][1]}</p>${r ? `<ul>${r}</ul>` : ''}${seuls.length ? `${r ? '<p class="autour">Autour d’eux</p>' : ''}<div class="couple">${seuls.map(boite).join('')}</div>` : ''}</section>`; };
-  $('proches').innerHTML = !l.length && !h.length ? '<p>Tu ne connais encore personne. Vis un premier moment, et les gens que tu croises arriveront ici.</p>' : (l.length ? '<h3>Les trois familles</h3><p class="petit">Personnages inventés, mais des gens comme eux ont existé. Touche quelqu’un pour voir sa vie.</p>' : '') + Object.keys(FAM).filter(f => l.some(p => p.fam === f)).map(arbre).join('') + (h.length ? `<h3>Ils ont vraiment existé</h3><ul class="gens">${h.map(li).join('')}</ul>` : '');
+  const maries = p => (p.id !== 'vindulos' && p.id !== 'nertomara') || vuR('nertomara', an).some(r => /^Mariée/.test(r[1]));
+  const fam = Object.keys(FAM).filter(f => l.some(p => p.fam === f)).map(f => ({f, titre: FAM[f][0], texte: FAM[f][1], gens: l.filter(p => p.fam === f).map(p => ({id: p.id, pere: p.pere, mere: p.mere, co: p.co && maries(p) ? p.co : '', fin: finDe(p, an), html: `${tete(p)}<b>${esc(p.court || p.n)}</b><small>${etat(p, an)}</small>`}))}));
+  $('g-familles').setAttribute('aria-pressed', !reels); $('g-reels').setAttribute('aria-pressed', reels); $('proches').hidden = reels || !fam.length; $('v-reels').hidden = !reels && !!fam.length;
+  $('g-aide').textContent = reels ? 'Des gens qui ont vraiment existé.' : 'Inventés. Touche quelqu’un pour voir sa vie.';
+  $('v-reels').innerHTML = !reels && !fam.length || !h.length ? '<p>Tu ne connais encore personne. Vis un premier moment, et les gens que tu croises arriveront ici.</p>' : `<ul class="gens">${h.map(li).join('')}</ul>`;
+  if (!reels && fam.length) Arbre.montre($('proches'), fam);
 }
 // La fiche d'un personnage inventé, telle qu'elle est à cet instant de l'histoire
 const LIGNES = [['allure', 'À quoi il ressemble', 'À quoi elle ressemble'], ['habits', 'Ses habits'], ['caractere', 'Son caractère'], ['aime', 'Ce qu’il aime', 'Ce qu’elle aime'], ['craint', 'Ce qu’il craint', 'Ce qu’elle craint'], ['journee', 'Une journée']];
@@ -221,7 +222,7 @@ const confirme = (b, t, f) => { if (b.dataset.sur) return f(); b.dataset.sur = 1
 
 function clics(e) {
   const b = e.target.closest('button,[role=button]'); if (!b) { if (e.target === $('fiche')) $('fiche').close(); if (e.target.closest('#decor') && Images.visitable(M.d)) visite(M.d); return; } const d = b.dataset, i = b.id;
-  if (d.v) return aller(d.v); if (d.img) return ouvre(`<img class="grand" src="${d.img}" alt="">`); if (d.s) return lire(d.s); if (d.x) return ficheMot(d.x); if (d.f) return ficheVie(d.f); if (d.p) return fiche(d.p); if (d.pm) return ficheMenu(par[d.pm]); if (d.lieu) return visite(d.lieu);
+  if (d.v) return aller(d.v); if (d.img) return ouvre(`<img class="grand" src="${d.img}" alt="">`); if (d.s) return lire(d.s); if (d.g) { reels = d.g === 'reels'; return gens(); } if (d.x) return ficheMot(d.x); if (d.f) return ficheVie(d.f); if (d.p) return fiche(d.p); if (d.pm) return ficheMenu(par[d.pm]); if (d.lieu) return visite(d.lieu);
   if (d.z) return cadre(d.z); if (d.th) { th = th === d.th ? '' : d.th; return carnet(); }
   if (d.mp) { if (b.classList.contains('ferme')) return ouvre('<h2>Pas encore</h2><p>Le quiz s’ouvre quand tu as vécu tous les moments de l’an 10.</p>'); mp = d.mp; return aller('page'); }
   if (d.ty) { types.has(d.ty) ? types.delete(d.ty) : types.add(d.ty); return pages(); } if (d.sa) return $('si-' + d.sa).scrollIntoView({block: 'start'});

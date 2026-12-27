@@ -161,3 +161,12 @@ Macrobe|Macrobe|Un écrivain romain qui vit quatre cents ans plus tard.
 Columelle|Columelle|Un Romain du 1ᵉʳ siècle qui a écrit un manuel pour diriger une ferme.
 Valère Maxime|Valère Maxime|Un écrivain romain du 1ᵉʳ siècle, amateur d'anecdotes.
 Aurelius Victor|Aurelius Victor|Un historien romain qui vit plus de trois cents ans après.
+charrue|Charrue|L'outil tiré par des bœufs qui ouvre la terre avant de semer.
+copeaux|Copeaux|Les petits morceaux de bois qui tombent quand on taille.
+louche|Louche|Une très grande cuillère pour servir la soupe.
+procession|Procession|Une longue marche en groupe pour honorer un dieu.
+saules|Saule|Un arbre aux branches souples qui pousse au bord de l'eau.
+proscriptions|Proscription|Une liste affichée de gens que tout le monde a le droit de tuer.
+citoyenneté|Citoyenneté|Le fait d'être reconnu comme citoyen romain, avec des droits que les autres n'ont pas.
+mijote|Mijoter|Cuire doucement et longtemps.
+soupèse|Soupeser|Soulever une chose dans sa main pour deviner son poids.

@@ -1,213 +1,357 @@
 =1|Personne ne sait qu'on est en l'an 1. Ici, on compte les années par moissons, par hivers durs et par enfants enterrés. L'empereur s'appelle Auguste. Il règne depuis si longtemps que la plupart des vivants n'ont connu que lui.
 @1a|P|frene|frene|Un matin de mars|La pièce
-La pièce ne reste pas. Elle ne reste jamais.
-Cintugnatos la pose sur la table pliante du percepteur, avec les autres, et le scribe la fait tomber dans un sac sans la regarder. [impot:Tant pour la terre. Tant par tête.]
-Il y a de la boue jusqu'aux chevilles et du soleil dessus. Trois soldats s'ennuient près d'une mule. L'un d'eux regarde les jambons à travers la porte ouverte.
+Au nord de Lugdunum, à deux heures de marche de la ville, il y a une ferme sur une petite colline. Une maison de bois et de terre, un grenier, un enclos à cochons. Et devant la porte, un frêne si vieux et si large que trois hommes se tenant par la main n'en font pas le tour. Personne ne sait qui l'a planté. Alors on a donné son nom à la ferme : le Frêne.
+Ce matin-là, les bêtes se taisent. C'est comme ça qu'on sait que des étrangers montent le chemin.
+Ils sont cinq. Trois soldats, un interprète, et un homme fatigué qui porte une table pliante sous le bras. Tout le monde ici connaît cette table. Elle vient une fois par an.
 
-Cintugnatos a trente et un ans, des mains comme des racines et une moustache couleur de paille. Il ne parle pas latin. Il a appris trois mots : *solve*, paie. *Tace*, tais-toi. *Vale*, au revoir.
+L'homme fatigué est le percepteur. Il ouvre sa table dans la boue, en plein milieu de la cour, et il s'assoit derrière comme s'il était chez lui. À côté de lui, un scribe sort ses tablettes.
+C'est l'impôt. [impot:Tant pour la terre. Tant par tête.] Plus on est nombreux dans la maison, plus on paie. L'argent part à Lugdunum, puis à Rome, et ici personne n'a jamais vu ce qu'il devenait ensuite.
+Celui qui doit payer s'appelle Cintugnatos. Il a trente et un ans et il dirige la ferme depuis que son père a mal à la hanche. C'est un homme grand et sec, avec une moustache couleur de paille et des mains déformées par la charrue, si dures qu'il peut ramasser une braise et la remettre dans le feu sans se presser.
+
+Dans son poing, il serre des pièces. Pour les avoir, il a vendu deux cochons à l'automne. Il les avait nourris un an. Il les a cachées tout l'hiver dans un pot, sous sa paillasse, et certains soirs il ressortait le pot juste pour vérifier.
+Il les pose sur la table, une par une, en espérant que ça fasse plus long.
+Le scribe les fait tomber dans un sac. Il ne les regarde même pas. Un an de cochons, et ça fait le bruit d'une poignée de cailloux.
+
 — Combien de personnes dans la maison ? demande l'interprète.
-Cintugnatos se retourne et compte avec les yeux. Son père. Sa mère. Lui. Sa femme. Son petit frère. Ses deux garçons.
+Il faut un interprète parce que les Romains parlent latin et que Cintugnatos ne parle que gaulois. En douze ans d'impôt, il n'a appris que trois mots de latin, ceux qu'on lui crie : *solve*, paie. *Tace*, tais-toi. *Vale*, au revoir. Le dernier est son préféré.
+Il se retourne et compte avec les yeux. Il y a son père et sa mère. Il y a lui et sa femme. Il y a son petit frère. Il y a ses deux garçons. Ça fait sept. Et sept têtes, c'est trop cher, il le sait depuis des semaines. Alors il a préparé un mensonge.
 — Quatre, dit-il.
-Sa mère Divixta, qui n'a jamais su mentir en silence, se met à tousser.
 
-— Sept, corrige l'interprète, presque gentiment. J'ai vu sept paillasses.
-Le scribe note. Il a une tache d'encre au menton et l'air de rêver à son déjeuner.
-Le plus vieux des sept n'a pas bougé du banc. Carantos a cinquante-huit ans, ce qui est énorme. Il est né l'année où un général chauve, [cesar:Jules César], est entré en Gaule avec ses légions. Lui, il ne l'a jamais vu. Il a grandi pendant que son pays brûlait. Il se souvient d'une route, de la main de sa mère, et d'une file d'hommes attachés par le cou qui ne finissait pas.
-— Avant, dit-il assez fort en gaulois, on se faisait voler par des gens qu'on connaissait.
-L'interprète décide de ne pas traduire.
+Il aurait dû prévenir sa mère.
+Divixta a cinquante-trois ans et un grand défaut : elle ne sait pas mentir. Même se taire pendant que quelqu'un d'autre ment, elle n'y arrive pas. Ça la prend à la gorge. Toute la famille le sait, et les enfants en profitent depuis toujours.
+Elle devient rouge, et elle se met à tousser.
+— Sept, corrige l'interprète, presque gentiment. J'ai vu sept paillasses par la porte.
+Il est gaulois, lui aussi. Il aurait pu ne rien dire. Mais s'il se trompe dans ses comptes, c'est lui qui paie la différence.
 
-Quand les Romains redescendent le chemin, personne ne parle. Puis Carantos crache par terre, à l'endroit exact où était la table. Son petit-fils Bellicus, neuf ans, crache à côté, avec application.
-— Il reste quoi ? demande Litugena.
-C'est la femme de Cintugnatos. Vingt-huit ans, le ventre plat depuis trois semaines, les seins encore durs d'un lait qui ne sert à personne. Le bébé est né au bon moment, il avait tous ses doigts. Il n'a juste jamais respiré.
-Cintugnatos ouvre la main. Il reste une moitié de pièce. Pas une petite pièce : une grosse, [monnaie:coupée en deux au ciseau].
-— Le nez d'Auguste, dit-il. Il nous a laissé le nez.
-Elle rit. C'est la première fois depuis trois semaines, et tout le monde fait semblant de ne pas l'avoir remarqué.
-V:Attesté : l'impôt sur la terre et par personne, les recensements, les pièces coupées en deux pour faire de la monnaie. Inventé : la famille du Frêne. Les noms sont construits à partir de vrais noms gaulois retrouvés sur des inscriptions.
+Le scribe note sept. Un des soldats s'ennuie et regarde les jambons, pendus dans la fumée au-dessus du foyer.
+Sur le banc, contre le tronc du frêne, un vieil homme n'a pas bougé depuis le début. C'est Carantos, le père de Cintugnatos. Il a cinquante-huit ans. Dans le hameau, tous ceux qui ont joué avec lui enfant sont morts, sauf deux.
+Il est né l'année où un général chauve, [cesar:Jules César], est entré en Gaule avec ses légions. Lui, il ne l'a jamais vu. Mais il a grandi pendant cette guerre, et elle a duré huit ans. Des villages brûlés, il en a connu avant de savoir marcher droit. Il lui en reste surtout une image, sur une route : sa mère lui serre la main trop fort, et devant eux passe une file d'hommes attachés par le cou. Il attendait la fin de la file. Elle ne venait pas.
+Ces hommes-là, on allait les vendre.
+
+Alors, quand il voit des soldats romains dans sa cour, même cinquante ans après, même des soldats qui s'ennuient, Carantos ne se lève pas. C'est sa façon à lui de continuer la guerre.
+— Avant, dit-il en gaulois, assez fort, on se faisait voler par des gens qu'on connaissait.
+C'est vrai, d'ailleurs. Avant les Romains, il y avait déjà des chefs gaulois, et ils prenaient déjà leur part.
+— Qu'est-ce qu'il dit ? demande le percepteur.
+L'interprète regarde le vieux. Il regarde les soldats.
+— Il vous souhaite une bonne route, traduit-il.
+
+Quand les Romains ont disparu au bout du chemin, Carantos se lève enfin. Il va jusqu'à l'endroit où était la table, là où les quatre pieds ont laissé quatre trous dans la boue, et il crache au milieu.
+Son petit-fils Bellicus a neuf ans et fait tout comme lui. Il vient se placer à côté, il prend son temps, et il crache aussi, avec beaucoup d'application.
+— Il reste quoi ? demande une voix.
+C'est Litugena, la femme de Cintugnatos. Elle a vingt-huit ans, des cheveux roux sombre, et depuis trois semaines elle parle peu. Elle attendait un bébé. Il est né au bon moment, il avait tous ses doigts. Il n'a juste jamais respiré. Son corps, lui, n'a pas compris : il fabrique encore du lait, et ça lui fait mal. Elle travaille comme avant, et personne n'ose lui en parler.
+
+Cintugnatos ouvre la main. Il reste une moitié de pièce.
+Ce n'est pas une petite pièce : c'est une grosse, [monnaie:coupée en deux au ciseau]. On manque tellement de petite monnaie qu'on fend les grandes. D'un côté, il y avait le visage de l'empereur. La coupe est passée en plein milieu.
+Il l'approche de ses yeux, très sérieux.
+— C'est le nez, dit-il. Un an de travail, et Auguste nous a laissé le nez.
+Il y a un silence.
+Puis Litugena rit. Un petit rire abîmé, qui sort tout seul, et qui a l'air de la surprendre elle-même. C'est le premier depuis le bébé. Cintugnatos ne dit rien, il range la pièce dans sa ceinture. Divixta retourne à son chaudron. Tout le monde fait semblant de ne pas avoir remarqué, parce qu'on a peur, si on le dit, que ça s'arrête.
+V:Attesté : l'impôt sur la terre et par personne, les recensements, les pièces coupées en deux pour faire de la monnaie. Attesté aussi : la guerre de César en Gaule, de 58 à 51 av. J.-C., et ses prisonniers vendus par milliers. Inventé : la famille du Frêne. Les noms sont construits à partir de vrais noms gaulois retrouvés sur des inscriptions.
 R:cintugnatos|Il a payé l'impôt romain et menti sur le nombre de bouches de sa maison. Ça n'a pas marché.
 R:litugena|Elle a perdu un bébé, mort-né. Elle a ri pour la première fois depuis.
-R:carantos|Né l'année où César est entré en Gaule. Il se souvient des files de prisonniers.
-R:divixta|Elle a trahi le mensonge de son fils en toussant.
+R:carantos|Né l'année où César est entré en Gaule. Il se souvient d'une file de prisonniers.
+R:divixta|Elle ne sait pas mentir. Elle a trahi son fils en toussant.
 @1b|P|frene|maison|Le même soir|Sept dans une pièce
-La maison tient en une seule pièce. Des poteaux de chêne, des murs de branches tressées et de terre, un toit de paille qui descend presque jusqu'au sol. [maison:Pas de fenêtre, pas de cheminée.] La fumée sort comme elle peut. Elle noircit les poutres, elle pique les yeux, elle tue la vermine et elle sèche les jambons.
-De l'autre côté d'une cloison de planches, il y a deux bœufs, une vache, quatre moutons. On les entend respirer. L'hiver, c'est eux qui chauffent.
+Il faut se baisser pour entrer. Le toit de paille descend presque jusqu'au sol, exprès : comme ça, la pluie coule loin des murs, qui ne sont que des branches tressées couvertes de terre.
+À l'intérieur, on ne voit d'abord rien. [maison:Il n'y a ni fenêtre ni cheminée.] La seule lumière vient du feu, au milieu, posé sur la terre. La fumée monte et cherche son chemin toute seule à travers la paille. Elle pique les yeux et elle noircit les poutres, mais on ne s'en plaint pas : elle tue les insectes dans le toit, et elle sèche les jambons qu'on a pendus là-haut pour qu'ils se gardent jusqu'à l'été.
+Au fond, derrière une cloison de planches, dorment deux bœufs, une vache et quatre moutons. S'ils dorment dans la maison, c'est pour deux raisons. Dehors, il y a les loups. Et une vache, ça chauffe : l'hiver, la chaleur des bêtes empêche l'eau de geler dans les seaux.
 
-Tout le monde a une place, et personne ne l'a jamais décidé.
-Divixta est accroupie près du feu, au milieu. Elle remue le chaudron. Une partie de la recette lui vient de sa grand-mère, l'autre de ce qu'il reste. Ce soir : [manger:orge, lentilles, un bout de lard] qu'elle retirera pour qu'il serve demain.
-Carantos taille une cuillère. Il en taille une par saison. La maison possède quarante cuillères.
-Vindulos, le petit frère de Cintugnatos, dix-neuf ans, trop beau pour ce toit, se peigne avec les doigts en se regardant dans un seau.
-— Qui vas-tu voir, le bœuf ? demande Divixta.
+C'est dans cette seule pièce que vivent les sept. Chacun y a son coin, et le coin dit qui il est.
+Celui de Divixta, c'est le feu. Elle est accroupie devant, une louche à la main, et personne d'autre ne touche au chaudron. Elle ne suit pas de recette. Elle regarde ce qui reste dans les pots, elle pense au nombre de jours avant les premières récoltes, et elle décide. Ce soir, ce sera [manger:de l'orge et des lentilles], avec un morceau de lard gros comme deux doigts. Le lard, on ne le mange pas. Il donne son goût, puis elle le repêche et elle le remet de côté. Il a déjà servi trois fois.
+
+Le coin de Carantos est juste à côté, sur une bûche, là où la lumière est la meilleure. Il en a besoin : il taille une cuillère.
+Il a commencé par choisir le bois, une branche de pommier coupée la semaine dernière. Il le faut encore frais, parce qu'un bois sec est trop dur et se fend. Il l'a ouvert en deux à la hache. Maintenant, il a une moitié de branche coincée entre les genoux et il enlève des copeaux au couteau, toujours en tirant la lame vers lui, le pouce posé derrière pour ne pas s'ouvrir la main. D'abord le manche. Ensuite le dos, bien rond. Le plus long, c'est le creux : il le gratte avec une petite lame courbe, tour après tour, en vérifiant avec le bout du doigt.
+Après, il faudra la laisser sécher loin du feu, la frotter avec une pierre à grain fin, puis la graisser. Il en fait une par saison. Il en a tellement fait que la maison possède quarante cuillères pour sept personnes.
+— Et celle-là, c'est pour qui ? demande toujours Bellicus.
+— Pour quelqu'un, répond toujours le vieux.
+
+De l'autre côté du feu, un grand garçon blond est penché au-dessus d'un seau. Il n'a pas soif. Il se regarde dedans.
+C'est Vindulos, le petit frère de Cintugnatos. Il a dix-neuf ans et tout le monde lui répète qu'il est beau, depuis si longtemps qu'il a fini par le croire. Il a les cheveux presque blancs tellement ils sont clairs, des dents bien droites alors qu'ici il en manque à tout le monde, et une cicatrice au menton qui lui va bien. Il l'a eue à sept ans, en tombant du frêne. Il raconte que c'était un loup.
+Au marché, les femmes s'arrêtent devant ses fromages même quand elles en ont déjà. Une vieille du hameau dit qu'il est trop beau pour dormir sous un toit de paille et qu'un jour il partira. Ça agace beaucoup Cintugnatos, qui a le même nez, la même mère, et à qui personne n'a jamais rien dit de tel.
+Pour l'instant, Vindulos trempe ses doigts et se recoiffe.
+— Et qui vas-tu voir, ce soir ? demande Divixta sans se retourner. Le bœuf ?
 — Le bœuf me trouve très bien.
 
-Bellicus raconte pour la cinquième fois qu'il aurait pu mordre un soldat. Matugenos, deux ans, dort debout contre la jambe de sa mère, un poing dans sa jupe.
-On mange [table:assis sur la paille], autour d'une table basse, dans des écuelles en bois. On boit de [biere:la bière] qui mousse dans une corne passée de main en main, le plus vieux d'abord. Quand Carantos boit, sa moustache fait passoire. Bellicus attend ça toute la journée.
-Personne ne dit merci. On dit : « C'est chaud. » Ici, ça veut dire la même chose.
+On mange [table:assis sur la paille], autour d'une planche basse. Chacun a son écuelle de bois. Pour la boisson, il n'y a qu'une corne, une vraie corne de vache, remplie de [biere:bière], et elle fait le tour. Le plus vieux boit le premier. C'est la règle : c'est lui qui a tenu le plus longtemps.
+Quand Carantos boit, sa moustache trempe entièrement dans la corne. Elle retient la mousse et les bouts de grain comme une passoire, et quand il relève la tête, elle dégouline. Bellicus attend ce moment toute la journée. Il sait qu'il n'a pas le droit de rire, et ça rend la chose encore meilleure.
+Ce soir, il a surtout une histoire à placer. Le soldat, ce matin, est passé à deux pas de lui.
+— J'aurais pu le mordre, dit-il.
+C'est la cinquième fois qu'il le dit. À la première, il aurait pu lui mordre la main. Maintenant, il en est à la gorge.
+Son petit frère Matugenos, deux ans, n'écoute plus depuis longtemps. Il s'est endormi debout, contre la jambe de sa mère, un poing dans sa robe pour être sûr qu'elle ne parte pas.
 
-Après, il n'y a plus grand-chose à voir, alors on parle. L'huile coûte cher : la seule lumière, c'est le feu.
-Divixta file la laine sans regarder ses mains. Litugena répare une braie. Carantos raconte [druide:l'homme en blanc] qui venait couper le gui, quand il était petit, et qui savait par cœur le nom de tous les ancêtres. Vingt ans d'études, sans rien écrire.
+À la fin, personne ne dit merci à Divixta. Le mot existe, mais on le garde pour les étrangers. En famille, on souffle sur la dernière cuillerée et on dit :
+— C'est chaud.
+Et elle hoche la tête, parce qu'elle a compris.
+
+Dehors, il fait nuit noire. Ailleurs, les riches allument des lampes, mais l'huile coûte cher et ici on ne l'use pas pour rien. On reste donc autour du feu, tant qu'il éclaire, et on fait ce qui peut se faire presque sans voir. Divixta file la laine, elle a les mains si habituées qu'elle ne les regarde pas. Litugena recoud une braie. Et Carantos raconte.
+Ce soir, c'est l'histoire de [druide:l'homme en blanc]. Quand il était petit, un druide venait au hameau. Il montait dans les chênes couper le gui, qu'on croyait capable de guérir. Mais ce n'était pas ça, le plus fort. Cet homme savait par cœur le nom de tous les morts du pays, en remontant si loin qu'il lui fallait une nuit entière. Il avait mis vingt ans à apprendre. Et il n'avait pas le droit d'écrire un seul mot : les druides pensent que ce qu'on écrit, on arrête de s'en souvenir.
 — Et il est où, maintenant ? demande Bellicus.
-— Il répare des chaussures, dit Carantos. Mais le soir, il révise.
+Carantos jette un coup d'œil vers la porte. Les druides, Rome s'en méfie. On ne les arrête pas, pas ici, mais on évite d'en parler trop fort.
+— Il répare des chaussures, dit-il. Mais le soir, il révise.
 
-Bellicus n'a pas fini. Il a posé sa vraie question en dernier, comme toujours.
+Bellicus n'a pas fini. Il a gardé sa vraie question pour la fin, comme toujours. C'est le nom que son grand-père a prononcé ce matin, sur le banc, quand les Romains étaient partis.
 — Et [cesar:César], tu l'as vu ?
-— Non. Je tétais encore. Ses légions ont traversé le Rhône à côté d'ici, l'année où je suis né. Ma mère m'a emporté dans les bois.
+— Non. Je tétais encore. Ses légions ont traversé le Rhône à côté d'ici, l'année où je suis né. Les gens se sont sauvés avec leurs bêtes. Ma mère m'a emporté dans les bois et elle me mettait sa main sur la bouche dès que je pleurais.
 — Et ton père ?
-— Mon père a vu un manteau rouge, de très loin, sur un cheval. Il a dit toute sa vie que c'était lui. C'était peut-être son cuisinier.
+— Mon père était resté caché près de la route. Il a vu un manteau rouge, de très loin, sur un cheval. Il a dit toute sa vie que c'était lui. C'était peut-être son cuisinier.
+Comment savoir ? Personne, ici, ne savait à quoi ressemblait César. On connaissait son nom, et ce qui arrivait aux villages.
 Bellicus est déçu.
-— Moi, j'ai vu ses soldats, dit le vieux. Plus tard, j'avais six ans. Eux, je les ai bien vus.
-Il n'ajoute rien, et personne ne demande.
+— Moi, j'ai vu ses soldats, dit le vieux. J'avais six ans. Eux, je les ai bien vus.
+Son couteau s'est arrêté sur le bois. Il n'ajoute rien, et personne ne demande.
 
 — Et il est où, César ? reprend Bellicus au bout d'un moment.
-— Mort. Tué à coups de couteau, à Rome, par des gens qui mangeaient à sa table. Ici, on l'a su des semaines après, par un marchand de sel. J'avais quatorze ans. On a bu.
+— Mort. Tué à coups de couteau, à Rome, par des gens qui mangeaient à sa table. Ils avaient peur qu'il devienne roi.
+— C'est toi qui l'as su ?
+— Un marchand de sel. Il l'avait appris à la ville, des semaines après. J'avais quatorze ans. Il a dit ça en pesant son sel, et tout le hameau est sorti. On a bu.
 — Alors on a gagné ?
-— Non. Il avait un petit-neveu.
+— Non, dit Carantos. Il avait un petit-neveu.
 Cintugnatos sort de sa ceinture la moitié de pièce et la fait briller près du feu.
 — Le voilà, le petit-neveu, dit-il. Auguste. Enfin, son nez.
 
-Puis le feu baisse, et chacun va à sa [dormir:paillasse]. Les vieux près des braises, Vindulos contre la cloison des bêtes, les garçons entre lui et leurs parents.
-Dans le noir, tout s'entend. Carantos qui ronfle. Un mouton qui tousse. La pluie sur la paille.
-Litugena ne dort pas. Elle prend la main de son mari et la pose sur son ventre vide.
+Puis le feu baisse, et chacun va à sa [dormir:paillasse]. Là aussi, il y a un ordre, et il a ses raisons. Les vieux dorment près des braises, parce qu'ils ont froid les premiers. Vindulos dort contre la cloison des bêtes, parce que c'est lui qui se lève si l'une d'elles est malade. Les garçons sont au milieu, pour qu'on sente tout de suite s'il en manque un.
+Dans le noir, on entend tout. Carantos ronfle. Un mouton tousse. La pluie s'est mise à tomber sur la paille.
+Litugena ne dort pas. Depuis trois semaines, c'est à cette heure-là que ça revient. Elle cherche la main de son mari et la pose sur son ventre vide.
 — Il aurait eu les yeux de ton frère, chuchote-t-elle.
-— Alors on aurait eu des ennuis, chuchote Cintugnatos.
-Il la serre contre lui. Ils ne feront rien d'autre que ça, cette nuit-là. Quand on dort à sept, [intimite:l'amour, c'est une affaire de patience], de silence, ou de foin.
-Dehors, dans le grand arbre devant la porte, quelque chose craque. Il n'y a pas de vent.
-V:Attesté : la maison en bois et torchis, le foyer central, les Gaulois assis sur la paille et couchés sur la dure (Strabon), le long apprentissage des druides sans écriture (César). Attesté aussi : César raconte lui-même qu'il a fait passer le Rhône à ses légions près de Lyon en 58 av. J.-C., puis qu'il s'est battu au bord de la Saône. Il est assassiné en 44 av. J.-C. Des paysans d'ici ont donc vu passer son armée. Lui, presque aucun n'a pu le reconnaître : pas de photo, pas d'affiche, juste un visage sur des pièces. La composition exacte des foyers paysans est mal connue : trois générations ensemble, c'est plausible, pas prouvé.
-R:vindulos|Dix-neuf ans, beau, et il le sait. Il se regarde dans les seaux.
-R:carantos|Il taille une cuillère par saison. Il n'a jamais vu César, mais il a vu ses soldats, à six ans.
-R:divixta|Elle tient le feu, le chaudron et la maison.
-R:bellicus|À neuf ans, il rêve de mordre un soldat romain.
-R:matugenos|Deux ans. Il s'endort debout.
+C'est la première fois qu'elle en parle.
+Cintugnatos met du temps à répondre. Il a peur de se tromper de phrase.
+— Alors on aurait eu des ennuis, chuchote-t-il.
+Il la sent sourire dans son cou. Il la serre contre lui, et ils restent comme ça. Ils ne feront rien d'autre cette nuit : elle a encore mal, et de toute façon, quand on dort à sept, [intimite:l'amour est une affaire de patience], de silence, ou de foin.
+Dehors, dans le grand frêne, quelque chose craque. Il n'y a pas de vent.
+V:Attesté : la maison en bois et torchis, le foyer central, les Gaulois assis sur la paille et couchés sur la dure (Strabon), leurs moustaches qui filtrent la boisson « comme une passoire » (Diodore), le long apprentissage des druides sans écriture (César). César raconte aussi qu'il a fait passer le Rhône à ses légions près de Lyon en 58 av. J.-C., puis qu'il s'est battu au bord de la Saône. Il est assassiné en 44 av. J.-C. Des paysans d'ici ont donc vu passer son armée. Lui, presque aucun n'a pu le reconnaître. La composition exacte des foyers paysans est mal connue : trois générations ensemble, c'est plausible, pas prouvé.
+R:vindulos|Dix-neuf ans. Tout le monde lui dit qu'il est beau, et il a fini par le croire. Sa cicatrice au menton vient d'une chute du frêne.
+R:carantos|Il taille une cuillère par saison et ne dit pas pour qui. Il n'a jamais vu César, mais il a vu ses soldats, à six ans.
+R:divixta|Elle tient le feu et le chaudron. C'est elle qui décide de ce qu'on mange pour que ça dure.
+R:bellicus|À neuf ans, il raconte à tout le monde qu'il aurait pu mordre un soldat romain.
+R:matugenos|Deux ans. Il s'endort debout, accroché à sa mère.
 @1c|M|lugdunum|atelier|À la fin d'avril|Le marteau
-Dans l'atelier de la rue basse, il fait assez chaud pour cuire un œuf sur l'enclume. Lucius Cassius Faber a déjà essayé.
-Il a vingt-deux ans. Son père, légionnaire, a reçu ici un lopin et le droit de vieillir. Il est mort en laissant une épée, une maison étroite et un nom complet, trois mots bien latins qui valent plus que l'épée : [citoyen:la citoyenneté romaine].
-Avec elle, on ne peut pas te fouetter sans procès. On ne peut pas te crucifier.
+À Lugdunum, dans la rue basse, il y a une boutique qu'on repère les yeux fermés. Elle sent le charbon et le métal chaud, et on entend de loin un petit bruit de lime. C'est l'atelier des Faber.
+Le patron s'appelle Lucius Cassius Faber. Il a vingt-deux ans, les cheveux noirs, un tablier de cuir et l'avant-bras gauche couvert de petites brûlures. Il est bronzier : il fabrique des lampes, des poignées de coffre, des clous décorés, et surtout des broches, ces grosses épingles qui ferment les manteaux.
+Il est jeune pour être patron. C'est que son père est mort il y a trois ans et lui a tout laissé.
 
-Lucius [bronze:fond du bronze]. Cuivre, étain, un peu de plomb. Il fait des lampes, des clous décorés, des poignées de coffre, des broches pour fermer les manteaux. Si le moule est humide, il explose. Lucius a une constellation de brûlures sur l'avant-bras gauche. Il leur a donné des noms.
-À côté de lui travaille Philon. Trente-six ans, né à Éphèse, meilleur bronzier que son patron, et ils le savent tous les deux. Philon est [esclave:un esclave]. Le père de Lucius l'a acheté sur un quai, avec une caisse de limes.
-Ils se parlent toute la journée. Ils mangent la même chose. Ils se font rire. Et le soir, l'un des deux ferme la porte à clé, et c'est toujours le même.
+Ce père avait été légionnaire. Vingt ans de marche et de batailles, et à la fin, au lieu d'argent, Rome lui a donné un petit terrain ici, dans une ville neuve, avec d'autres vieux soldats comme lui. C'est ainsi que Rome peuple ses villes : avec des gens qui savent se battre et qui ont enfin le droit de s'asseoir.
+Il a laissé trois choses à son fils. Une épée, accrochée au mur, qui ne sert plus. Une maison étroite. Et un nom en trois morceaux, Lucius Cassius Faber.
+C'est le nom qui vaut le plus cher. Trois noms, ça veut dire [citoyen:citoyen romain]. Un juge doit t'écouter avant de te punir. On ne peut pas te fouetter dans la rue pour l'exemple. Un paysan du coin, lui, n'a qu'un seul nom, et rien de tout ça.
 
-Prisca, vingt ans, la femme de Lucius, tient les comptes sur des tablettes de cire. Elle est née ici, d'une mère gauloise et d'un père qui vendait des clous. Elle parle les deux langues et jure dans une troisième.
-C'est elle qui voit entrer le paysan. Un grand sec, moustache de paille, un sac de grain sur l'épaule. Il regarde les lampes comme on regarde des bijoux. Puis il montre du doigt une petite broche en forme de feuille.
-— Du frêne ? demande Lucius.
-L'autre ne comprend pas. Prisca traduit. Le visage du paysan s'ouvre.
+Pour fabriquer une broche, [bronze:Lucius commence par la sculpter dans la cire]. Il l'enferme dans de l'argile et il chauffe. La cire fond, elle coule dehors, et il reste un trou exactement de la même forme. C'est là qu'il verse le bronze.
+C'est le moment dangereux. S'il est resté un peu d'eau dans l'argile, elle devient vapeur d'un seul coup, et le moule explose. Voilà d'où viennent les brûlures. Lucius en a tellement qu'il leur a donné des noms. La plus grande s'appelle Tante Cassia, parce qu'elle le gratte quand il va pleuvoir.
+— Ton argile n'est pas sèche, dit une voix derrière lui.
+— Elle est sèche.
+— Alors mets-toi devant, dit la voix. Moi, je recule.
 
-C'est pour sa femme, explique-t-il. Elle a mis au monde un enfant mort. Il n'a pas d'argent, il a du blé. Et une moitié d'Auguste.
-Lucius pèse la broche, pèse le grain. L'échange est mauvais. Il cherche le regard de Prisca, qui tient les comptes et qui devrait dire non.
-Prisca a une semaine de retard, et ça ne lui arrive jamais. Elle ne l'a encore dit à personne.
-— Prends le blé, dit-elle. Laisse-lui la moitié d'Auguste.
-Lucius pousse la feuille de bronze vers l'homme et, d'un coup de poinçon, ajoute au revers une minuscule marque : un marteau.
-C'est la première pièce qu'il signe. Il ne sait pas pourquoi celle-là.
-V:Attesté : Lyon, colonie de citoyens fondée en 43 av. J.-C., pleine d'artisans, et la technique de la cire perdue. Inventé : les Faber, Philon et la broche.
+La voix, c'est Philon. Il a trente-six ans, une barbe noire et courte, et il est né très loin, à Éphèse, une grande ville grecque au bord de la mer. Il travaille le bronze mieux que Lucius. Tout le quartier le sait, Lucius le premier : c'est Philon qui lui a tout appris.
+Philon est [esclave:un esclave]. Le père de Lucius l'a acheté sur un quai, il y a treize ans, avec une caisse d'outils. Le prix était pour les deux ensemble.
+Depuis, ils passent leurs journées côte à côte. Ils mangent dans le même plat. Ils se moquent des mêmes clients. Quelqu'un qui entrerait sans rien savoir les prendrait pour deux frères. Mais le soir, quand Philon descend dormir près de la forge, l'un des deux ferme la porte à clé, et c'est toujours le même.
+Ils n'en parlent jamais.
+
+Il y a une troisième personne dans l'atelier, et c'est elle qui sait combien d'argent il reste. Prisca, vingt ans, est la femme de Lucius. Son père vendait des clous, il n'avait pas de fils, alors il lui a appris à lire et à compter pour tenir la boutique. C'est rare. Elle note tout sur des tablettes de cire : ce qui entre, ce qui sort, et ceux qui promettent de payer demain.
+Son père parlait latin, sa mère gaulois. Elle parle donc les deux, et ça sert tous les jours, parce que la moitié des clients ne comprend pas l'autre moitié. Pour jurer, elle préfère le grec. C'est Philon qui lui a appris.
+Ce matin, elle lève la tête la première. Un paysan est arrêté sur le seuil. Il est grand, sec, avec une moustache couleur de paille et un sac de grain sur l'épaule. Il n'ose pas entrer. Il regarde les lampes brillantes comme on regarde des bijoux.
+
+Tu le connais. C'est Cintugnatos, du Frêne. Il a marché deux heures pour venir.
+Il montre du doigt une toute petite broche, en forme de feuille.
+— Du frêne ? demande Lucius en latin.
+L'autre ne comprend pas. Prisca traduit. Alors le visage du paysan s'ouvre d'un coup. Il parle, il parle vite, il montre avec les mains la taille d'un arbre, puis la taille d'un bébé.
+Prisca a cessé de sourire.
+— C'est pour sa femme, dit-elle à Lucius. Elle a accouché d'un enfant mort, à la fin de l'hiver. Il dit que chez eux, il y a un frêne devant la porte. Il voudrait qu'elle ait quelque chose de beau. Il n'a pas d'argent. Il a ce sac de blé, et une moitié de pièce.
+
+Lucius soupèse le sac. Il connaît le prix du blé et il connaît le prix du bronze. La broche vaut le double. Il cherche le regard de Prisca. D'habitude, c'est elle qui dit non, et lui qui est désolé.
+Mais Prisca regarde le paysan. Elle a une semaine de retard, et ça ne lui arrive jamais. Elle n'en a encore parlé à personne, pas même à Lucius. Elle y pense depuis ce matin avec de la joie. Et maintenant elle y pense aussi avec de la peur.
+— Prends le blé, dit-elle. Laisse-lui sa moitié de pièce.
+Lucius ne discute pas. Il prend la petite feuille, il la retourne, et soudain il attrape un poinçon. D'un coup sec, il frappe une marque au dos. *Tac.* Un marteau, minuscule.
+Faber, en latin, veut dire « l'artisan ». Un marteau, c'est donc un peu sa signature. Il n'avait encore jamais signé une pièce. Il ne saurait pas dire pourquoi il commence par celle-là.
+V:Attesté : Lyon, colonie de citoyens fondée en 43 av. J.-C., pleine d'artisans, et la technique de la cire perdue. Rome installait bien ses anciens soldats dans des villes nouvelles. Inventé : les Faber, Philon et la broche.
 R:lucius|Il a échangé une broche en feuille de frêne contre un sac de blé. C'est la première pièce qu'il a signée d'un marteau.
 R:prisca|Elle pense attendre un enfant. Elle ne l'a dit à personne.
-R:philon|Esclave né à Éphèse, meilleur bronzier que son maître.
+R:philon|Esclave né à Éphèse. C'est lui qui a appris le métier à Lucius.
 R:cintugnatos|Il a acheté une broche en feuille de frêne pour Litugena, contre du blé.
 @1d|M|lugdunum|lyon|Le soir, rue basse|La ville la nuit
-Lugdunum a quarante-trois ans. C'est une ville plus jeune que sa grand-mère, dit Prisca, et elle a déjà des fissures.
-Tout est neuf et tout est en travaux. Là-haut, sur la colline, il y a [theatre:un théâtre] où quelques milliers de personnes peuvent rire en même temps. En bas, près de la rivière, des hangars, des bateaux plats, des hommes qui hurlent des prix en quatre langues.
-Les Faber habitent au-dessus de l'atelier. Une chambre, une réserve, un balcon de bois qui penche. En dessous, la forge garde la chaleur. L'hiver, les voisins trouvent toujours une raison de passer.
+Quand Lucius ferme les volets de l'atelier, la rue, elle, se réveille.
+Lugdunum est une ville étrange : elle est plus jeune que beaucoup de ses habitants. Rome l'a fondée il y a quarante-trois ans, sur une colline au-dessus de deux rivières. La grand-mère de Prisca était déjà mariée, et elle se souvient très bien du premier mur.
+Alors tout est en chantier. Là-haut, on a construit [theatre:un théâtre] où des milliers de personnes peuvent rire en même temps. En bas, près de l'eau, on décharge des bateaux jusqu'à la nuit : du vin d'Italie, de l'huile d'Espagne, des peaux qui viennent du nord. Les marchands arrivent de partout, et ils s'injurient en quatre langues.
+Et comme on a bâti vite, il y a déjà des fissures.
 
-Chez eux, on n'a [cuisine:pas vraiment de cuisine]. Prisca descend acheter le dîner au coin, chez une veuve qui tient un comptoir percé de trous où mijotent des marmites. Pois chiches, saucisse, pain, un pichet de vin coupé d'eau. Trois petites pièces.
-— Il est aigre, ton vin.
-— Il est comme moi, dit la veuve, il a voyagé.
-Autour, on joue aux dés, on se bat pour un dé, et on se réconcilie en accusant un troisième.
+Les Faber habitent au-dessus de l'atelier. On monte par une échelle raide. Il y a une chambre, une réserve et un balcon de bois qui penche, sur lequel on ne va qu'un par un.
+La forge, en dessous, reste chaude longtemps après le travail. L'hiver, c'est le meilleur appartement de la rue, et les voisins trouvent toujours une raison de passer. Ils viennent rendre un bol. Ils viennent demander si on n'a pas vu leur chien. Ils restent deux heures.
+Ce qu'il n'y a pas, c'est [cuisine:une cuisine]. Personne n'en a, dans la rue. Les murs sont en bois, les maisons se touchent, et un feu mal éteint suffirait à tout brûler. On achète donc son dîner tout chaud, en bas.
 
-On mange à trois, elle, Lucius et Philon, sur des tabourets. Seuls les riches [banquet:mangent couchés]. Ensuite Philon descend dormir près de la forge, et Lucius tourne la clé.
-Prisca se lave le visage et les bras dans une cuvette. Elle défait ses épingles. Elle a une petite lampe à huile, avec un couple enlacé moulé dessus, un cadeau de mariage de sa tante. [lampe:Tout le monde en a une.] On n'y voit rien d'extraordinaire. On y voit des gens contents.
+Prisca descend chez la veuve.
+C'est au coin de la rue : un comptoir de pierre, percé de grands trous ronds. Dans chaque trou est enfoncé un pot, et dans chaque pot mijote quelque chose. On montre du doigt, la veuve remplit. Ce soir, ce sont des pois chiches à la saucisse. Avec le pain et un pichet de vin, ça fait trois petites pièces.
+Tout le monde l'appelle « la veuve » parce qu'elle a enterré deux maris, et qu'on ne sait plus lequel lui a laissé la boutique.
+— Il est aigre, ton vin, dit Prisca, qui le dit chaque soir.
+— Il est comme moi, répond la veuve. Il a voyagé.
+Autour d'elles, des bateliers jouent aux dés. C'est interdit de jouer de l'argent, donc ils le font en se cachant très mal. L'un accuse l'autre d'avoir un dé truqué. On crie, on se lève, on s'attrape par la tunique. Puis quelqu'un trouve un troisième homme à accuser, et les deux premiers se rassoient, amis comme avant.
+
+En haut, ils mangent à trois, Prisca, Lucius et Philon, sur des tabourets, autour de l'unique table. On raconte que les gens riches [banquet:dînent couchés]. Lucius a essayé une fois, pour voir. Il a renversé la sauce dans sa manche.
+Puis Philon souhaite bonne nuit, il descend, et Lucius tourne la clé derrière lui. Il le fait vite, en regardant ailleurs.
+Prisca se lave le visage et les bras dans une cuvette. Elle retire ses épingles une par une et les compte, parce que ça coûte cher. Elle a allumé une petite lampe à huile. Sur le dessus, il y a un couple enlacé, moulé dans la terre cuite, tout nu et de bonne humeur. C'est sa tante qui la lui a offerte pour son mariage, devant tout le monde, et personne n'a rougi : [lampe:on en trouve dans toutes les maisons].
+
+Elle a passé la soirée à chercher comment le dire. Elle avait pensé à plusieurs belles phrases.
 — Lucius.
 — Mm.
 — Il va falloir pousser les tabourets, l'hiver prochain.
-— Pourquoi ?
-Elle attend. Il compte sur ses doigts brûlés. Elle voit exactement l'instant où il comprend : il se cogne la tête à la poutre.
-En bas, on entend Philon demander si tout va bien.
-V:Attesté : le théâtre de Lyon est augustéen, les comptoirs de cuisine de rue sont partout dans les villes romaines, les lampes à scène érotique sont un objet banal. Les logements étroits au-dessus des boutiques sont connus surtout à Pompéi et Ostie : on les imagine ici.
-R:prisca|Elle a annoncé sa grossesse à Lucius.
+Lucius regarde les tabourets.
+— Pourquoi ? Ils sont très bien là.
+Elle ne répond pas. Elle attend. L'hiver prochain. Il se demande ce qui peut bien prendre de la place, l'hiver prochain. Il compte sur ses doigts brûlés, avril, mai, juin, il arrive à janvier, il s'arrête.
+Elle voit exactement l'instant où il comprend. Il se lève d'un bond, il oublie que le plafond est bas, et sa tête cogne la poutre si fort que la lampe tremble.
+— Tout va bien ? crie Philon, en bas, derrière la porte fermée.
+Lucius se tient le crâne à deux mains. Il rit et il a les larmes aux yeux, et il ne sait pas si c'est la poutre.
+— Oui, dit-il. Tout va bien.
+V:Attesté : le théâtre de Lyon est augustéen, les comptoirs de cuisine de rue sont partout dans les villes romaines, les lampes à scène érotique sont un objet banal, les jeux d'argent étaient interdits et tout le monde y jouait. Les logements étroits au-dessus des boutiques sont connus surtout à Pompéi et Ostie : on les imagine ici.
+R:prisca|Elle a annoncé à Lucius qu'elle attendait un enfant.
 R:lucius|Il va être père. Il s'est cogné à la poutre en l'apprenant.
 @1e|R|condate|autel|Le premier août|Soixante peuples
-Soixante peuples gaulois montent la pente en procession, et Caius Julius Taurus transpire sous sa toge.
-Une toge, c'est cinq mètres de laine blanche qu'on ne peut pas mettre seul, qui tombe dès qu'on lève le bras et qui signale à tout le monde qu'on n'a rien à porter soi-même. C'est exactement pour ça qu'on l'aime.
-Chaque 1ᵉʳ août, les délégués de toute la Gaule chevelue se réunissent ici, à Condate, là où la Saône rejoint le Rhône. [autel:Un autel immense], deux colonnes surmontées de Victoires, les noms des soixante peuples gravés. On sacrifie à Rome et à l'empereur. On discute. On se plaint, poliment. On mange énormément.
+Une toge, c'est très beau sur les statues. En plein mois d'août, dans une montée, c'est une punition.
+C'est un drap de laine blanche de cinq mètres de long. Il faut quelqu'un pour t'aider à l'enrouler autour de toi, et ça prend un bon moment. Rien ne l'attache. Si tu lèves le bras gauche, tout tombe. Tu ne peux donc ni courir, ni porter un sac, ni travailler. Et c'est justement à ça qu'elle sert : elle montre à tout le monde que tu as d'autres gens pour le faire.
+Caius Julius Taurus transpire dans la sienne depuis le bas de la pente, et il ne la retirerait pour rien au monde. Seuls les citoyens romains ont le droit d'en porter une.
 
-Le grand-père de Taurus avait des moustaches et se battait à moitié nu. Il a choisi César au bon moment. Résultat : *Caius Julius*, le nom même du conquérant, offert à toute la famille. Taurus a trente-six ans. Il se rase tous les jours et fait venir son vin d'Italie.
-— On raconte que {licinus:Licinus} est encore en vie, glisse un délégué éduen.
-Taurus grimace. Tout le monde connaît Licinus. Un Gaulois, ancien esclave, devenu percepteur. Il avait expliqué sans rire que l'année comptait quatorze mois, pour toucher deux mois d'impôt en plus.
-— Voilà ce qui arrive quand on donne le pouvoir à des esclaves, dit Taurus.
+Autour de lui, ils sont des centaines à monter en procession. Chaque 1ᵉʳ août, c'est la même chose : les soixante peuples de la Gaule envoient leurs hommes les plus importants ici, à Condate, à la pointe où la Saône rejoint le Rhône.
+En haut, il y a [autel:un autel immense], en marbre, entre deux colonnes surmontées de déesses ailées. Dessus sont gravés les noms des soixante peuples. Rome l'a construit il y a douze ans. L'idée est simple. Ces gens-là se sont fait la guerre entre eux pendant des siècles. Maintenant, une fois par an, ils viennent tous au même endroit prier pour le même empereur. Pendant qu'ils prient ensemble, ils ne préparent pas de révolte.
+On tue des bœufs, on brûle la part des dieux, on mange le reste. On a aussi le droit de se plaindre des gouverneurs, à condition de le faire avec de jolies phrases.
 
-Sa femme, Julia Vitalis, vingt-deux ans, regarde la fumée monter de l'autel. Elle pense que ça n'a rien à voir avec les esclaves.
-Leur fils Severus, trois ans, s'est endormi contre une colonne. L'homme qui l'évente avec une plume n'a pas de nom dans la conversation. Il s'appelle Hilarus, « le joyeux ». C'est Taurus qui a choisi.
-En contrebas, il y a l'autre fête, celle des gens qui n'ont pas de toge. Des porcs qui tournent, des [marche:marchands] de sel, de peignes, de couteaux, d'amulettes. Un ours galeux. Une flûte. De temps en temps, un éclat de rire monte jusqu'aux délégués, et l'un d'eux, une seconde, a l'air d'avoir envie de descendre.
-V:Attesté : l'autel des Trois Gaules, consacré en 12 av. J.-C., l'assemblée des soixante peuples et l'affaire des quatorze mois de Licinus (Dion Cassius). La fête populaire à côté est très probable, mais personne ne l'a décrite.
-R:taurus|Riche propriétaire, petit-fils d'un guerrier rallié à César. Il représente son peuple à l'autel des Trois Gaules.
-R:vitalis|Vingt-deux ans. Elle se tait beaucoup et n'en pense pas moins.
+Si Taurus est ici en toge, et pas en bas avec les vendeurs de saucisses, c'est à cause de son grand-père.
+Ce grand-père-là avait une grande moustache et se battait à cheval. Quand César est arrivé en Gaule, il a dû choisir : résister, ou l'aider. Il l'a aidé. Il a gardé ses terres, il en a gagné d'autres, et César lui a donné la citoyenneté romaine avec son propre nom. Depuis, toute la famille s'appelle Caius Julius, exactement comme le conquérant.
+Taurus a trente-six ans. Il se rase chaque matin, parce que la moustache fait gaulois. Il fait venir son vin d'Italie, parce que la bière fait gaulois. Il a gardé un seul mot de l'ancien temps, à la fin de son nom : Taurus, « le taureau ». Il dit que c'est pour l'allure.
+
+— Il paraît que {licinus:Licinus} vit encore, glisse son voisin, un Éduen très rouge sous sa toge.
+Taurus fait la grimace. Ce nom, personne ne l'a oublié. Licinus était gaulois, prisonnier de guerre, esclave de César. César l'a libéré, Auguste lui a confié les impôts de la Gaule. Et comme les impôts se payaient chaque mois, il a eu une idée : il a expliqué, sans rire, que l'année comptait quatorze mois. Deux mois d'impôt en plus, et il en gardait une bonne part. Il y a eu tellement de plaintes qu'Auguste en personne est venu voir.
+— Voilà ce qui arrive quand on donne du pouvoir à un esclave, dit Taurus.
+
+Sa femme, Julia Vitalis, a vingt-deux ans. Elle se tient un pas derrière lui, comme il faut, et elle regarde la fumée monter. Elle pense à autre chose. Elle pense que Licinus a volé parce que personne ne vérifiait ses comptes, et que ça n'a rien à voir avec les esclaves. Mais ici, les femmes ne donnent pas leur avis. Elle a pris l'habitude de le garder. Elle en a déjà toute une collection.
+Leur fils Severus, trois ans, a tenu jusqu'à la première prière. Maintenant, il dort contre une colonne, la bouche ouverte.
+Près de lui, un homme mince aux cheveux roux agite une grande plume pour lui faire de l'air. Il le fait depuis ce matin, et personne ne lui a parlé. C'est un esclave, Hilarus. En latin, ça veut dire « le joyeux ». Ce n'est pas le nom que sa mère lui avait donné. Taurus l'a choisi le jour où il l'a acheté, parce que ça l'amusait. Alors Hilarus sourit. C'est plus prudent.
+
+En contrebas, au bord de l'eau, il y a l'autre fête. Celle des gens qui n'ont pas de toge.
+On n'y prie pas beaucoup. Des porcs entiers tournent au-dessus des braises. [marche:Des marchands] vendent du sel, des couteaux, des peignes, des amulettes contre la fièvre. Un montreur traîne un ours maigre qui n'a plus de dents. Quelqu'un joue de la flûte, de plus en plus vite.
+De temps en temps, un grand éclat de rire monte jusqu'à l'autel. Les délégués font semblant de ne rien entendre. Mais Taurus tourne la tête, une seconde. Quand il était petit, avant de savoir bien parler latin, son grand-père l'emmenait à des fêtes comme celle-là. Il se rappelle le goût du porc, et la graisse qui coulait jusqu'aux coudes.
+Il remonte sa toge sur son épaule et il regarde de nouveau devant lui.
+V:Attesté : l'autel des Trois Gaules, consacré en 12 av. J.-C., l'assemblée des soixante peuples et l'affaire des quatorze mois de Licinus (Dion Cassius). Attesté aussi : beaucoup de nobles gaulois alliés de César ont reçu son nom, Caius Julius. La fête populaire à côté est très probable, mais personne ne l'a décrite.
+R:licinus|Ancien esclave devenu percepteur. Il avait inventé une année de quatorze mois pour faire payer deux mois d'impôt en plus.
+R:taurus|Riche propriétaire. Son grand-père a choisi le camp de César. Il représente son peuple à l'autel des Trois Gaules.
+R:vitalis|Vingt-deux ans. Elle a un avis sur tout, et elle le garde pour elle.
 R:severus|Trois ans. Il s'est endormi pendant la cérémonie.
-R:hilarus|Esclave des Taurus. Son nom veut dire « le joyeux ». Il ne l'a pas choisi.
+R:hilarus|Esclave des Taurus. Son nom veut dire « le joyeux ». C'est son maître qui l'a choisi.
 @1f|P|condate|quais|Le même soir, en contrebas|La fille du passeur
-Vindulos est venu vendre des fromages. Il lui en reste neuf et il s'en fiche complètement.
-Il s'est lavé les cheveux à [cheveux:l'eau de chaux], ce matin, pour les éclaircir. Ils tiennent droit comme une crinière. Il a la peau du crâne en feu et il se trouve irrésistible.
-La fille, de l'autre côté du cochon, le regarde. Vindulos rentre le ventre. Il n'en a pas, mais on ne sait jamais.
-Elle s'approche. Elle est grande, large d'épaules, des bras de rameuse et une dent un peu cassée. Elle sent la rivière.
+Dans la foule, en bas, il y a Vindulos.
+Il est venu pour travailler, en principe. Son frère lui a confié dix fromages à vendre. C'est de l'argent pour le prochain impôt, et Cintugnatos le lui a répété trois fois. La fête est presque finie, Vindulos a vendu un fromage, et il s'en fiche complètement.
+Lui, il est surtout venu pour qu'on le voie. Ce matin, il s'est lavé les cheveux à [cheveux:l'eau de chaux]. C'est ce que font les guerriers dans les histoires de son père : la chaux éclaircit les cheveux et les durcit, on les tire en arrière, et ils restent dressés comme la crinière d'un cheval. Il s'est entraîné deux fois en cachette. Ça brûle. Il a la peau du crâne en feu depuis l'aube, et il se trouve irrésistible.
+
+De l'autre côté d'un cochon qui tourne, une fille le regarde.
+Vindulos a l'habitude. Il fait comme toujours : il rentre le ventre, il prend l'air de penser à quelque chose, et il attend qu'elle vienne.
+Elle vient. Elle est grande, presque autant que lui, avec des épaules larges, une grosse tresse châtain et une dent un peu cassée. Le bas de sa robe est mouillé, et elle sent la rivière. Elle s'arrête devant lui. Elle regarde ses cheveux, longtemps, avec une vraie curiosité.
 — Tu as un oiseau mort sur la tête ? demande-t-elle.
+On ne lui avait jamais dit ça. Toutes les phrases que Vindulos garde pour les filles commencent par « merci ». Il n'en a aucune pour cette situation.
 
-Elle s'appelle Nertomara. Vingt ans. Son père est passeur sur la Saône, et comme il a mal au dos, c'est elle qui passe les gens. Elle a déjà jeté deux hommes à l'eau.
-— Pourquoi ? demande Vindulos.
-— Ils parlaient de mes bras.
-Vindulos, qui allait parler de ses bras, parle de fromage.
-Il en parle longtemps. Il parle de l'herbe, des vaches, du sel qu'il faut mettre avec les doigts et jamais avec la main. Il oublie d'être beau. C'est là qu'elle commence à le trouver intéressant.
+Elle s'appelle Nertomara et elle a vingt ans. Son père est passeur : il a une grande barque plate, et comme il n'y a pas de pont dans le coin, on le paie pour traverser la Saône, avec sa charrette, ses vaches ou sa belle-mère. Mais il s'est abîmé le dos il y a quatre ans. Depuis, c'est elle qui tient la rame. C'est de là que viennent les épaules.
+— Tous les jours ? demande Vindulos.
+— Tous les jours. J'ai déjà jeté deux hommes à l'eau.
+— Pourquoi ?
+— Le premier a parlé de mes bras. Le deuxième aussi.
+Vindulos, qui allait justement parler de ses bras, ouvre la bouche, la referme, et cherche en vitesse un autre sujet.
+Il regarde ce qu'il a dans les mains.
+— Tu aimes le fromage ? dit-il.
 
-On danse. [danse:Personne ne sait comment ils dansaient], mais ils dansaient : en rond, en ligne, trop près. La flûte va plus vite. Une vieille tape sur un chaudron.
-À un moment, elle lui prend le poignet, juste le poignet, pour l'emmener boire. Il sentira encore la forme de ses doigts en rentrant.
-Autour d'eux, d'autres couples s'éloignent vers les saules. C'est la fête, il fait chaud, et chez les paysans, [frequenter:personne ne tient un registre].
-Nertomara, elle, ne s'éloigne pas. Elle croque dans un fromage.
+Alors il lui parle de fromage, faute de mieux. Et il se passe une chose qu'il n'avait pas prévue : il s'y intéresse.
+Il explique que le goût change selon l'herbe, et qu'au printemps, quand les vaches mangent des fleurs, le lait devient presque jaune. Il explique qu'il faut retourner chaque fromage tous les jours, comme un malade. Il explique le sel. On le met du bout des doigts, un peu partout. Jamais à pleine main, parce que la main est chaude, le fromage transpire et tout est fichu. Il montre avec ses doigts, au-dessus d'un fromage qui n'existe pas.
+Il ne rentre plus le ventre. Une mèche de cheveux durs s'est cassée et lui pend sur l'oreille. Il a complètement oublié d'être beau.
+C'est là, exactement là, que Nertomara commence à le trouver intéressant.
+
+La flûte a changé d'air, et les gens se mettent à danser. [danse:Personne aujourd'hui ne sait plus comment.] Ils ont fait des rondes, sans doute, et des lignes, en se tenant la main et en se marchant dessus. Une vieille femme tape sur un chaudron pour donner le rythme.
+Nertomara danse mal et fort. Vindulos danse bien, et pour une fois il ne vérifie pas si on le regarde.
+Au bout d'un moment, elle a soif. Elle l'attrape par le poignet, juste le poignet, et elle le tire à travers la foule jusqu'au tonneau de bière. Ça ne dure rien. Mais elle a la main dure, à cause de la rame, et il sentira encore la place de chaque doigt en rentrant chez lui.
+Le soir tombe. Autour d'eux, des couples s'éloignent vers les saules, au bord de l'eau, là où il fait sombre. C'est la fête, il fait chaud, et chez les paysans, [frequenter:personne ne tient un registre]. Vindulos regarde les saules. Il regarde Nertomara.
+Nertomara, elle, a pris un fromage dans son panier et elle mord dedans.
+
+Elle mâche longtemps. Il attend, et il s'aperçoit qu'il a peur.
 — Il est trop salé, dit-elle.
-— Reviens au prochain marché, je t'en ferai un moins salé.
-— C'est moi qui passe le bac. C'est toi qui reviens.
+On lui a dit cent fois qu'il était beau. On ne lui avait jamais dit que son fromage était trop salé. Bizarrement, c'est la deuxième phrase qui compte.
+— Reviens au prochain marché, dit-il. Je t'en ferai un moins salé.
+— C'est moi qui tiens la barque, dit Nertomara. Je suis toujours au même endroit. C'est toi qui reviens.
+Et elle s'en va, avec le fromage.
 
-Il rentre à pied, deux heures de nuit, en chantant faux. Au Frêne, Carantos est encore sur le banc. Les vieux dorment peu.
+Il rentre à pied, deux heures dans la nuit, en chantant faux. Il n'a presque rien vendu, il n'a plus de coiffure, il n'a jamais été aussi content.
+Au Frêne, tout le monde dort, sauf Carantos. Les vieux dorment peu. Il est assis sur le banc, contre l'arbre, et il a tout entendu venir, la chanson comprise.
 — Elle s'appelle comment ?
-— Qui ?
-— Tu as vendu un fromage sur dix et tu souris.
-Vindulos s'assoit à côté de son père. Au-dessus d'eux, le frêne cache un morceau d'étoiles.
+— Qui ça ?
+— Tu avais dix fromages, dit le vieux. Il t'en reste huit et tu souris.
+Vindulos s'assoit à côté de son père. Au-dessus d'eux, les branches du frêne cachent un morceau du ciel.
 — Nertomara, dit-il.
-Le vieux hoche la tête. Ça veut dire « la grande force ». Il lève les yeux vers l'arbre, comme s'il attendait un avis.
-— L'arbre dit que tu es fichu, traduit-il.
-V:Attesté : les cheveux éclaircis à l'eau de chaux (Diodore), Nertomarus et Nertomara, de vrais noms gaulois. On ne connaît presque rien des rencontres entre jeunes paysans gaulois : cette soirée est imaginée à partir de ce qu'on sait des fêtes et des marchés.
-R:vindulos|À la fête du 1ᵉʳ août, il a rencontré Nertomara, la fille du passeur. Il est fichu.
-R:nertomara|Fille du passeur de la Saône. Elle a déjà jeté deux hommes à l'eau.
+Carantos hoche la tête. En gaulois, chaque nom veut dire quelque chose. Celui-là veut dire « la grande force ». Il pense aux jolies filles que son fils a ramenées en paroles depuis trois ans, et dont il ne se rappelle pas un seul nom. Puis il lève les yeux vers les feuilles, comme s'il attendait un avis.
+Dans la famille, on a toujours demandé son avis à l'arbre. On ne sait pas s'il répond. On sait que Carantos traduit.
+— Alors ? dit Vindulos.
+— Il dit que tu es fichu.
+V:Attesté : les cheveux éclaircis à l'eau de chaux et dressés comme une crinière (Diodore), Nertomarus et Nertomara, de vrais noms gaulois. On ne connaît presque rien des rencontres entre jeunes paysans gaulois : cette soirée est imaginée à partir de ce qu'on sait des fêtes et des marchés.
+R:vindulos|À la fête du 1ᵉʳ août, il a rencontré Nertomara, la fille du passeur. Elle trouve son fromage trop salé. Il est fichu.
+R:nertomara|Elle fait traverser la Saône à la place de son père. Elle a déjà jeté deux hommes à l'eau.
+R:carantos|Il demande leur avis aux branches du frêne, et il traduit la réponse.
 @1g|D|rome|palais|En septembre|L'homme aux quatre tuniques
-Le maître du monde se réveille mal. Il a un petit lit bas, dans une petite chambre, la même depuis quarante ans, été comme hiver. {auguste:Auguste} a soixante-deux ans. [auguste:Il dort sept heures, en morceaux.] Quand il n'y arrive pas, il fait venir quelqu'un pour lui lire des histoires.
-On s'attend à un géant. C'est un homme plutôt petit, qui porte des semelles épaisses. Les dents écartées, abîmées. Les sourcils qui se touchent. Des yeux clairs dont il est très fier : il aime que les gens baissent les leurs, comme devant le soleil.
-L'hiver, il met quatre tuniques l'une sur l'autre, plus une chemise de laine, plus des bandes autour des cuisses. Le maître du monde est frileux.
+Le nom qui est sur la moitié de pièce de Cintugnatos appartient à un homme. À cette heure-ci, à Rome, cet homme n'arrive pas à dormir.
+Il commande un empire si grand qu'il faut des mois pour le traverser. On s'attendrait à un palais, à un lit d'or. {auguste:Auguste} dort dans une petite chambre presque vide, sur un lit bas, sous une couverture ordinaire. C'est la même chambre depuis quarante ans, été comme hiver.
+C'est un choix. À Rome, les gens détestent les rois. Un homme qui vivrait comme un roi donnerait des idées à ses ennemis. Alors Auguste vit comme un vieux monsieur économe, et il s'arrange pour que tout le monde le sache.
+[auguste:Il dort par petits morceaux], sept heures au plus. Quand il se réveille au milieu de la nuit, il a horreur d'être seul dans le noir. Il fait venir quelqu'un, qui s'assoit près du lit et lui raconte des histoires jusqu'à ce qu'il se rendorme.
 
-Il mange comme un maçon. Du pain grossier, des petits poissons, du fromage pressé à la main, des figues vertes. N'importe quand, sur un coin de table, dans la litière.
-Toute la ville est à lui et il fait semblant du contraire. Il n'est pas roi. Surtout pas. Il est « le premier des citoyens ». Il demande au Sénat, et le Sénat dit oui. [auguste2:C'est tout l'art.]
-Il a gagné ce pouvoir jeune, dans le sang, en signant des listes de gens à égorger. Il y a si longtemps que les témoins sont morts. Il ne lui manque qu'une chose.
+Au matin, il faut l'habiller, et c'est long.
+Les statues le montrent grand, jeune et musclé. Elles mentent. Il a soixante-deux ans. Il est plutôt petit, et il porte des semelles épaisses pour qu'on ne le remarque pas. Ses dents sont abîmées, ses sourcils se rejoignent au milieu du front.
+Il est surtout frileux. L'hiver, il met quatre tuniques l'une sur l'autre, plus une chemise de laine en dessous, plus des bandes de tissu autour des jambes. Toute sa vie, il a été malade : du foie, de la gorge, des mains. Ses médecins l'ont cru mort plusieurs fois. Ceux qui attendaient sa place aussi. Ils sont presque tous morts avant lui.
+Une seule chose, chez lui, ressemble aux statues : ses yeux, très clairs. Il en est fier. Il aime regarder les gens fixement et les voir baisser la tête, comme devant le soleil.
 
-— Des nouvelles de Caius ? demande-t-il.
-Caius, son petit-fils, vingt ans, est en Orient avec une armée. Auguste l'a adopté, avec son frère Lucius. Il leur a appris lui-même à lire, à nager, et à imiter son écriture. Ils auront tout.
-{livie:Livie}, sa femme, brode de l'autre côté de la pièce. Elle a cinquante-huit ans. Elle a un fils à elle, d'avant, {tibere:Tibère}. Quarante et un ans, le meilleur général de l'Empire. Il s'est disputé avec tout le monde et il vit à Rhodes depuis six ans, dans une petite maison, à suivre des cours de philosophie.
-— Les garçons vont très bien, dit Livie.
-Elle ne lève pas les yeux de son fil.
-V:Attesté : tous ces détails intimes viennent de Suétone, qui a eu accès aux lettres d'Auguste. L'absence de Tibère à Rhodes est réelle. Le silence de Livie est à nous.
+Il mange quand il a faim, debout, dans un coin, comme un ouvrier entre deux chantiers. Du pain grossier, des petits poissons, des figues vertes, du fromage frais.
+Puis on lui apporte les affaires du monde, et là, il faut comprendre une chose. Officiellement, Auguste n'est pas empereur. Il n'est surtout pas roi. Il se fait appeler « le premier des citoyens ». Il y a toujours un Sénat, avec ses six cents grands seigneurs. Il y a toujours des élections. Quand Auguste veut quelque chose, il le demande poliment au Sénat. Et le Sénat dit oui, à chaque fois, parce que l'armée obéit à Auguste.
+Tout le monde connaît le truc. Personne ne le dit. [auguste2:C'est tout son art.]
+
+Il n'a pas toujours été poli.
+Il avait dix-huit ans quand son grand-oncle César a été tué. Il était maladif, inconnu, et César en avait fait son héritier. Pour garder l'héritage, il a fallu se battre pendant treize ans. Avec ses alliés, il a dressé des listes de noms, et on les a affichées dans Rome. N'importe qui pouvait tuer un homme de la liste et toucher une récompense. Il y a eu des centaines de morts, peut-être bien plus.
+Aujourd'hui, les témoins sont vieux et parlent bas. La paix dure depuis trente ans, et beaucoup de gens pensent que ça valait ce prix. Lui, on ne sait pas ce qu'il en pense. Il n'en parle jamais.
+
+Il ne lui manque qu'une chose, et elle l'empêche de dormir : quelqu'un à qui laisser tout ça. Il n'a pas de fils.
+Il a une fille, qui lui a donné des petits-fils. Il a adopté les deux aînés, Caius et Lucius, quand ils étaient petits. Il leur a appris lui-même à lire et à nager. Il leur a même appris à imiter son écriture, pour le jour où ils signeraient à sa place.
+— Des nouvelles de Caius ? demande-t-il, comme chaque matin.
+Caius a vingt ans et il est très loin, en Orient, à la tête d'une armée. C'est son apprentissage.
+— Les garçons vont très bien, répond une voix calme.
+
+C'est {livie:Livie}, sa femme. Elle est assise de l'autre côté de la pièce et elle brode. Elle a cinquante-huit ans. Ils sont mariés depuis trente-huit ans. Leur seul enfant est mort à la naissance.
+Mais Livie avait un premier mari, avant, et de ce mari, elle a un fils. Il s'appelle {tibere:Tibère}. Il a quarante et un ans. C'est sans doute le meilleur général de l'Empire. Il a gagné des guerres pour Auguste pendant vingt ans. Et puis Auguste a commencé à tout préparer pour ses deux petits-fils, encore enfants. Tibère a compris qu'il ne serait jamais le premier. Il a dit qu'il était fatigué, il a pris un bateau, et il est parti vivre sur l'île de Rhodes. Il y suit des cours de philosophie.
+Ça fait six ans. Il voudrait rentrer, maintenant. Auguste refuse. On ne prononce plus beaucoup son nom dans cette maison.
+Livie n'a pas parlé de son fils. Elle n'a même pas levé les yeux de son ouvrage. Mais son aiguille, une seconde, s'est arrêtée.
+V:Attesté : tous ces détails intimes, la petite chambre, les tuniques, les semelles, les conteurs de la nuit, viennent de Suétone, qui a eu accès aux lettres d'Auguste. Les listes de gens à tuer, les proscriptions, sont réelles aussi. L'absence de Tibère à Rhodes est réelle, mais ses raisons restent discutées : la jalousie, l'épuisement, ou un mariage raté. Le silence de Livie est à nous.
 R:auguste|Soixante-deux ans, frileux, insomniaque, maître du monde. Il a adopté ses deux petits-fils pour lui succéder.
-R:livie|Femme d'Auguste. Son propre fils, Tibère, a été oublié à Rhodes.
-R:tibere|Grand général, il vit retiré sur l'île de Rhodes depuis six ans.
+R:livie|Femme d'Auguste. Son fils à elle, Tibère, est coincé à Rhodes.
+R:tibere|Grand général. Il est parti vivre à Rhodes quand il a compris qu'il ne serait pas choisi. Il n'a plus le droit de rentrer.
 @1h|W|nazareth|nazareth|Un jour de sabbat|Les douze moineaux
-Il a plu, et il y a de la boue. Pour un garçon de cinq ans, c'est le plus beau jour du monde.
-Il s'appelle {jesus:Yeshoua}. Il est accroupi au bord d'une flaque, à [nazareth:Nazareth], un village si petit qu'aucun écrivain ne s'est jamais donné la peine de le citer. Il façonne des oiseaux en argile. Il en a fait douze. Ils ont tous l'air un peu inquiets.
-Un voisin s'arrête. C'est sabbat, le jour où l'on ne travaille pas. Et modeler, c'est travailler.
-Le voisin va chercher le père.
+À trois mille kilomètres du Frêne, au bout de la Méditerranée, il y a un autre village de paysans que personne ne connaît. Il s'appelle [nazareth:Nazareth]. C'est quelques dizaines de maisons à flanc de colline, à moitié creusées dans la roche, avec des oliviers, des vignes et des chèvres. Les gens y sont juifs. Ils prient un seul Dieu, ce que les Romains trouvent très bizarre.
+Cette nuit, il a plu. Ici, c'est rare et c'est une fête. L'eau a rempli les citernes, et la ruelle n'est plus qu'une grande flaque de boue.
+Pour un garçon de cinq ans, c'est le plus beau jour de l'année.
 
-Yosef arrive, les mains encore blanches de poussière de pierre même le jour du repos. Il est [tekton:charpentier], maçon, ce qu'on lui demande. C'est un homme qui parle peu. Il regarde les oiseaux. Il cherche la bonne phrase.
-— Pourquoi tu fais ça aujourd'hui ?
-Le garçon ne répond pas. Il se lève et tape dans ses mains.
-On raconte que les douze moineaux ont secoué leurs ailes et qu'ils se sont envolés.
+Il s'appelle {jesus:Yeshoua}. Il est accroupi au bord de la flaque, les bras gris jusqu'aux coudes. Il a trouvé un endroit où la boue est fine, bien collante, et il fabrique des moineaux.
+Il prend une boule dans sa paume. Il pince un côté pour le bec, il tire l'autre pour la queue. Avec une brindille, il fait deux trous pour les yeux. Les trous sont un peu trop grands, et ça donne à tous ses oiseaux un air inquiet. Il les aligne sur une pierre, au soleil.
+Il en est au douzième quand une ombre tombe sur la pierre.
 
-On raconte aussi que le voisin est rentré chez lui sans dire un mot, et qu'il a bu de l'eau, longtemps, debout.
-Le soir, {marie:Maryam} casse des noix. Elle a environ vingt ans et des poignets costauds : elle porte l'eau deux fois par jour depuis la source, la jarre calée sur la hanche. Sur le toit, il y a une ligne de petits oiseaux qu'elle n'a jamais vus par ici.
-Elle ne demande rien. Il s'est déjà passé des choses, avec cet enfant, dont elle a décidé de ne parler à personne. Elle les garde.
+C'est un voisin, et il n'est pas content.
+Il faut dire quel jour on est. C'est sabbat, le septième jour. Dieu a créé le monde en six jours, dit la Bible, et le septième il s'est reposé. Alors ce jour-là, personne ne travaille. On n'allume pas de feu, on ne porte rien de lourd, on ne fabrique rien. Pour des gens pauvres qui n'ont jamais de repos, c'est un cadeau. Mais c'est aussi une loi, et on la surveille.
+Le voisin regarde les moineaux. Pétrir de la terre pour en faire quelque chose, c'est un métier. C'est celui du potier. Donc c'est du travail.
+Il s'en va chercher le père.
+
+Le père, c'est Yosef. Il arrive en s'essuyant les mains, par habitude, alors qu'elles n'ont rien fait aujourd'hui. Elles sont blanches quand même. La poussière de pierre ne part plus. Il est [tekton:charpentier], et maçon, et tout ce qu'on lui demande : ici, celui qui sait se servir d'un outil s'en sert pour tout.
+C'est un homme qui parle peu. Quand il doit gronder, il cherche d'abord la phrase juste, et souvent, le temps qu'il la trouve, il n'est plus fâché.
+Il regarde les douze oiseaux en ligne. Ils sont plutôt réussis.
+— Pourquoi tu fais ça aujourd'hui ? demande-t-il enfin.
+Le garçon lève la tête. Il ne répond pas. Il se met debout, et il tape dans ses mains.
+On raconte que les douze moineaux ont secoué leurs ailes, et qu'ils se sont envolés.
+
+On raconte aussi que le voisin est rentré chez lui sans dire un mot, qu'il s'est servi un grand bol d'eau, et qu'il l'a bu debout, en regardant le mur.
+Yosef, lui, est resté un moment devant la pierre vide. Puis il a pris son fils par la main, sa main pleine de boue, et ils sont rentrés.
+
+Le soir, le sabbat est fini, et {marie:Maryam} casse des noix pour le repas. C'est la mère de Yeshoua. Elle a une vingtaine d'années et des bras solides, parce que deux fois par jour elle remonte l'eau de la source, dans une jarre calée sur sa hanche.
+On lui a déjà tout raconté. Dans un village de cette taille, une histoire fait le tour avant que le héros soit rentré chez lui. Yosef a l'air d'attendre qu'elle dise quelque chose.
+Elle sort sur le pas de la porte. Au bord du toit, il y a une rangée de petits oiseaux. Elle n'en a jamais vu de pareils par ici. Ils ont l'air un peu inquiets.
+
+Elle ne pose pas de question. Depuis la naissance de cet enfant, et même avant, il s'est passé des choses qu'elle n'a dites à personne au village. On l'aurait prise pour une folle ou pour une menteuse. Alors elle les garde, elle les range au fond d'elle, et de temps en temps, le soir, elle les ressort pour les regarder.
+Yeshoua est venu se coller contre elle.
 — Tu as faim ? dit-elle.
-— Non, dit-il. Eux, oui.
-Alors elle émiette un peu de pain.
-V:Légende : l'histoire des oiseaux d'argile vient de l'Évangile de l'enfance selon Thomas, un texte du 2ᵉ siècle que l'Église n'a pas retenu. Elle est reprise dans le Coran. Attesté : un village juif à Nazareth à cette époque, de quelques centaines d'habitants. Jésus est né vers 6 à 4 av. J.-C. : le calendrier s'est trompé.
+— Non, dit-il.
+Il montre le toit du doigt.
+— Eux, oui.
+Maryam regarde son fils. Elle regarde les oiseaux. Puis elle prend le pain du soir, elle en casse un morceau, et elle l'émiette sur le seuil.
+V:Légende : l'histoire des oiseaux d'argile vient de l'Évangile de l'enfance selon Thomas, un texte du 2ᵉ siècle que l'Église n'a pas retenu. Elle est reprise dans le Coran. Attesté : un village juif à Nazareth à cette époque, petit et pauvre, et le repos du sabbat. Jésus est né vers 6 à 4 av. J.-C. : le calendrier s'est trompé.
 R:jesus|Cinq ans, à Nazareth. On raconte qu'il a fait s'envoler des oiseaux d'argile.
 R:marie|Elle garde pour elle des choses dont elle ne parle à personne.
 =2|L'hiver a été doux. Les loups sont restés en haut. Dans la ville, le prix du blé n'a pas bougé, et c'est la meilleure nouvelle qu'on puisse donner à des gens qui en mangent un kilo par jour.

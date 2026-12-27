@@ -54,7 +54,10 @@
     <div class="temps"><button id="jouer" class="rond" aria-label="Faire défiler les années"></button><strong id="an-carte">An 1</strong><span id="note"></span></div>
   </section>
 
-  <section id="v-gens" class="vue" hidden><div class="bande"><h2>Ceux que tu connais</h2><p class="petit">Ce que tu sais d’eux à ce moment de l’histoire.</p><div id="proches"></div></div></section>
+  <section id="v-gens" class="vue" hidden>
+    <div class="g-haut"><button id="g-familles" data-g="familles">Les familles</button><button id="g-reels" data-g="reels">Vrais personnages</button><p id="g-aide"></p></div>
+    <div id="proches" aria-label="Arbre des familles"></div><div id="v-reels"></div>
+  </section>
   <section id="v-carnet" class="vue" hidden><div class="bande"><h2>Ton carnet</h2><p class="petit" id="c-compte"></p><div class="scroll puces" id="themes"></div><ul class="gens simple" id="fiches"></ul><div id="mes-mots"></div></div></section>
   <section id="v-page" class="vue" hidden><div class="bande"><button id="p-sortir" class="retour">Retour au menu</button><h2 id="p-titre"></h2><p class="petit" id="p-alerte">Ici, on dit tout, même la suite.</p><div id="p-corps"></div></div></section>
 </main>
@@ -71,6 +74,7 @@
 <dialog id="fiche"><button id="fermer" class="rond" aria-label="Fermer"></button><div id="fiche-corps"></div></dialog>
 <script src="lieux.js"></script>
 <script src="carte.js"></script>
+<script src="arbre.js"></script>
 <script src="app.js"></script>
 <script>if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});</script>
 </body>

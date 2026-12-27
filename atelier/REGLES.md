@@ -23,3 +23,5 @@
 - Chaque personnage inventé a sa fiche dans `persos-01.txt` (métier, physique, habits, goûts, journée, et ce qui est vrai des gens comme lui). Elle change avec les moments vécus.
 - Quand un nom célèbre passe (César...), dire qui l'a vraiment vu, qui en a seulement entendu parler, et comment la nouvelle arrive.
 - L'auteur du projet lit l'histoire comme un lecteur : ne jamais lui raconter la suite dans un message.
+- Ne jamais lancer un détail sans rien derrière. Un trait de caractère se montre : qui le dit, depuis quand, à cause de quoi. Un geste de métier se raconte étape par étape. Une règle ou une coutume vient avec sa raison. Un personnage est présenté avant qu'on parle de lui. Mieux vaut trois détails racontés que dix alignés. Modèle : l'an 1 réécrit.
+- Arbres (`arbre.js`) : une ligne par génération, le couple relié par « mariés », les enfants descendent du milieu du couple. Ceux qui vivent là sans être de la famille sont rangés à part.
