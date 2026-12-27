@@ -16,9 +16,9 @@ const IC = {
   reperes: ic('<path d="M5 22V3M5 4h14l-3 4.500 3 4.500H5"/>'), croix: ic('<path d="M5 5l14 14M19 5 5 19"/>'), jouer: ic('<path d="M8 5v14l11-7z"/>'), pause: ic('<path d="M8 5v14M16 5v14"/>'),
   haut: ic('<path d="m5 15 7-7 7 7"/>'), bas: ic('<path d="m5 9 7 7 7-7"/>')};
 const CROIX = '<svg viewBox="0 0 26 34" aria-hidden="true"><path d="M10 0h6v9h9v6h-9v19h-6V15H1V9h9z"/></svg>';
-const medaille = n => { const c = {O:['#f2c12e','#a87400'],A:['#c9d0d8','#6c7682'],B:['#cf8650','#7c4218'],P:['#a8621a','#6b3a08'],M:['#1768ac','#0c3f6b'],R:['#7d2a8a','#4c1356']}[n];
+const medaille = n => { const c = {O:['#f2c12e','#a87400'],A:['#c9d0d8','#6c7682'],B:['#cf8650','#7c4218'],P:['#5b8a1c','#38590c'],M:['#1768ac','#0c3f6b'],R:['#7d2a8a','#4c1356']}[n];
   return `<svg class="medaille" viewBox="0 0 42 42" aria-hidden="true"><path d="M12 1h7l4 13h-8zM30 1h-7l-4 13h8z" fill="#d0141f"/><circle cx="21" cy="26" r="15" fill="${c[1]}"/><circle cx="21" cy="25" r="14" fill="${c[0]}"/><path d="m21 16 2.700 5.800 6.300.800-4.600 4.400 1.200 6.200L21 30.100l-5.600 3.100 1.200-6.200-4.600-4.400 6.300-.8z" fill="${c[1]}"/></svg>`.replace(/(\d)00\b/g, '$1'); };
-const lettre = (n, f) => `<svg class="medaille" viewBox="0 0 42 42" aria-hidden="true"><circle cx="21" cy="21" r="20" fill="${{P:'#8f5410',M:'#155f9e',R:'#742480'}[f]}"/><text x="21" y="29" text-anchor="middle" fill="#fff" font-family="Big Shoulders Display,Impact" font-weight="900" font-size="24">${esc(n[0])}</text></svg>`;
+const lettre = (n, f) => `<svg class="medaille" viewBox="0 0 42 42" aria-hidden="true"><circle cx="21" cy="21" r="20" fill="${{P:'#4a7212',M:'#155f9e',R:'#742480'}[f]}"/><text x="21" y="29" text-anchor="middle" fill="#fff" font-family="Big Shoulders Display,Impact" font-weight="900" font-size="24">${esc(n[0])}</text></svg>`;
 
 // Drapeaux
 // Années
@@ -34,14 +34,14 @@ let E = VIDE();
 try { Object.assign(E, JSON.parse(localStorage.getItem(CLE) || '{}')); } catch {}
 const sauve = () => { E.ts = Date.now(); try { localStorage.setItem(CLE, JSON.stringify(E)); } catch {} };
 
-let F, L, CH, ROIS, DRAP, CRED, FR, FI, PORT = {}, A, G, QZ, par = {}, fic = {}, mom = {}, vue = 'menu', page = null, carteAn, grande, libre = false;
+let F, L, CH, ROIS, DRAP, CRED, FR, FI, PORT = {}, MOTS, PE, A, G, QZ, par = {}, fic = {}, mom = {}, vue = 'menu', page = null, carteAn, grande, libre = false;
 const j = async n => { const r = await fetch('data/' + n + '.json'); if (!r.ok) throw Error(n); return r.json(); };
 const anN = () => libre ? E.anL : E.an, annee = () => A[anN() - 1], DER = () => A.length;
 
 async function demarre() {
-  let rec, ims; [F, L, CH, ROIS, DRAP, CRED, FR, FI, rec, ims, PORT] = await Promise.all(['figures','lieux','chapitres','dirigeants','drapeaux','credits','frise','fiches','recit-01','images','portraits'].map(j)); Images.charge(ims);
+  let rec, ims; [F, L, CH, ROIS, DRAP, CRED, FR, FI, rec, ims, PORT, MOTS] = await Promise.all(['figures','lieux','chapitres','dirigeants','drapeaux','credits','frise','fiches','recit-01','images','portraits','mots'].map(j)); Images.charge(ims);
   setTimeout(async () => { for (const u of Images.toutes()) await fetch(u).catch(() => {}); }, 4000); // gardées pour la lecture hors ligne
-  G = rec.gens; A = rec.ans; QZ = rec.quiz;
+  G = rec.gens; A = rec.ans; QZ = rec.quiz; PE = rec.persos;
   for (const p of [...F, ...G]) par[p.id] = p; for (const f of FI) fic[f.id] = f;
   for (const a of A) for (const s of a.s) mom[s.id] = {...s, an: a.a};
   const courts = {lucius:'Lucius',lucius2:'Petit Lucius',taurus:'Taurus',vitalis:'Vitalis',severus:'Severus',taurina:'Taurina',jesus:'Yeshoua',marie:'Maryam'}; for (const k in courts) par[k].court = courts[k];
@@ -102,7 +102,8 @@ const nuit = s => /soir|nuit/i.test(s.q);
 
 // Lecture page par page
 let M = null, pg = 0, ret = 'annee';
-const riche = s => esc(s).replace(/\{(\w+):([^}]*)\}/g, (_, i, t) => `<span role="button" tabindex="0" class="nom" data-p="${i}">${t}</span>`).replace(/\[(\w+):([^\]]*)\]/g, (_, i, t) => `<span role="button" tabindex="0" class="mot" data-f="${i}">${t}</span>`).replace(/\*([^*]+)\*/g, '<i>$1</i>');
+const riche = s => esc(s).replace(/\{(\w+):([^}]*)\}/g, (_, i, t) => `<span role="button" tabindex="0" class="nom" data-p="${i}">${t}</span>`).replace(/\[(\w+):([^\]]*)\]/g, (_, i, t) => `<span role="button" tabindex="0" class="mot" data-f="${i}">${t}</span>`).replace(/¤(\d+):([^¤]*)¤/g, (_, i, t) => `<span role="button" tabindex="0" class="lex" data-x="${i}">${t}</span>`).replace(/\*([^*]+)\*/g, '<i>$1</i>');
+const ouEst = i => { const l = L.find(l => l.id === i); return l.auj === l.n ? '' : `<p>${/inventé/.test(l.auj) ? 'Lieu inventé : ' + esc(l.auj.replace(/ \(.*/, '')) : 'Aujourd’hui : ' + esc(l.auj)}</p>`; };
 function lire(id) {
   M = mom[id]; pg = libre || E.lus[id] ? 0 : E.pg[id] || 0; if ($('fiche').open) $('fiche').close(); $('lecture').hidden = false;
   $('decor').innerHTML = ''; $('voir').hidden = !Images.visitable(M.d); $('lecture').style.setProperty('--c', `var(--${M.v})`); feuille();
@@ -111,7 +112,7 @@ function feuille() {
   const n = M.x.length, fin = pg === n, T = $('page'), im = Images.moment(M, Math.min(pg, n - 1), nuit(M)), dec = $('decor');
   if (dec.innerHTML !== im) dec.innerHTML = im; dec.classList.toggle('vide', !im);
   $('points').innerHTML = [...Array(n + 1)].map((_, i) => `<i class="${i <= pg ? 'on' : ''}"></i>`).join('');
-  T.innerHTML = fin ? finMoment() : (pg ? '' : `<header><small>${esc(POV[M.v])}</small><h2>${esc(M.t)}</h2><p>${esc(M.q)} de l’an ${M.an}, ${esc(L.find(l => l.id === M.l).n)}</p></header>`) + M.x[pg].map(p => `<p>${riche(p)}</p>`).join('');
+  T.innerHTML = fin ? finMoment() : (pg ? '' : `<header><small>${esc(POV[M.v])}</small><h2>${esc(M.t)}</h2><p>${esc(M.q)} de l’an ${M.an}, ${esc(L.find(l => l.id === M.l).n)}</p>${ouEst(M.l)}</header>`) + M.x[pg].map(p => `<p>${riche(p)}</p>`).join('');
   T.scrollTop = 0; T.classList.remove('entre'); void T.offsetWidth; T.classList.add('entre');
   $('avant').disabled = !pg; const s = prochain(); $('apres').textContent = !fin ? 'Suite' : s ? 'Moment suivant' : 'Retour à l’année';
   if (!libre) { E.pg[M.id] = Math.min(pg, n - 1); if (fin && !E.lus[M.id]) E.lus[M.id] = Date.now(); }
@@ -119,7 +120,8 @@ function feuille() {
 }
 const prochain = () => { const l = annee().s, i = l.findIndex(s => s.id === M.id); return libre ? l[i + 1] : [...l.slice(i + 1), ...l.slice(0, i)].find(s => !E.lus[s.id]); };
 function finMoment() {
-  return `<div class="vrai"><strong>Ce qui est vrai</strong>${riche(M.vrai)}</div><h3>Ce que tu retiens</h3><ul class="gens">${M.r.map(([i, t]) => { const p = par[i]; return `<li><button data-p="${i}">${tete(p)}<span><strong>${esc(NOM[i] || p.n)}</strong><small>${esc(t)}</small></span></button></li>`; }).join('')}</ul>`;
+  const li = l => `<ul class="gens">${l.map(([i, t]) => { const p = par[i]; return `<li><button data-p="${i}">${tete(p)}<span><strong>${esc(NOM[i] || p.n)}</strong><small>${esc(t)}</small></span></button></li>`; }).join('')}</ul>`, v = M.r.filter(r => !par[r[0]].fam), f = M.r.filter(r => par[r[0]].fam);
+  return `<div class="vrai"><strong>Ce qui est vrai</strong>${riche(M.vrai)}</div>${v.length ? `<h3>À retenir</h3><p class="petit">Ils ont vraiment existé.</p>${li(v)}` : ''}${f.length ? `<h3>Dans l’histoire</h3><p class="petit">Personnages inventés. Rien à apprendre, c’est pour suivre.</p>${li(f)}` : ''}`;
 }
 function ferme() { $('lecture').hidden = true; M = null; if (vue === 'annee') hub(); }
 
@@ -137,23 +139,34 @@ const finDe = (p, an) => { const v = vuR(p.id, an).map(r => r[0]); if (p.d != nu
 addEventListener('error', e => { const i = e.target; if (!i.dataset || i.dataset.secours === undefined) return; const n = +i.dataset.essai || 0; if (n < 3) { i.dataset.essai = n + 1; const u = i.getAttribute('src').split('?')[0]; return setTimeout(() => { i.src = u + '?r=' + (n + 1); }, 400 * (n + 1)); } if (i.dataset.secours === 'x') i.closest('figure').remove(); else i.outerHTML = medaille(i.dataset.secours || 'B'); }, true);
 const visage = p => PORT[p.id] ? `<img class="medaille photo" src="${esc(PORT[p.id].f)}" data-secours="${p.niv || ''}" alt="" loading="lazy" style="${p.niv ? `--m:${{O:'#dba400',A:'#929ca8',B:'#b4682f'}[p.niv]}` : ''}">` : '';
 const tableau = p => { const o = PORT[p.id]; return o ? `<figure class="portrait"><button data-img="${esc(o.f)}" aria-label="Agrandir"><img src="${esc(o.f)}" data-secours="x" alt="Portrait"></button><figcaption>${o.i ? '<b>Visage imaginé bien plus tard.</b> ' : ''}${esc(o.s)}</figcaption></figure>` : ''; };
-const tete = p => ((libre || !PORT[p.id]?.m) && visage(p)) || (p.fam ? lettre(p.n, p.fam) : `<svg class="medaille" viewBox="0 0 42 42" aria-hidden="true"><circle cx="21" cy="21" r="20" fill="#38323b"/><text x="21" y="29" text-anchor="middle" fill="#fff" font-family="Big Shoulders Display,Impact" font-weight="900" font-size="24">${esc((NOM[p.id] || p.n)[0])}</text></svg>`);
+const tete = p => ((libre || !PORT[p.id]?.m) && visage(p)) || (p.fam ? lettre(p.court || p.n, p.fam) : `<svg class="medaille" viewBox="0 0 42 42" aria-hidden="true"><circle cx="21" cy="21" r="20" fill="#38323b"/><text x="21" y="29" text-anchor="middle" fill="#fff" font-family="Big Shoulders Display,Impact" font-weight="900" font-size="24">${esc((NOM[p.id] || p.n)[0])}</text></svg>`);
 const etat = (p, an) => { const f = finDe(p, an), a = p.ba ? 'environ ' : ''; return f === 'mort' ? `Mort${p.id === 'varus' || p.fam ? '' : '(e)'} à ${a}${plur(age(p.b, Math.floor(p.d)), 'an')}` : f === 'disparu' ? 'Disparu' : `${a}${plur(age(p.b, an), 'an')}`; };
 function gens() {
   const an = anN(), l = G.filter(p => vuR(p.id, an).length), h = Object.keys(ROLE).map(i => par[i]).filter(p => vuR(p.id, an).length);
   const li = p => `<li><button data-p="${p.id}" class="${finDe(p, an) === 'mort' ? 'mt' : ''}">${tete(p)}<span><strong>${esc(NOM[p.id] || p.n)}</strong><small>${etat(p, an)}. ${esc(p.fam ? p.role : ROLE[p.id])}</small></span></button></li>`;
-  $('proches').innerHTML = !l.length && !h.length ? '<p>Tu ne connais encore personne. Vis un premier moment, et les gens que tu croises arriveront ici.</p>' : Object.keys(FAM).map(f => { const m = l.filter(p => p.fam === f); return m.length ? `<h3 style="color:var(--${f})">${FAM[f][0]}</h3><p class="petit">${FAM[f][1]}</p><ul class="gens">${m.map(li).join('')}</ul>` : ''; }).join('') + (h.length ? `<h3>Ceux dont tout le monde parle</h3><ul class="gens">${h.map(li).join('')}</ul>` : '');
+  const vus = new Set(l.map(p => p.id)), maries = p => (p.id !== 'vindulos' && p.id !== 'nertomara') || vuR('nertomara', an).some(r => /^Mariée/.test(r[1]));
+  const boite = p => `<button data-p="${p.id}" class="pers ${finDe(p, an)}">${tete(p)}<span><b>${esc(p.court || p.n)}</b><small>${etat(p, an)}</small></span></button>`;
+  const arbre = f => { const mis = new Set(), m = l.filter(p => p.fam === f), noeud = p => { mis.add(p.id); const c = p.co && vus.has(p.co) && maries(p) && !mis.has(p.co) ? par[p.co] : null; if (c) mis.add(c.id); const e = m.filter(x => !mis.has(x.id) && (x.pere === p.id || x.mere === p.id)); return `<li><div class="couple">${boite(p)}${c ? '<i>et</i>' + boite(c) : ''}</div>${e.length ? `<ul>${e.map(x => mis.has(x.id) ? '' : noeud(x)).join('')}</ul>` : ''}</li>`; };
+    const lie = p => m.some(x => x.pere === p.id || x.mere === p.id) || p.co && vus.has(p.co) && maries(p), racine = m.filter(p => !vus.has(p.pere) && !vus.has(p.mere)), r = racine.filter(p => lie(p) && !(p.co && vus.has(par[p.co].pere))).map(p => mis.has(p.id) ? '' : noeud(p)).join(''), seuls = m.filter(p => !mis.has(p.id));
+    return `<section class="arbre" style="--c:var(--${f})"><h3>${FAM[f][0]}</h3><p>${FAM[f][1]}</p>${r ? `<ul>${r}</ul>` : ''}${seuls.length ? `${r ? '<p class="autour">Autour d’eux</p>' : ''}<div class="couple">${seuls.map(boite).join('')}</div>` : ''}</section>`; };
+  $('proches').innerHTML = !l.length && !h.length ? '<p>Tu ne connais encore personne. Vis un premier moment, et les gens que tu croises arriveront ici.</p>' : (l.length ? '<h3>Les trois familles</h3><p class="petit">Personnages inventés, mais des gens comme eux ont existé. Touche quelqu’un pour voir sa vie.</p>' : '') + Object.keys(FAM).filter(f => l.some(p => p.fam === f)).map(arbre).join('') + (h.length ? `<h3>Ils ont vraiment existé</h3><ul class="gens">${h.map(li).join('')}</ul>` : '');
 }
+// La fiche d'un personnage inventé, telle qu'elle est à cet instant de l'histoire
+const LIGNES = [['allure', 'À quoi il ressemble', 'À quoi elle ressemble'], ['habits', 'Ses habits'], ['caractere', 'Son caractère'], ['aime', 'Ce qu’il aime', 'Ce qu’elle aime'], ['craint', 'Ce qu’il craint', 'Ce qu’elle craint'], ['journee', 'Une journée']];
+const ELLES = ['divixta','litugena','nertomara','suadugena','prisca','cassia','vitalis','taurina','secunda'];
+const qui = (p, an) => Object.assign({}, ...(PE[p.id] || []).filter(e => !e.m || mom[e.m].an < an || mom[e.m].an === an && (libre || E.lus[e.m])));
+const portraitEcrit = (p, an) => { const q = qui(p, an), e = +ELLES.includes(p.id); return `<p><b>Métier :</b> ${esc(q.metier)}.</p><dl class="perso">${LIGNES.filter(l => q[l[0]]).map(l => `<dt>${l[1 + (e && l[2] ? 1 : 0)]}</dt><dd>${esc(q[l[0]])}.</dd>`).join('')}</dl><div class="vrai"><strong>À l’époque</strong>${esc(q.epoque)}.</div>`; };
 function ouvre(h) { $('fiche-corps').innerHTML = h; const d = $('fiche'); if (!d.open) d.showModal(); d.scrollTop = 0; }
 function ficheVecue(p) {
   const an = M && !libre ? M.an : anN(), r = vuR(p.id, an), li = (n, l) => (l = l.filter(x => x && vuR(x.id, an).length)).length ? `<div><b>${n}</b><div class="liens">${l.map(x => `<button data-p="${x.id}">${esc(x.n)}</button>`).join('')}</div></div>` : '', loc = !finDe(p, an) && p.p ? p.p.filter(s => s[0] <= tempsCarte()).pop() : null;
-  ouvre(`<div class="haut">${tete(p)}<span>${p.fam ? FAM[p.fam][0] : 'Personne réelle'}</span></div><h2>${esc(NOM[p.id] || p.n)}</h2>${!libre && PORT[p.id]?.m ? "" : tableau(p)}<p class="etat">${etat(p, an)}</p><p>${esc(p.fam ? p.role : ROLE[p.id] || 'Tu n’as pas encore croisé cette personne dans l’histoire.')}${loc ? `. ${p.fam ? 'Vit' : 'Se trouve'} à cet endroit : ${esc(Carte.lieu(loc[1]).n)}` : ''}.</p>`
-    + (r.length ? `<h3>Son histoire jusqu’ici</h3><ul class="resume">${r.map(([a, t]) => `<li><time>An ${a}</time><span>${esc(t)}</span></li>`).join('')}</ul>` : '') + (p.fam ? li('Parents', [par[p.pere], par[p.mere]]) + li('En couple avec', p.id === 'vindulos' || p.id === 'nertomara' ? an >= 3 ? [par[p.co]] : [] : [par[p.co]]) + li('Enfants', G.filter(e => e.pere === p.id || e.mere === p.id)) : ''));
+  ouvre(`<div class="haut">${tete(p)}<span>${p.fam ? 'Personnage inventé. ' + FAM[p.fam][0] : 'A vraiment existé'}</span></div><h2>${esc(NOM[p.id] || p.n)}</h2>${!libre && PORT[p.id]?.m ? "" : tableau(p)}<p class="etat">${etat(p, an)}</p>${p.fam ? portraitEcrit(p, an) : ''}<p>${p.fam ? '' : esc(ROLE[p.id] || 'Tu n’as pas encore croisé cette personne dans l’histoire.')}${loc ? `${p.fam ? '' : '. '}${p.fam ? 'Vit' : 'Se trouve'} à cet endroit : ${esc(Carte.lieu(loc[1]).n)}` : ''}${p.fam && !loc ? '' : '.'}</p>`
+    + (r.length ? `<h3>Son histoire jusqu’ici</h3><ul class="resume">${r.map(([a, t]) => `<li><time>An ${a}</time><span>${esc(t)}</span></li>`).join('')}</ul>` : '') + (p.fam ? li('Parents', [par[p.pere], par[p.mere]]) + li('En couple avec', (p.id === 'vindulos' || p.id === 'nertomara') && !vuR('nertomara', an).some(r => /^Mariée/.test(r[1])) ? [] : [par[p.co]]) + li('Enfants', G.filter(e => e.pere === p.id || e.mere === p.id)) : ''));
 }
 function ficheMenu(p) {
   ouvre(`<div class="haut">${medaille(p.niv)}<span>Figure ${NIV[p.niv].toLowerCase()}${p.fr ? ', liée à la France' : ', reste du monde'}</span></div><h2>${esc(p.n)}</h2>${tableau(p)}<p class="etat">${deA(p)}</p><p>${esc(p.role)}.</p>${p.vie ? `<p>${esc(p.vie)}</p>` : '<p class="petit">Sa fiche complète s’écrira avec son siècle.</p>'}${p.mort ? `<p><b>Fin de vie :</b> ${esc(p.mort)}.</p>` : ''}`
     + (p.p ? `<h3>Son parcours</h3><ul class="resume">${p.p.map(s => { const l = L.find(l => l.id === s[1]); return `<li><time>${anA(s[0])}</time><span>${esc(l.n)}${l.auj !== l.n ? ` <small>(${esc(l.auj)})</small>` : ''}</span></li>`; }).join('')}</ul>` : ''));
 }
+function ficheMot(i) { const m = MOTS[i]; (E.mots ||= {})[i] = 1; sauve(); ouvre(`<div class="haut"><span class="theme">Un mot à connaître</span></div><h2>${esc(m[0])}</h2><p class="long">${esc(m[1])}</p>`); }
 function ficheVie(id) { const f = fic[id]; if (!f) return; E.vues[id] = 1; sauve(); ouvre(`<div class="haut"><span class="theme">${esc(f.th)}</span></div><h2>${esc(f.t)}</h2><p class="long">${riche(f.x)}</p>`); }
 
 // Carnet
@@ -162,13 +175,14 @@ function carnet() {
   const l = FI.filter(f => libre || E.vues[f.id]); $('c-compte').textContent = `${plur(l.length, 'fiche')} sur ${FI.length}. Tu les trouves en lisant et en visitant les lieux.`;
   $('themes').innerHTML = THEMES.map(t => { const n = l.filter(f => f.th === t).length; return n ? `<button data-th="${t}" aria-pressed="${th === t}">${t} ${n}</button>` : ''; }).join('');
   $('fiches').innerHTML = l.filter(f => !th || f.th === th).map(f => `<li><button data-f="${f.id}"><span><strong>${esc(f.t)}</strong><small>${esc(f.th)}</small></span></button></li>`).join('') || '<li>Rien pour l’instant. Touche un mot souligné pendant la lecture.</li>';
+  const mo = Object.keys(E.mots || {}).filter(i => MOTS[i]).sort((a, b) => MOTS[a][0].localeCompare(MOTS[b][0], 'fr')); $('mes-mots').innerHTML = mo.length ? `<h3>Tes mots</h3><p class="petit">Ceux que tu as touchés en lisant.</p><dl class="perso">${mo.map(i => `<dt>${esc(MOTS[i][0])}</dt><dd>${esc(MOTS[i][1])}</dd>`).join('')}</dl>` : '';
 }
 
 // Grande carte, à la date où tu en es
 let joue = 0, tl = 0;
 const tempsCarte = () => { const a = annee(); if (libre) return a.a + (tl || .98); const n = a.s.filter(s => E.lus[s.id]).length; return a.a + .02 + .96 * n / a.s.length; };
 function ouvreCarte() {
-  const neuf = !grande; grande ||= new Carte.Vue($('grande'), {clic: (g, l) => { if (g.length === 1) return fiche(g[0].id); const x = Carte.lieu(l); ouvre(`<h2>${esc(x.n)}</h2><p class="petit">${esc(x.auj)}. ${plur(g.length, 'personne')} ici.</p><ul class="gens">${g.map(p => `<li><button data-p="${p.id}">${tete(p)}<span><strong>${esc(NOM[p.id] || p.n)}</strong><small>${etat(p, anN())}${ROLE[p.id] || p.fam ? '. ' + esc(p.fam ? p.role : ROLE[p.id]) : ''}</small></span></button></li>`).join('')}</ul>`); }, marge: [20, 0, 20, 0]});
+  const neuf = !grande; grande ||= new Carte.Vue($('grande'), {clic: (g, l) => { if (g.length === 1) return fiche(g[0].id); const x = Carte.lieu(l); ouvre(`<h2>${esc(x.n)}</h2><p class="petit">${esc(/inventé/.test(x.auj) ? 'Lieu inventé, ' + x.auj.replace(/ \(.*/, '') : x.auj)}. ${plur(g.length, 'personne')} ici.</p><ul class="gens">${g.map(p => `<li><button data-p="${p.id}">${tete(p)}<span><strong>${esc(NOM[p.id] || p.n)}</strong><small>${etat(p, anN())}${ROLE[p.id] || p.fam ? '. ' + esc(p.fam ? p.role : ROLE[p.id]) : ''}</small></span></button></li>`).join('')}</ul>`); }, marge: [20, 0, 20, 0]});
   peuple(); $('jouer').hidden = !libre; requestAnimationFrame(() => { grande.taille(); if (neuf) grande.cadre(-5.5, 42, 9, 51.3, 0); });
 }
 function peuple() { const t = tempsCarte(), an = anN(); grande.t = t; $('an-carte').textContent = 'An ' + an; $('note').textContent = libre ? 'Touche lecture pour voir passer les années.' : 'Ceux que tu as déjà rencontrés, et où ils sont.';
@@ -207,7 +221,7 @@ const confirme = (b, t, f) => { if (b.dataset.sur) return f(); b.dataset.sur = 1
 
 function clics(e) {
   const b = e.target.closest('button,[role=button]'); if (!b) { if (e.target === $('fiche')) $('fiche').close(); if (e.target.closest('#decor') && Images.visitable(M.d)) visite(M.d); return; } const d = b.dataset, i = b.id;
-  if (d.v) return aller(d.v); if (d.img) return ouvre(`<img class="grand" src="${d.img}" alt="">`); if (d.s) return lire(d.s); if (d.f) return ficheVie(d.f); if (d.p) return fiche(d.p); if (d.pm) return ficheMenu(par[d.pm]); if (d.lieu) return visite(d.lieu);
+  if (d.v) return aller(d.v); if (d.img) return ouvre(`<img class="grand" src="${d.img}" alt="">`); if (d.s) return lire(d.s); if (d.x) return ficheMot(d.x); if (d.f) return ficheVie(d.f); if (d.p) return fiche(d.p); if (d.pm) return ficheMenu(par[d.pm]); if (d.lieu) return visite(d.lieu);
   if (d.z) return cadre(d.z); if (d.th) { th = th === d.th ? '' : d.th; return carnet(); }
   if (d.mp) { if (b.classList.contains('ferme')) return ouvre('<h2>Pas encore</h2><p>Le quiz s’ouvre quand tu as vécu tous les moments de l’an 10.</p>'); mp = d.mp; return aller('page'); }
   if (d.ty) { types.has(d.ty) ? types.delete(d.ty) : types.add(d.ty); return pages(); } if (d.sa) return $('si-' + d.sa).scrollIntoView({block: 'start'});

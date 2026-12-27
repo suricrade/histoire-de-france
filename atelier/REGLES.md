@@ -16,3 +16,10 @@
 - Les petits événements peu connus se vivent dans le récit, à chaque année si possible : une loi, un procès, une mode, une catastrophe locale, une invention, une rumeur. Ils ne vont pas dans la grande frise, réservée aux dates à connaître.
 - Jamais d'annonce de l'avenir dans le récit, l'introduction d'une année, « Ce qui est vrai » ou une fiche.
 - La carte du mode Histoire ne montre que les gens déjà rencontrés.
+
+## Clarté (retour de lecture de l'an 1)
+- Or, argent, bronze = gens réels, rien d'autre. Les familles sont verte, bleue et violette, et partout signalées comme inventées. Un lieu inventé est en pointillés sur la carte.
+- On garde les mots justes, mais chaque mot difficile a une définition très simple dans `mots.txt` : il se souligne tout seul la première fois qu'il apparaît dans un moment.
+- Chaque personnage inventé a sa fiche dans `persos-01.txt` (métier, physique, habits, goûts, journée, et ce qui est vrai des gens comme lui). Elle change avec les moments vécus.
+- Quand un nom célèbre passe (César...), dire qui l'a vraiment vu, qui en a seulement entendu parler, et comment la nouvelle arrive.
+- L'auteur du projet lit l'histoire comme un lecteur : ne jamais lui raconter la suite dans un message.

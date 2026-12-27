@@ -49,12 +49,13 @@
 
   <section id="v-carte" class="vue" hidden>
     <canvas id="grande" aria-label="Carte du monde"></canvas>
+    <div class="legende"><p><i style="--c:#dba400"></i><i style="--c:#929ca8"></i><i style="--c:#b4682f"></i>Ont vraiment existé</p><p><i style="--c:#5b8a1c"></i><i style="--c:#1768ac"></i><i style="--c:#7d2a8a"></i>Familles inventées</p><p><i class="lieu-inv"></i>Lieu inventé</p></div>
     <div class="zoom"><button id="z-plus" aria-label="Zoomer">+</button><button id="z-moins" aria-label="Dézoomer">−</button><button id="z-lyon">Lyon</button><button id="z-france">Gaule</button><button id="z-monde">Monde</button></div>
     <div class="temps"><button id="jouer" class="rond" aria-label="Faire défiler les années"></button><strong id="an-carte">An 1</strong><span id="note"></span></div>
   </section>
 
   <section id="v-gens" class="vue" hidden><div class="bande"><h2>Ceux que tu connais</h2><p class="petit">Ce que tu sais d’eux à ce moment de l’histoire.</p><div id="proches"></div></div></section>
-  <section id="v-carnet" class="vue" hidden><div class="bande"><h2>Ton carnet</h2><p class="petit" id="c-compte"></p><div class="scroll puces" id="themes"></div><ul class="gens simple" id="fiches"></ul></div></section>
+  <section id="v-carnet" class="vue" hidden><div class="bande"><h2>Ton carnet</h2><p class="petit" id="c-compte"></p><div class="scroll puces" id="themes"></div><ul class="gens simple" id="fiches"></ul><div id="mes-mots"></div></div></section>
   <section id="v-page" class="vue" hidden><div class="bande"><button id="p-sortir" class="retour">Retour au menu</button><h2 id="p-titre"></h2><p class="petit" id="p-alerte">Ici, on dit tout, même la suite.</p><div id="p-corps"></div></div></section>
 </main>
 <nav id="barre" hidden></nav>

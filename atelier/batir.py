@@ -67,11 +67,36 @@ for bloc in re.split(r'^@',brut,flags=re.M)[1:]:
     b=bloc.split('\n=')[0];corps=b.split('\n',1)[1];corps=re.split(r'^V:',corps,flags=re.M)[0]
     S[k]['x']=[p.strip().split('\n') for p in re.split(r'\n\s*\n',corps) if p.strip()];k+=1
 mots=0
+# mots difficiles : le premier de chaque moment devient ¤numéro:mot¤ et s'explique au toucher
+MOTS=[l.split('|') for l in open('mots.txt').read().strip().split('\n')]
+dump('mots.json',[[t,d] for _,t,d in MOTS])
+forme={f:n for n,(fs,_,_) in enumerate(MOTS) for f in fs.split(',')}
+RM=re.compile(r'(\[[^\]]*\]|\{[^}]*\})|(?<!\w)('+'|'.join(sorted((('['+f[0].upper()+f[0]+']' if f[0].islower() else f[0])+re.escape(f[1:]) for f in forme),key=len,reverse=True))+r')(?!\w)')
+utiles=set()
+def explique(t,deja,sauf=()):
+    def g(m):
+        if m[1]: return m[1]
+        f=m[2]; n=forme[f] if f in forme else forme[f[0].lower()+f[1:]]
+        if n in deja or MOTS[n][1] in sauf: return m[0]
+        deja.add(n);utiles.add(n);return '¤%d:%s¤'%(n,f)
+    return RM.sub(g,t)
 for s in S:
     t=' '.join(p for pg in s['x'] for p in pg);n=len(t.split());mots+=n;s['m']=max(1,round(n/200))
     for i in re.findall(r'\{(\w+):',t): assert i in figs or i in gids,i
     for i in re.findall(r'\[(\w+):',t): assert i in fids,i
     assert s['vrai'] and s['r'],s['id']
+    deja=set();s['x']=[[explique(p,deja) for p in pg] for pg in s['x']];s['vrai']=explique(s['vrai'],deja)
+# les fiches de vie quotidienne aussi, sauf le mot dont elles parlent
+for f in fi: f['x']=explique(f['x'],set(),(f['t'],))
+dump('fiches.json',fi)
+print('mots jamais utilisés :',[m[1] for n,m in enumerate(MOTS) if n not in utiles])
+# fiches des personnages inventés : la dernière dont le moment est vécu
+CH=['metier','allure','habits','caractere','aime','craint','journee','epoque'];PE={};ids=[s['id'] for s in S]
+for l in open('persos-01.txt'):
+    if l[0]=='#': continue
+    x=l.rstrip('\n').split('|');assert len(x)==10,(len(x),x[:2]);assert x[0] in gids and (not x[1] or x[1] in ids),x[:2]
+    PE.setdefault(x[0],[]).append(dict(m=x[1],**{c:v for c,v in zip(CH,x[2:]) if v}))
+assert set(PE)==gids,gids-set(PE)
 quiz=[dict(q=a,r=[b,c,d,e],e=f) for a,b,c,d,e,f in L('quiz-01.txt')] if os.path.exists('quiz-01.txt') else []
-dump('recit-01.json',dict(gens=G,ans=AN,quiz=quiz))
+dump('recit-01.json',dict(gens=G,ans=AN,quiz=quiz,persos=PE))
 print(len(S),'moments,',mots,'mots,',len(fi),'fiches,',len(F),'figures,',len(quiz),'questions')

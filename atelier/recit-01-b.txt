@@ -20,7 +20,7 @@ Le soir, on ramène le foin. Tout le monde est dessus, sur la charrette, sauf le
 
 Carantos sort sa dernière cuillère et la donne à Nertomara.
 Elle est différente des autres. Le manche est sculpté : une petite vague.
-— C'est la cinquante-troisième, dit Bellicus. On n'a jamais été que huit.
+— C'est la cinquante-troisième, dit Bellicus. On n'est que neuf.
 — Tu crois que je les fais pour manger ? dit le vieux.
 Il ne dira pas pourquoi il les fait. Il regarde le soleil se poser sur la colline d'en face, là où brille un bout de toit rouge.
 — On est bien, dit Cintugnatos.
@@ -114,7 +114,7 @@ R:vitalis|Elle s'est demandé, pour la première fois, si une esclave avait le d
 R:hilarus|Esclave devenu régisseur. Il porte les clés, et il a « une idée » pour la tuilerie.
 =5|Le blé est beau. Au Frêne, on répare le toit en chantant. Loin au sud, à Rome, le sol a bougé, le fleuve est monté dans les rues, et des gens ont commencé à regarder le ciel. Ici, on n'en sait rien.
 @5a|P|frene|maison|Un soir de janvier|La veillée
-Il gèle à fendre les pierres. On a fait rentrer les moutons avec tout le monde, et on est trente, si on compte les moutons.
+Il gèle à fendre les pierres. On a fait rentrer les moutons avec tout le monde, et on est vingt, si on compte les moutons.
 C'est la saison où il n'y a rien à faire, et [veillee:c'est la meilleure]. On mange tard, on dort longtemps, on se raconte toujours les mêmes choses.
 Divixta file. Litugena tisse. Nertomara fait semblant de tisser. Suadugena, deux ans, est couchée sur le chien.
 — Raconte la truie, demande Bellicus.
@@ -127,7 +127,7 @@ Alors Carantos raconte la truie blanche, celle qui marche la nuit entre les mond
 — C'est vrai ?
 — Je dois quatre pièces à un type. Je ne suis pas pressé.
 
-Vindulos et Nertomara partagent la même couverture. On les voit faire de petites bosses.
+Vindulos et Nertomara partagent la même couverture. De temps en temps, la couverture bouge.
 — On vous voit, dit Divixta sans lever les yeux.
 Nertomara devient rouge. Puis elle dit, d'une voix normale, comme on parle du temps :
 — J'ai rien ce mois-ci. Ni le mois d'avant.
@@ -262,7 +262,7 @@ Il ferme les yeux.
 Il s'éteint un matin très clair, avec du givre sur le frêne. Divixta est allongée contre lui depuis longtemps. Elle lui tient la moustache, doucement, comme elle devait le faire quand ils étaient jeunes.
 Elle ne bouge pas quand Nertomara pousse un cri.
 Ce n'est pas un cri de deuil. Elle est accrochée à la poutre basse, les jambes trempées. Le travail a commencé.
-Ils lui font traverser toute la mort et toute la naissance dans la même pièce, le même matin. C'est Divixta qui se lève. Elle embrasse son mari sur le front. Elle remonte ses manches.
+Un mort et une naissance, dans la même pièce, le même matin. C'est Divixta qui se lève. Elle embrasse son mari sur le front. Elle remonte ses manches.
 
 C'est un garçon. Il pèse le poids d'une poule. Il a déjà les sourcils de son père.
 Nertomara le regarde, puis regarde la porte. Elle attend un instant, comme si quelqu'un allait entrer, en retard, avec de la paille dans les cheveux.
@@ -272,7 +272,7 @@ V:Plausible, hélas : en temps de disette, les vieux se privaient. Les offrandes
 R:carantos|Mort de faim en février. Il donnait sa part à sa petite-fille, en disant qu'il avait déjà mangé.
 R:nertomara|Elle a accouché d'un garçon le matin même de la mort de Carantos.
 R:carantillos|Né en pleine famine, le jour où son grand-père est mort. Il a les sourcils de son père disparu.
-R:divixta|Elle a perdu son mari et mis au monde son petit-fils le même matin.
+R:divixta|Elle a perdu son mari et aidé son petit-fils à naître le même matin.
 R:suadugena|Elle a survécu à l'hiver, avec la part de son grand-père.
 @6b|R|taureau|villa|En mars|Vingt boisseaux
 Cintugnatos met sa tunique la moins trouée et marche deux heures jusqu'à la villa des Taurus. Il a emmené Bellicus, quatorze ans, pour porter les sacs. S'il y a des sacs.

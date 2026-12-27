@@ -12,7 +12,7 @@ Sa mère Divixta, qui n'a jamais su mentir en silence, se met à tousser.
 
 — Sept, corrige l'interprète, presque gentiment. J'ai vu sept paillasses.
 Le scribe note. Il a une tache d'encre au menton et l'air de rêver à son déjeuner.
-Le plus vieux des sept n'a pas bougé du banc. Carantos a cinquante-huit ans, ce qui est énorme. Il est né l'année où un général chauve du nom de César est entré en Gaule. Il a grandi pendant que son pays brûlait. Il se souvient d'une route, de la main de sa mère, et d'une file d'hommes attachés par le cou qui ne finissait pas.
+Le plus vieux des sept n'a pas bougé du banc. Carantos a cinquante-huit ans, ce qui est énorme. Il est né l'année où un général chauve, [cesar:Jules César], est entré en Gaule avec ses légions. Lui, il ne l'a jamais vu. Il a grandi pendant que son pays brûlait. Il se souvient d'une route, de la main de sa mère, et d'une file d'hommes attachés par le cou qui ne finissait pas.
 — Avant, dit-il assez fort en gaulois, on se faisait voler par des gens qu'on connaissait.
 L'interprète décide de ne pas traduire.
 
@@ -47,6 +47,22 @@ Divixta file la laine sans regarder ses mains. Litugena répare une braie. Caran
 — Et il est où, maintenant ? demande Bellicus.
 — Il répare des chaussures, dit Carantos. Mais le soir, il révise.
 
+Bellicus n'a pas fini. Il a posé sa vraie question en dernier, comme toujours.
+— Et [cesar:César], tu l'as vu ?
+— Non. Je tétais encore. Ses légions ont traversé le Rhône à côté d'ici, l'année où je suis né. Ma mère m'a emporté dans les bois.
+— Et ton père ?
+— Mon père a vu un manteau rouge, de très loin, sur un cheval. Il a dit toute sa vie que c'était lui. C'était peut-être son cuisinier.
+Bellicus est déçu.
+— Moi, j'ai vu ses soldats, dit le vieux. Plus tard, j'avais six ans. Eux, je les ai bien vus.
+Il n'ajoute rien, et personne ne demande.
+
+— Et il est où, César ? reprend Bellicus au bout d'un moment.
+— Mort. Tué à coups de couteau, à Rome, par des gens qui mangeaient à sa table. Ici, on l'a su des semaines après, par un marchand de sel. J'avais quatorze ans. On a bu.
+— Alors on a gagné ?
+— Non. Il avait un petit-neveu.
+Cintugnatos sort de sa ceinture la moitié de pièce et la fait briller près du feu.
+— Le voilà, le petit-neveu, dit-il. Auguste. Enfin, son nez.
+
 Puis le feu baisse, et chacun va à sa [dormir:paillasse]. Les vieux près des braises, Vindulos contre la cloison des bêtes, les garçons entre lui et leurs parents.
 Dans le noir, tout s'entend. Carantos qui ronfle. Un mouton qui tousse. La pluie sur la paille.
 Litugena ne dort pas. Elle prend la main de son mari et la pose sur son ventre vide.
@@ -54,13 +70,13 @@ Litugena ne dort pas. Elle prend la main de son mari et la pose sur son ventre v
 — Alors on aurait eu des ennuis, chuchote Cintugnatos.
 Il la serre contre lui. Ils ne feront rien d'autre que ça, cette nuit-là. Quand on dort à sept, [intimite:l'amour, c'est une affaire de patience], de silence, ou de foin.
 Dehors, dans le grand arbre devant la porte, quelque chose craque. Il n'y a pas de vent.
-V:Attesté : la maison en bois et torchis, le foyer central, les Gaulois assis sur la paille et couchés sur la dure (Strabon), le long apprentissage des druides sans écriture (César). La composition exacte des foyers paysans est mal connue : trois générations ensemble, c'est plausible, pas prouvé.
+V:Attesté : la maison en bois et torchis, le foyer central, les Gaulois assis sur la paille et couchés sur la dure (Strabon), le long apprentissage des druides sans écriture (César). Attesté aussi : César raconte lui-même qu'il a fait passer le Rhône à ses légions près de Lyon en 58 av. J.-C., puis qu'il s'est battu au bord de la Saône. Il est assassiné en 44 av. J.-C. Des paysans d'ici ont donc vu passer son armée. Lui, presque aucun n'a pu le reconnaître : pas de photo, pas d'affiche, juste un visage sur des pièces. La composition exacte des foyers paysans est mal connue : trois générations ensemble, c'est plausible, pas prouvé.
 R:vindulos|Dix-neuf ans, beau, et il le sait. Il se regarde dans les seaux.
-R:carantos|Il taille une cuillère par saison. Il a connu un vrai druide.
+R:carantos|Il taille une cuillère par saison. Il n'a jamais vu César, mais il a vu ses soldats, à six ans.
 R:divixta|Elle tient le feu, le chaudron et la maison.
 R:bellicus|À neuf ans, il rêve de mordre un soldat romain.
 R:matugenos|Deux ans. Il s'endort debout.
-@1c|M|lugdunum|atelier|Un matin d'avril|Le marteau
+@1c|M|lugdunum|atelier|À la fin d'avril|Le marteau
 Dans l'atelier de la rue basse, il fait assez chaud pour cuire un œuf sur l'enclume. Lucius Cassius Faber a déjà essayé.
 Il a vingt-deux ans. Son père, légionnaire, a reçu ici un lopin et le droit de vieillir. Il est mort en laissant une épée, une maison étroite et un nom complet, trois mots bien latins qui valent plus que l'épée : [citoyen:la citoyenneté romaine].
 Avec elle, on ne peut pas te fouetter sans procès. On ne peut pas te crucifier.
@@ -76,13 +92,13 @@ L'autre ne comprend pas. Prisca traduit. Le visage du paysan s'ouvre.
 
 C'est pour sa femme, explique-t-il. Elle a mis au monde un enfant mort. Il n'a pas d'argent, il a du blé. Et une moitié d'Auguste.
 Lucius pèse la broche, pèse le grain. L'échange est mauvais. Il cherche le regard de Prisca, qui tient les comptes et qui devrait dire non.
-Prisca est enceinte de trois mois. Elle ne l'a encore dit à personne.
+Prisca a une semaine de retard, et ça ne lui arrive jamais. Elle ne l'a encore dit à personne.
 — Prends le blé, dit-elle. Laisse-lui la moitié d'Auguste.
 Lucius pousse la feuille de bronze vers l'homme et, d'un coup de poinçon, ajoute au revers une minuscule marque : un marteau.
 C'est la première pièce qu'il signe. Il ne sait pas pourquoi celle-là.
 V:Attesté : Lyon, colonie de citoyens fondée en 43 av. J.-C., pleine d'artisans, et la technique de la cire perdue. Inventé : les Faber, Philon et la broche.
 R:lucius|Il a échangé une broche en feuille de frêne contre un sac de blé. C'est la première pièce qu'il a signée d'un marteau.
-R:prisca|Elle attend un enfant et ne l'a dit à personne.
+R:prisca|Elle pense attendre un enfant. Elle ne l'a dit à personne.
 R:philon|Esclave né à Éphèse, meilleur bronzier que son maître.
 R:cintugnatos|Il a acheté une broche en feuille de frêne pour Litugena, contre du blé.
 @1d|M|lugdunum|lyon|Le soir, rue basse|La ville la nuit
@@ -93,7 +109,7 @@ Les Faber habitent au-dessus de l'atelier. Une chambre, une réserve, un balcon 
 Chez eux, on n'a [cuisine:pas vraiment de cuisine]. Prisca descend acheter le dîner au coin, chez une veuve qui tient un comptoir percé de trous où mijotent des marmites. Pois chiches, saucisse, pain, un pichet de vin coupé d'eau. Trois petites pièces.
 — Il est aigre, ton vin.
 — Il est comme moi, dit la veuve, il a voyagé.
-Autour, ça joue aux dés, ça se bat pour un dé, ça se réconcilie sur le dos d'un troisième.
+Autour, on joue aux dés, on se bat pour un dé, et on se réconcilie en accusant un troisième.
 
 On mange à trois, elle, Lucius et Philon, sur des tabourets. Seuls les riches [banquet:mangent couchés]. Ensuite Philon descend dormir près de la forge, et Lucius tourne la clé.
 Prisca se lave le visage et les bras dans une cuvette. Elle défait ses épingles. Elle a une petite lampe à huile, avec un couple enlacé moulé dessus, un cadeau de mariage de sa tante. [lampe:Tout le monde en a une.] On n'y voit rien d'extraordinaire. On y voit des gens contents.
@@ -239,7 +255,7 @@ Elle a du lait pour un et demi. Le médecin a été très clair : la petite d'ab
 Le garçon de Secunda dort dans le quartier des esclaves, dans une caisse à pommes. Une vieille lui donne du lait de chèvre sur un chiffon.
 
 La villa est magnifique. Il faut le dire, parce que c'est vrai. [villa:Des murs blancs], des colonnes de brique qui imitent le marbre, une cour avec un bassin où nagent trois poissons tristes. Des tuiles rouges qu'on voit de l'autre rive.
-Quarante personnes y travaillent. Six y vivent.
+Quarante personnes y travaillent. Quatre en profitent.
 La nuit, Secunda dort par terre, au pied du berceau. Elle entend les poissons sauter. Elle entend, très loin, ou elle croit entendre, un bébé qui n'est pas celui-ci.
 La petite Taurina ouvre les yeux. Elle a de grands yeux noirs qui ne savent encore rien. Elle attrape le doigt de Secunda et elle serre.
 C'est ça, le pire. C'est qu'on finit par les aimer.

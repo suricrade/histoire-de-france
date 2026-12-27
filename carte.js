@@ -1,7 +1,7 @@
 // Carte en canvas : relief peint, fleuves, empires, personnes qui se déplacent.
 // Toutes les coordonnées sont en Mercator, monde = 4096 unités de large.
 const Carte = (() => {
-  const W = 4096, COUL = {P:'#a8621a',M:'#1768ac',R:'#7d2a8a',O:'#dba400',A:'#929ca8',B:'#b4682f'}, COUL2 = {P:'#a8621a',M:'#1768ac',R:'#7d2a8a',D:'#b70f19',W:'#0a6a5e'};
+  const W = 4096, COUL = {P:'#5b8a1c',M:'#1768ac',R:'#7d2a8a',O:'#dba400',A:'#929ca8',B:'#b4682f'}, COUL2 = {P:'#5b8a1c',M:'#1768ac',R:'#7d2a8a',D:'#b70f19',W:'#0a6a5e'};
   const xy = (lon, lat) => [(lon + 180) / 360 * W, (1 - Math.asinh(Math.tan(lat * Math.PI / 180)) / Math.PI) / 2 * W];
   const EMPIRES = {'Roman Empire':['Empire romain','#d0141f'],'Parthian Empire':['Empire parthe','#7a3d96'],'Suren Kingdom':['Royaume de Suren','#a56bb8'],'Han':['Chine des Han','#e08a00'],'Xiongnu':['Xiongnu','#6d7f3a'],'Southern Xiongnu':['Xiongnu du Sud','#6d7f3a'],'Yueban':['Yueban','#8b9a55'],'Kushan Empire':['Empire kouchan','#0f8a7a'],'Saka Kingdom':['Royaumes sakas','#b2542c'],'Satavahanihara':['Satavahana','#c23b7a'],'Hindu kingdoms':['Royaumes indiens','#cf6f8f'],'Armenia':['Arménie','#3f8f4f'],'Dacia':['Dacie','#4a6fb5'],'Bosporian Kingdom':['Bosphore','#2f8fa8'],'Odrysian Kingdom':['Thrace','#8a6a3a'],'Meroe':['Koush (Méroé)','#8c5a2b'],'Axum':['Aksoum','#5b8c2b'],'Nabatean Kingdom':['Nabatéens','#c79a2b'],'Judea':['Judée','#4b57b0'],'Koguryo':['Koguryo','#3b7fb0'],'Himyarite Kingdom':['Himyar','#a0672f'],'Hadramaut':['Hadramaout','#c08a4f'],'Teotihuacan':['Teotihuacan','#b0452b'],'Maya chiefdoms and states':['Mayas','#2f8a5a'],'Moche':['Moche','#a84f2f'],'Nazca':['Nazca','#c0713f'],'Yayoi':['Yayoi','#c04f6f']};
   // Limites approximatives des provinces de Gaule
@@ -130,9 +130,9 @@ const Carte = (() => {
       if (k > 2) for (const [n, x, y] of EAUX) lbl(n, x, y, 'italic 600 15' + ui, 15, '#0f4a66', '#ffffffb0');
     }
     nomLieu(l, a, d, fort, pris, libre) {
-      const c = this.c, f = (fort || l.r < 2 ? '700 ' : '600 ') + (fort ? 17 : l.r < 2 ? 15 : 14) + 'px Barlow,Arial,sans-serif'; c.font = f; const wd = c.measureText(l.n).width;
+      const c = this.c, inv = /inventé/.test(l.auj), f = (inv ? 'italic ' : '') + (fort || l.r < 2 ? '700 ' : '600 ') + (fort ? 17 : l.r < 2 ? 15 : 14) + 'px Barlow,Arial,sans-serif'; c.font = f; const wd = c.measureText(l.n).width;
       for (const [dx, dy] of [[0, 21], [0, -21], [wd / 2 + 17, 0], [-wd / 2 - 17, 0], [0, 38], [0, -40]]) if (libre(a + dx, d + dy, wd, 15)) {
-        if (!fort) { c.fillStyle = '#fff'; c.strokeStyle = '#141216'; c.lineWidth = 2; c.beginPath(); l.r < 2 ? c.rect(a - 4, d - 4, 8, 8) : c.arc(a, d, 3.6, 0, 7); if (!this.zones.some(z => Math.hypot(z.x - a, z.y - d) < z.r + 8)) { c.fill(); c.stroke(); } }
+        if (!fort) { c.fillStyle = '#fff'; c.strokeStyle = '#141216'; c.lineWidth = 2; c.beginPath(); l.r < 2 ? c.rect(a - 4, d - 4, 8, 8) : c.arc(a, d, inv ? 5 : 3.6, 0, 7); if (inv) c.setLineDash([2.5, 2.5]); if (!this.zones.some(z => Math.hypot(z.x - a, z.y - d) < z.r + 8)) { c.fill(); c.stroke(); } c.setLineDash([]); }
         this.mot(l.n, a + dx, d + dy, f, '#141216', '#ffffffe6'); return; }
     }
     epingles(pris) { // les moments à vivre, avec l'image du lieu
