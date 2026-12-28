@@ -19,3 +19,4 @@ severus|Caius Julius Severus|R|-3||Le fils des Taurus|taurus|vitalis|||taureau
 taurina|Julia Taurina|R|2.2||La fille des Taurus|taurus|vitalis|||taureau
 secunda|Secunda|R|-23||Esclave, nourrice de Taurina|||||taureau
 hilarus|Hilarus|R|-30||Esclave au service de Taurus|||||taureau
+cintus|Cintus|R|2.1||Le fils de Secunda||secunda|||taureau

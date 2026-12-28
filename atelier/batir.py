@@ -68,7 +68,7 @@ for bloc in re.split(r'^@',brut,flags=re.M)[1:]:
     S[k]['x']=[p.strip().split('\n') for p in re.split(r'\n\s*\n',corps) if p.strip()];k+=1
 mots=0
 # vraies personnes : chaque fois qu'on les nomme, le nom devient {id:nom} et prend la couleur or, argent ou bronze
-CI=[];formes={'Auguste':'auguste','Livie':'livie','Tibère':'tibere','Varus':'varus','Yeshoua':'jesus','Jésus':'jesus','Maryam':'marie','Germanicus':'germanicus','Wang Mang':'wangmang','Arminius':'arminius','Archélaos':'archelaus','Ovide':'ovide','Licinus':'licinus'};ici={'3e':{'Antipas':'antipas'},'10b':{'Agrippine':'agrippine1'}}
+CI=[];formes={'Auguste':'auguste','Livie':'livie','Tibère':'tibere','Varus':'varus','Yeshoua':'jesus','Jésus':'jesus','Maryam':'marie','Germanicus':'germanicus','Wang Mang':'wangmang','Arminius':'arminius','Archélaos':'archelaus','Ovide':'ovide','Licinus':'licinus'};ici={'3e':{'Antipas':'antipas'},'10b':{'Agrippine':'agrippine1'},'9a':{'Agrippine':'agrippine1'}}
 for i,n,lv,da,ro,t,fs in L('cites-01.txt')[1:]:
     assert lv in 'OAB' and (i not in figs or figs[i]['niv']==lv),i;CI.append(dict(id=i,n=n,niv=lv,da=da,ro=ro,t=t))
     for f in fs.split(';'):
@@ -105,6 +105,7 @@ for s in S:
     for i in re.findall(r'\{(\w+):',t): assert i in figs or i in gids or i in cids,i
     for i in re.findall(r'\[(\w+):',t): assert i in fids,i
     assert s['vrai'] and s['r'],s['id']
+    s['lx']=sorted({forme.get(f,forme.get(f[0].lower()+f[1:])) for _,f in RM.findall(re.sub(r'\[\w+:([^\]]*)\]',r'\1',t+' '+s['vrai'])) if f});utiles|=set(s['lx'])
     deja=set();s['x']=[[explique(p,deja) for p in pg] for pg in s['x']];s['vrai']=explique(s['vrai'],deja)
 # les fiches de vie quotidienne aussi, sauf le mot dont elles parlent
 for f in fi: f['x']=explique(f['x'],set(),(f['t'],))

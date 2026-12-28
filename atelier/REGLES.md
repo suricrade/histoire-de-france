@@ -37,3 +37,13 @@
 ## Le sale de l'histoire
 - Torture, exécutions, massacres : dits franchement, avec le nom, la méthode et ce que ça fait à un corps, quand c'est attesté. Un supplice douteux ou inventé plus tard est signalé dans « Ce qui est vrai ».
 - Mineurs : les faits sont dits (mariages de filles à douze ans, enfants esclaves abusés, puissants accusés), du côté de la victime, avec l'âge et les conséquences, et nommés pour ce que c'est. Jamais de scène sexuelle, de désir ni de description du corps d'un mineur.
+
+## Lexique
+- Chaque mot un peu difficile du récit a sa ligne dans `mots.txt` : `formes|titre|définition`, en une ou deux phrases qu'un enfant de dix ans comprend. Ajouter à la fin, ne jamais changer l'ordre.
+- `batir.py` note les mots de chaque moment (`lx`). Dès qu'un moment est vécu, ses mots se rangent dans le Carnet. Le menu montre tous les mots.
+
+## Relecture obligatoire de chaque nouvelle année
+1. Pertinence et sens : chaque phrase dit-elle quelque chose, comprend-on qui, où, pourquoi ? Pas de phrase qui sonne bien et ne veut rien dire.
+2. Faits : âges recalculés, dates, distances, quelle rive de la Saône, sources dans « Ce qui est vrai », et rien qui annonce la suite.
+3. Réécrire à partir des critiques, puis recommencer les deux relectures jusqu'à ne plus rien trouver.
+- Environ mille mots par moment, comme l'an 1. Les scènes de politique ou de monde peuvent être un peu plus courtes.

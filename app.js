@@ -120,8 +120,8 @@ function feuille() {
 }
 const prochain = () => { const l = annee().s, i = l.findIndex(s => s.id === M.id); return libre ? l[i + 1] : [...l.slice(i + 1), ...l.slice(0, i)].find(s => !E.lus[s.id]); };
 function finMoment() {
-  const li = l => `<ul class="gens">${l.map(([i, t]) => { const p = CI[i] || par[i]; return `<li><button data-p="${i}">${tete(p)}<span><strong>${esc(NOM[i] || p.n)}</strong><small>${esc(t)}</small></span></button></li>`; }).join('')}</ul>`, v = [...M.r.filter(r => !par[r[0]].fam), ...M.n.map(i => [i, CI[i].ro])], f = M.r.filter(r => par[r[0]].fam);
-  return `<div class="vrai"><strong>Ce qui est vrai</strong>${riche(M.vrai)}</div>${v.length ? `<h3>À retenir</h3><p class="petit">Ils ont vraiment existé.</p>${li(v)}` : ''}${f.length ? `<h3>Dans l’histoire</h3><p class="petit">Personnages inventés. Rien à apprendre, c’est pour suivre.</p>${li(f)}` : ''}`;
+  const li = l => `<ul class="gens">${l.map(([i, t]) => { const p = CI[i] || par[i]; return `<li><button data-p="${i}">${tete(p)}<span><strong>${esc(NOM[i] || p.n)}</strong><small>${esc(t)}</small></span></button></li>`; }).join('')}</ul>`, v = [...M.r.filter(r => !par[r[0]].fam), ...M.n.map(i => [i, CI[i].ro])], f = M.r.filter(r => par[r[0]].fam), mo = alpha(motsDe(M));
+  return `<div class="vrai"><strong>Ce qui est vrai</strong>${riche(M.vrai)}</div>${v.length ? `<h3>À retenir</h3><p class="petit">Ils ont vraiment existé.</p>${li(v)}` : ''}${f.length ? `<h3>Dans l’histoire</h3><p class="petit">Personnages inventés. Rien à apprendre, c’est pour suivre.</p>${li(f)}` : ''}${mo.length ? `<h3>Mots de ce moment</h3><p class="petit">Ils sont rangés dans ton lexique, dans le Carnet.</p><div class="mots-moment">${mo.map(i => `<button data-x="${i}">${esc(MOTS[i][0])}</button>`).join('')}</div>` : ''}`;
 }
 function ferme() { $('lecture').hidden = true; M = null; if (vue === 'annee') hub(); }
 
@@ -173,13 +173,26 @@ function ficheMenu(p) {
 function ficheMot(i) { const m = MOTS[i]; (E.mots ||= {})[i] = 1; sauve(); ouvre(`<div class="haut"><span class="theme">Un mot à connaître</span></div><h2>${esc(m[0])}</h2><p class="long">${esc(m[1])}</p>`); }
 function ficheVie(id) { const f = fic[id]; if (!f) return; E.vues[id] = 1; sauve(); ouvre(`<div class="haut"><span class="theme">${esc(f.th)}</span></div><h2>${esc(f.t)}</h2><p class="long">${riche(f.x)}</p>`); }
 
+// Lexique : tous les mots difficiles des moments déjà vécus, rangés tout seuls. Dans le menu, tous les mots.
+const motsDe = s => [...s.lx];
+const alpha = l => l.sort((a, b) => MOTS[a][0].localeCompare(MOTS[b][0], 'fr'));
+const motsVus = () => alpha([...new Set([...A.flatMap(a => a.s).filter(s => libre || E.lus[s.id]).flatMap(motsDe), ...Object.keys(E.mots || {}).map(Number).filter(i => MOTS[i])])]);
+const motsTous = () => alpha([...new Set([...A.flatMap(a => a.s).flatMap(motsDe), ...FI.flatMap(f => [...f.x.matchAll(/¤(\d+):/g)].map(m => +m[1]))])]);
+let lq = '';
+function lexique(boite, l, vide) {
+  boite.innerHTML = l.length ? `<input type="search" placeholder="Chercher un mot" aria-label="Chercher un mot" value="${esc(lq)}"><div></div>` : `<p>${vide}</p>`; if (!l.length) return;
+  const [champ, liste] = boite.children, montre = () => { const q = plat(lq.trim()), r = l.filter(i => !q || plat(MOTS[i][0]).includes(q)); let c = '', h = `<p class="petit">${plur(r.length, 'mot')}</p>`; for (const i of r) { const k = plat(MOTS[i][0])[0].toUpperCase(); if (k !== c) { h += `${c ? '</dl>' : ''}<h3 class="lettre">${k}</h3><dl class="lexique">`; c = k; } h += `<dt>${esc(MOTS[i][0])}</dt><dd>${esc(MOTS[i][1])}</dd>`; } liste.innerHTML = r.length ? h + '</dl>' : '<p>Aucun mot trouvé.</p>'; };
+  champ.addEventListener('input', () => { lq = champ.value; montre(); }); montre();
+}
+
 // Carnet
-let th = '';
+let th = '', cv = 'mots';
 function carnet() {
+  const lm = motsVus(); document.querySelectorAll('#c-choix button').forEach(b => b.setAttribute('aria-pressed', b.dataset.cv === cv)); $('c-mots').hidden = cv !== 'mots'; $('c-fiches').hidden = cv !== 'fiches'; lq = '';
+  lexique($('c-mots'), lm, 'Rien pour l’instant. Les mots difficiles de chaque moment que tu finis viennent se ranger ici tout seuls.');
   const l = FI.filter(f => libre || E.vues[f.id]); $('c-compte').textContent = `${plur(l.length, 'fiche')} sur ${FI.length}. Tu les trouves en lisant et en visitant les lieux.`;
   $('themes').innerHTML = THEMES.map(t => { const n = l.filter(f => f.th === t).length; return n ? `<button data-th="${t}" aria-pressed="${th === t}">${t} ${n}</button>` : ''; }).join('');
   $('fiches').innerHTML = l.filter(f => !th || f.th === th).map(f => `<li><button data-f="${f.id}"><span><strong>${esc(f.t)}</strong><small>${esc(f.th)}</small></span></button></li>`).join('') || '<li>Rien pour l’instant. Touche un mot souligné pendant la lecture.</li>';
-  const mo = Object.keys(E.mots || {}).filter(i => MOTS[i]).sort((a, b) => MOTS[a][0].localeCompare(MOTS[b][0], 'fr')); $('mes-mots').innerHTML = mo.length ? `<h3>Tes mots</h3><p class="petit">Ceux que tu as touchés en lisant.</p><dl class="perso">${mo.map(i => `<dt>${esc(MOTS[i][0])}</dt><dd>${esc(MOTS[i][1])}</dd>`).join('')}</dl>` : '';
 }
 
 // Grande carte, à la date où tu en es
@@ -200,7 +213,7 @@ const plat = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase
 const rom = n => ['I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII','XIII','XIV','XV','XVI','XVII','XVIII','XIX','XX','XXI'][n - 1];
 const puce = (at, v, t, on, c) => `<button data-${at}="${v}" aria-pressed="${on}"${c ? ` style="--c:${c}"` : ''}>${t}</button>`;
 function pages() {
-  $('p-titre').textContent = {frise:'La grande frise',figures:'Personnages historiques',rois:'Qui a dirigé la France',drapeaux:'Les drapeaux',quiz:'Le quiz',reglages:'Réglages'}[mp]; const P = $('p-corps');
+  $('p-titre').textContent = {frise:'La grande frise',figures:'Personnages historiques',rois:'Qui a dirigé la France',drapeaux:'Les drapeaux',lexique:'Le lexique',quiz:'Le quiz',reglages:'Réglages'}[mp]; const P = $('p-corps');
   $('p-alerte').hidden = !['frise','figures','rois','drapeaux'].includes(mp);
   if (mp === 'frise') {
     const l = [...FR.map(e => ({a: e.a, k: 'e', t: e.t})), ...ROIS.filter(r => r.a > 0 || r.n === 'Auguste').map(r => ({a: Math.max(1, r.a), k: 'r', t: r.n, s: r.g, id: r.id})), ...F.filter(f => f.b > 0).map(f => ({a: Math.floor(f.b), k: 'n', t: f.n, id: f.id, niv: f.niv, ba: f.ba}))].filter(x => types.has(x.k)).sort((a, b) => a.a - b.a);
@@ -209,6 +222,7 @@ function pages() {
   if (mp === 'figures') { P.innerHTML = `<input type="search" id="cherche" placeholder="Chercher un nom" aria-label="Chercher un nom" value="${esc(fq)}"><div class="scroll puces">${['O','A','B'].map(k => puce('fn', k, NIV[k], fn === k, {O:'#dba400',A:'#929ca8',B:'#b4682f'}[k])).join('')}${puce('fz', '1', 'France', fz === '1')}${puce('fz', '0', 'Monde', fz === '0')}</div><div class="scroll siecles"><button data-fs="0" aria-pressed="${!fs_}">Tous</button>${CH.map(c => `<button data-fs="${c.n}" aria-pressed="${fs_ === c.n}">${rom(c.n)}</button>`).join('')}</div><div id="res"></div>`; $('cherche').addEventListener('input', e => { fq = e.target.value; resultats(); }); resultats(); }
   if (mp === 'rois') { let g = '', h = '<div class="rois">'; for (const r of ROIS) { if (r.g !== g) { h += (g ? '</ul>' : '') + `<h3>${esc(r.g)}</h3><ul>`; g = r.g; } h += `<li><time>${r.a}${r.b ? ' – ' + r.b : ' – …'}</time>${r.id ? `<button data-pm="${r.id}">${esc(r.n)}</button>` : `<span>${esc(r.n)}</span>`}</li>`; } P.innerHTML = h + '</ul></div>'; }
   if (mp === 'drapeaux') P.innerHTML = DRAP.map(d => `<div class="drap">${d.f ? `<button data-img="drapeaux/${d.f}" aria-label="Agrandir"><img src="drapeaux/${d.f}" alt="${esc(d.n)}"></button>` : '<div class="sans">Aucun connu</div>'}<div><h3>${esc(d.n)}</h3><b>${esc(d.q)}</b> <span class="fiable">${esc(d.v)}</span><p>${esc(d.t)}</p></div>${d.i ? `<figure><button data-img="drapeaux/${d.i}" aria-label="Agrandir"><img src="drapeaux/${d.i}" alt="${esc(d.l)}"></button><figcaption>${esc(d.l)}</figcaption></figure>` : ''}</div>`).join('') + `<h3>D’où viennent les images</h3><ul class="credits">${CRED.map(c => `<li>${esc(c)}</li>`).join('')}</ul>`;
+  if (mp === 'lexique') { lq = ''; lexique(P, motsTous(), ''); }
   if (mp === 'quiz') quiz();
   if (mp === 'reglages') P.innerHTML = `<div class="regl"><button id="r-taille"><b>Taille du texte</b> : ${E.taille}. Touche pour changer.</button>${E.libre ? '' : '<button id="r-libre"><b>Ouvrir le mode libre tout de suite</b><br>Sans passer le quiz. Ça raconte la suite.</button>'}<button id="r-zero"><b>Recommencer depuis l’an 1</b><br>Efface tout ce que tu as vécu.</button></div><h3>D’où viennent les informations</h3><p>Les trois familles sont inventées. Le reste s’appuie surtout sur Suétone, Tacite, Dion Cassius, Flavius Josèphe, Strabon, César, Pline, les Évangiles et l’archéologie. À la fin de chaque moment, « Ce qui est vrai » sépare l’attesté, la légende et l’inventé. Une erreur de détail reste possible.</p><p>Les images des lieux et des scènes sont imaginées, pas des documents d’époque.</p><p>Carte : relief Terrain Tiles (Mapzen, AWS), côtes et fleuves Natural Earth, frontières historical-basemaps (A. Ourednik, GPL-3). Les forêts et les champs sont imaginés, et les limites des provinces sont approximatives.</p>`;
 }
@@ -226,7 +240,7 @@ const confirme = (b, t, f) => { if (b.dataset.sur) return f(); b.dataset.sur = 1
 function clics(e) {
   const b = e.target.closest('button,[role=button]'); if (!b) { if (e.target === $('fiche')) $('fiche').close(); if (e.target.closest('#decor') && Images.visitable(M.d)) visite(M.d); return; } const d = b.dataset, i = b.id;
   if (d.v) return aller(d.v); if (d.img) return ouvre(`<img class="grand" src="${d.img}" alt="">`); if (d.s) return lire(d.s); if (d.g) { reels = d.g === 'reels'; return gens(); } if (d.x) return ficheMot(d.x); if (d.f) return ficheVie(d.f); if (d.p) return fiche(d.p); if (d.pm) return ficheMenu(par[d.pm]); if (d.lieu) return visite(d.lieu);
-  if (d.z) return cadre(d.z); if (d.th) { th = th === d.th ? '' : d.th; return carnet(); }
+  if (d.z) return cadre(d.z); if (d.th) { th = th === d.th ? '' : d.th; return carnet(); } if (d.cv) { cv = d.cv; return carnet(); }
   if (d.mp) { if (b.classList.contains('ferme')) return ouvre('<h2>Pas encore</h2><p>Le quiz s’ouvre quand tu as vécu tous les moments de l’an 10.</p>'); mp = d.mp; return aller('page'); }
   if (d.ty) { types.has(d.ty) ? types.delete(d.ty) : types.add(d.ty); return pages(); } if (d.sa) return $('si-' + d.sa).scrollIntoView({block: 'start'});
   if (d.fn) { fn = fn === d.fn ? '' : d.fn; return pages(); } if (d.fz) { fz = fz === d.fz ? '' : d.fz; return pages(); } if (d.fs) { fs_ = +d.fs; return pages(); }
