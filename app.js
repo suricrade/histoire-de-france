@@ -80,7 +80,7 @@ function menu() {
 let tp = 0;
 function passage(a) {
   const d = $('passage'); clearTimeout(tp); d.hidden = false; d.className = 'compte'; const nes = G.filter(g => vuR(g.id, a).length && !finDe(g, a) && g.b < a && age(g.b, a) < 20);
-  const fin = () => { d.className = 'pret'; d.innerHTML = `<div><strong>An ${a}</strong><p>${esc(A[a - 1].x)}</p>${nes.length ? `<p class="ages">${nes.map(g => `${esc(g.court || g.n)}, ${plur(age(g.b, a), 'an')}`).join(' · ')}</p>` : ''}<button class="gros" id="entrer">${a === 1 ? 'Entrer dans l’an 1' : `Vivre l’an ${a}`}</button></div>`; $('entrer').focus(); };
+  const fin = () => { d.className = 'pret'; d.innerHTML = `<div><strong>An ${a}</strong><p>${esc(A[a - 1].x.replace(/[{[]\w+:([^}\]]*)[}\]]/g, '$1').replace(/¤\d+:([^¤]*)¤/g, '$1').replace(/\*/g, ''))}</p>${nes.length ? `<p class="ages">${nes.map(g => `${esc(g.court || g.n)}, ${plur(age(g.b, a), 'an')}`).join(' · ')}</p>` : ''}<button class="gros" id="entrer">${a === 1 ? 'Entrer dans l’an 1' : `Vivre l’an ${a}`}</button></div>`; $('entrer').focus(); };
   if (a === 1 || matchMedia('(prefers-reduced-motion:reduce)').matches) return fin();
   const s = ['L’hiver passe', 'Le printemps', 'L’été', 'L’automne']; let i = 0; const pas = () => { if (i === s.length) return fin(); d.innerHTML = `<div><em>${s[i++]}</em></div>`; tp = setTimeout(pas, 750); }; pas();
 }

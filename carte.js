@@ -13,7 +13,7 @@ const Carte = (() => {
   const img = (n, box) => { const i = new Image(); i.onload = () => { src[n] = {i, box}; reveil(); }; i.src = 'carte/' + n + '.jpg'; };
   const reveil = () => attente.forEach(m => m.redraw());
   let lieux = {}, lance = false, niv = [];
-  const DEBUT = {londinium:47, camulodunum:43};
+  const DEBUT = {teutoburg: 9.3, londinium:47, camulodunum:43};
   // Tuiles de relief : chaque niveau couvre une zone, on charge seulement ce qui est à l'écran
   const tuiles = new Map(), boite = ([z, x0, y0, x1, y1]) => { const u = 8192 / 2 ** z; return [x0 * u, y0 * u, (x1 - x0) * u, (y1 - y0) * u]; };
   const tuile = (z, x, y) => { const n = z + '/' + x + '_' + y; let i = tuiles.get(n); if (i) { tuiles.delete(n); tuiles.set(n, i); return i; } i = new Image(); i.onload = reveil; i.src = 'carte/t/' + n + '.webp'; tuiles.set(n, i); if (tuiles.size > 110) tuiles.delete(tuiles.keys().next().value); return i; };
