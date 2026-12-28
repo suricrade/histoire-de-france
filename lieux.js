@@ -10,7 +10,11 @@ const Images = (() => {
     lyon: [[22, 63, 'Le comptoir', 'cuisine'], [30, 53, 'S’habiller', 'cheveux'], [64, 34, 'Vivre en étage', 'incendie'], [50, 85, 'La rue', 'routes'], [66, 56, 'Le mulet', 'chien'], [83, 70, 'Aller à l’eau', 'fontaine'], [8, 86, 'L’amphore', 'prix'], [92, 45, 'La maison d’en face', 'citoyen']],
     atelier: [[81, 78, 'Le creuset', 'bronze'], [73, 51, 'Les brûlures', 'medecin'], [92, 20, 'Le maître', 'citoyen'], [13, 45, 'Les lampes', 'lampe'], [42, 66, 'Les broches', 'cheveux'], [58, 44, 'La place de Philon', 'esclave'], [21, 25, 'La rue', 'prix']],
     nazareth: [[52, 74, 'La citerne', 'fontaine'], [80, 60, 'La maison', 'nazareth2'], [41, 36, 'La grotte', 'nazareth'], [68, 72, 'Un artisan', 'tekton'], [41, 85, 'Les enfants', 'enfants'], [77, 37, 'Le four', 'table'], [85, 78, 'L’âne', 'chien'], [61, 63, 'La prière', 'juifs']],
-    villa: [[46, 75, 'Le bassin', 'villa'], [56, 55, 'Vitalis', 'beaute2'], [70, 60, 'Hilarus', 'ergastule'], [47, 60, 'La servante', 'esclave'], [25, 30, 'Les tuiles', 'tuile'], [86, 42, 'La salle à manger', 'banquet'], [15, 54, 'Le sol tiède', 'chauffage'], [55, 13, 'Les champs', 'impot']]
+    villa: [[46, 75, 'Le bassin', 'villa'], [56, 55, 'Vitalis', 'beaute2'], [70, 60, 'Hilarus', 'ergastule'], [47, 60, 'La servante', 'esclave'], [25, 30, 'Les tuiles', 'tuile'], [86, 42, 'La salle à manger', 'banquet'], [15, 54, 'Le sol tiède', 'chauffage'], [55, 13, 'Les champs', 'impot']],
+    autel: [[50, 60, 'L’autel', 'autel'], [12, 88, 'Les délégués', 'citoyen'], [30, 40, 'La colonne', 'auguste2'], [16, 48, 'La fête, en bas', 'danse'], [88, 52, 'Les anciens dieux', 'source']],
+    palais: [[45, 65, 'Le lit', 'auguste'], [23, 73, 'Les tuniques', 'cheveux'], [86, 74, 'Les rouleaux', 'auguste2'], [75, 63, 'La lampe', 'lampe'], [53, 93, 'Le sol', 'chauffage']],
+    rome: [[75, 71, 'Le comptoir', 'cuisine'], [54, 36, 'Les étages', 'incendie'], [28, 55, 'Le porteur', 'prix'], [19, 72, 'Être belle ici', 'beaute2'], [47, 88, 'L’eau', 'fontaine'], [38, 40, 'La ville géante', 'rome']],
+    bains: [[48, 87, 'Le bassin', 'bains'], [56, 56, 'Presque nus', 'bains2'], [14, 61, 'Le racloir', 'hygiene'], [79, 62, 'Les corps', 'taille'], [88, 35, 'Les habits', 'cheveux'], [22, 75, 'La chaleur', 'chauffage'], [4, 70, 'Les huiles', 'maquillage']]
   };
   const url = n => `images/${n}.webp?v=${liste[n]}`, balise = (n, sombre) => `<img src="${url(n)}" alt="" class="${sombre ? 'sombre' : ''}">`;
   const dedans = k => k === 'maison' || k === 'atelier' || k === 'bains';
