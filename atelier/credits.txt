@@ -1,4 +1,4 @@
-Tout vient de Wikimedia Commons.
+Les images d'archives viennent de Wikimedia Commons.
 Vexillum : lin peint, musée Pouchkine, Moscou. Domaine public.
 Oriflamme : reconstitution de Tomasz Steifer, CC BY-SA 3.0.
 Bataille de Poitiers : manuscrit M.804, Morgan Library, 15ᵉ siècle. Domaine public.
@@ -11,3 +11,5 @@ Drapeau de 1848 : Titimaster, CC BY-SA 3.0.
 Scènes de juillet 1830 : Léon Cogniet. Domaine public.
 Lamartine refusant le drapeau rouge : Henri Philippoteaux, Paris Musées, CC0.
 Images des lieux et des scènes : imaginées et fabriquées avec Z-Image Turbo (Tongyi, Apache 2.0), puis contrôlées. Ce ne sont pas des documents d'époque.
+Sons d'ambiance : enregistrements de Freesound (banque FSD50K), coupés, mélangés et mis en boucle. Domaine public (CC0) : morganpurkis (pluie en forêt), 29chaza (feu), SamuelGremaud (rivière, dans la Sarthe), FlatHill (orage), 14F_Panska_Dittrichova_Diana (marteau sur une enclume), SpliceSound (foule), spookymodem (gouttes).
+Autres sons d'ambiance, licence CC BY 3.0 : dobroide (grillons, « crickets.thing »), klankbeeld (oiseaux, « Woods NL 01 » ; vagues, « surf close 01 Dishoek »), TheDweebMan (vent, « Winter, Windy »).

@@ -125,5 +125,20 @@ for l in open('corps-01.txt'):
 assert all('corps' in PE[i][0] for i in PE)
 SENS=dict(l.rstrip('\n').split('|') for l in open('noms-01.txt'));assert set(SENS)==gids
 for i in PE: PE[i][0]['nom']=SENS[i]
-dump('recit-01.json',dict(gens=G,ans=AN,quiz=quiz,persos=PE,cites=CI))
-print(len(S),'moments,',mots,'mots,',len(fi),'fiches,',len(F),'figures,',len(quiz),'questions')
+# Un quiz par année
+QA=[];an=0;num={};ids={s['id'] for a in AN for s in a['s']}
+for l in open('quiz-ans.txt'):
+    l=l.rstrip('\n')
+    if not l or l[0]=='#': continue
+    if l[0]=='=': an=int(l[1:]);continue
+    c=l.split('|');m,t=c[:2];assert m in ids and int(re.match(r'\d+',m)[0])==an,l
+    n=num[an]=num.get(an,0)+1;q=dict(i='%d-%d'%(an,n),a=an,m=m,t=t)
+    if t=='Q': _,_,q['q'],*q['r'],q['e']=c;assert len(q['r'])==4 and len(set(q['r']))==4,l
+    elif t=='P': _,_,q['p'],*q['r'],q['e']=c;q['q']='Qui est-ce ?';assert len(q['r'])==4 and os.path.exists('../portraits/%s.webp'%q['p']),l
+    elif t=='V': _,_,q['q'],v,q['e']=c;assert v in('vrai','faux'),l;q['v']=v=='vrai'
+    elif t=='O': _,_,q['q'],o,q['e']=c;q['r']=o.split(';');assert len(q['r'])==4,l
+    else: raise Exception(l)
+    QA.append(q)
+assert set(num)==set(a['a'] for a in AN),'année sans quiz'
+dump('recit-01.json',dict(gens=G,ans=AN,quiz=quiz,quizans=QA,persos=PE,cites=CI))
+print(len(S),'moments,',mots,'mots,',len(fi),'fiches,',len(F),'figures,',len(quiz),'+',len(QA),'questions')

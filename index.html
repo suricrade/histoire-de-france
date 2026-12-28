@@ -58,21 +58,24 @@
     <div class="g-haut"><button id="g-familles" data-g="familles">Les familles</button><button id="g-reels" data-g="reels">Vrais personnages</button><p id="g-aide"></p></div>
     <div id="proches" aria-label="Arbre des familles"></div><div id="v-reels"></div>
   </section>
-  <section id="v-carnet" class="vue" hidden><div class="bande"><h2>Ton carnet</h2><div class="choix" id="c-choix"><button data-cv="mots">Lexique des mots</button><button data-cv="fiches">La vie d’époque</button></div><div id="c-mots"></div><div id="c-fiches" hidden><p class="petit" id="c-compte"></p><div class="scroll puces" id="themes"></div><ul class="gens simple" id="fiches"></ul></div></div></section>
+  <section id="v-carnet" class="vue" hidden><div class="bande"><h2>Ton carnet</h2><div class="choix" id="c-choix"><button data-cv="quiz">Quiz</button><button data-cv="mots">Lexique</button><button data-cv="fiches">Vie d’époque</button></div><div id="c-quiz" hidden></div><div id="c-mots"></div><div id="c-fiches" hidden><p class="petit" id="c-compte"></p><div class="scroll puces" id="themes"></div><ul class="gens simple" id="fiches"></ul></div></div></section>
   <section id="v-page" class="vue" hidden><div class="bande"><button id="p-sortir" class="retour">Retour au menu</button><h2 id="p-titre"></h2><p class="petit" id="p-alerte">Ici, on dit tout, même la suite.</p><div id="p-corps"></div></div></section>
 </main>
 <nav id="barre" hidden></nav>
 <section id="lecture" hidden>
   <div id="decor"></div>
-  <button id="lire-x" class="rond" aria-label="Fermer la lecture"></button><button id="voir">Visiter ce lieu</button>
+  <button id="lire-x" class="rond" aria-label="Fermer la lecture"></button><button id="son" class="rond"></button><button id="voir">Visiter ce lieu</button>
   <div id="points" aria-hidden="true"></div>
   <article id="page"></article>
   <footer><button id="avant">Retour</button><button id="apres" class="plein">Suite</button></footer>
 </section>
 <section id="lieu" hidden><header><h2 id="lieu-nom"></h2><button id="lieu-x" class="rond" aria-label="Quitter ce lieu"></button></header><div id="lieu-dessin" class="scroll"></div><p id="lieu-aide">Glisse l’image sur les côtés. Touche ce qui t’intrigue.</p><div id="lieu-liste"></div></section>
 <section id="passage" hidden></section>
+<section id="jeu" hidden><header><strong id="jeu-titre"></strong><button id="jeu-x" class="rond" aria-label="Quitter le quiz"></button></header><div id="jeu-points" aria-hidden="true"></div><div id="jeu-corps"></div><footer><button id="jeu-suite" class="plein" hidden>Suite</button></footer></section>
+<input type="file" id="r-fichier" accept=".txt,text/plain,application/json" hidden>
 <dialog id="fiche"><button id="fermer" class="rond" aria-label="Fermer"></button><div id="fiche-corps"></div></dialog>
 <script src="lieux.js"></script>
+<script src="son.js"></script>
 <script src="carte.js"></script>
 <script src="arbre.js"></script>
 <script src="app.js"></script>

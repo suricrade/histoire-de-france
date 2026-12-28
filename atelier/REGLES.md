@@ -47,3 +47,14 @@
 2. Faits : âges recalculés, dates, distances, quelle rive de la Saône, sources dans « Ce qui est vrai », et rien qui annonce la suite.
 3. Réécrire à partir des critiques, puis recommencer les deux relectures jusqu'à ne plus rien trouver.
 - Environ mille mots par moment, comme l'an 1. Les scènes de politique ou de monde peuvent être un peu plus courtes.
+
+## Quiz (quiz-ans.txt et quiz-01.txt)
+- Au moins 6 questions par année, sur ce qui a été lu, jamais sur la suite.
+- Une bonne question demande pourquoi, ce que ça change, ou comment on le sait. Éviter « quel jour », « combien », « quel nom ».
+- Quatre réponses crédibles. La bonne ne doit pas être la plus longue plus d'une fois sur trois.
+- L'explication apprend quelque chose de plus que la réponse.
+- De temps en temps, une question sur les sources : qui raconte, qui n'a pas pu raconter, ce qui est inventé.
+- Ne pas changer l'ordre dans une année déjà en ligne : ajouter à la fin (les révisions du lecteur en dépendent).
+
+## Sons
+- Boucles faites par sons.py. Aucun bruit moderne, aucune langue reconnaissable. Une ambiance par lieu dans son.js, avec des exceptions par moment.

@@ -14,7 +14,7 @@ const IC = {
   accueil: ic('<path d="M3 11 12 4l9 7v9h-6v-6H9v6H3z"/>'), lire: ic('<path d="M12 6c-2-2-5-2-9-2v15c4 0 7 0 9 2 2-2 5-2 9-2V4c-4 0-7 0-9 2zm0 0v15"/>'),
   carte: ic('<path d="m3 6 6-2 6 2 6-2v14l-6 2-6-2-6 2zM9 4v14M15 6v14"/>'), gens: ic('<circle cx="9" cy="8" r="4"/><path d="M2 21c0-5 3-7 7-7s7 2 7 7M16 4a4 4 0 0 1 0 8M18 14c3 1 4 3 4 7"/>'),
   reperes: ic('<path d="M5 22V3M5 4h14l-3 4.500 3 4.500H5"/>'), croix: ic('<path d="M5 5l14 14M19 5 5 19"/>'), jouer: ic('<path d="M8 5v14l11-7z"/>'), pause: ic('<path d="M8 5v14M16 5v14"/>'),
-  haut: ic('<path d="m5 15 7-7 7 7"/>'), bas: ic('<path d="m5 9 7 7 7-7"/>')};
+  haut: ic('<path d="m5 15 7-7 7 7"/>'), bas: ic('<path d="m5 9 7 7 7-7"/>'), son: ic('<path d="M4 9v6h4l5 4V5L8 9zM16 9c1.5 2 1.5 4 0 6M18.5 6.5c3 3.5 3 7.5 0 11"/>'), muet: ic('<path d="M4 9v6h4l5 4V5L8 9zM17 9l5 6M22 9l-5 6"/>')};
 const CROIX = '<svg viewBox="0 0 26 34" aria-hidden="true"><path d="M10 0h6v9h9v6h-9v19h-6V15H1V9h9z"/></svg>';
 const medaille = n => { const c = {O:['#f2c12e','#a87400'],A:['#c9d0d8','#6c7682'],B:['#cf8650','#7c4218'],P:['#5b8a1c','#38590c'],M:['#1768ac','#0c3f6b'],R:['#7d2a8a','#4c1356']}[n];
   return `<svg class="medaille" viewBox="0 0 42 42" aria-hidden="true"><path d="M12 1h7l4 13h-8zM30 1h-7l-4 13h8z" fill="#d0141f"/><circle cx="21" cy="26" r="15" fill="${c[1]}"/><circle cx="21" cy="25" r="14" fill="${c[0]}"/><path d="m21 16 2.700 5.800 6.300.800-4.600 4.400 1.200 6.200L21 30.100l-5.600 3.100 1.200-6.200-4.600-4.400 6.300-.8z" fill="${c[1]}"/></svg>`.replace(/(\d)00\b/g, '$1'); };
@@ -29,26 +29,26 @@ const plur = (n, m) => `${n} ${m}${n > 1 ? 's' : ''}`;
 
 // Sauvegarde
 const CLE = 'histoire-fr-2';
-const VIDE = () => ({an: 1, ouvert: 0, lus: {}, pg: {}, vues: {}, libre: false, score: null, quiz: null, taille: 18, anL: 1, ts: 0});
+const VIDE = () => ({an: 1, ouvert: 0, lus: {}, pg: {}, vues: {}, libre: false, score: null, quiz: null, taille: 18, anL: 1, ts: 0, qz: {}, qs: {}, son: true, copie: null});
 let E = VIDE();
 try { Object.assign(E, JSON.parse(localStorage.getItem(CLE) || '{}')); } catch {}
 const sauve = () => { E.ts = Date.now(); try { localStorage.setItem(CLE, JSON.stringify(E)); } catch {} };
 
-let F, L, CH, ROIS, DRAP, CRED, FR, FI, PORT = {}, MOTS, PE, CI, A, G, QZ, par = {}, fic = {}, mom = {}, vue = 'menu', page = null, carteAn, grande, libre = false;
+let F, L, CH, ROIS, DRAP, CRED, FR, FI, PORT = {}, MOTS, PE, CI, A, G, QZ, QA, par = {}, fic = {}, mom = {}, vue = 'menu', page = null, carteAn, grande, libre = false;
 const j = async n => { const r = await fetch('data/' + n + '.json'); if (!r.ok) throw Error(n); return r.json(); };
 const anN = () => libre ? E.anL : E.an, annee = () => A[anN() - 1], DER = () => A.length;
 
 async function demarre() {
   let rec, ims; [F, L, CH, ROIS, DRAP, CRED, FR, FI, rec, ims, PORT, MOTS] = await Promise.all(['figures','lieux','chapitres','dirigeants','drapeaux','credits','frise','fiches','recit-01','images','portraits','mots'].map(j)); Images.charge(ims);
   setTimeout(async () => { for (const u of Images.toutes()) await fetch(u).catch(() => {}); }, 4000); // gardées pour la lecture hors ligne
-  G = rec.gens; A = rec.ans; CI = Object.fromEntries(rec.cites.map(c => [c.id, c])); QZ = rec.quiz; PE = rec.persos;
+  G = rec.gens; A = rec.ans; CI = Object.fromEntries(rec.cites.map(c => [c.id, c])); QZ = rec.quiz; QA = rec.quizans; PE = rec.persos;
   for (const p of [...F, ...G]) par[p.id] = p; for (const f of FI) fic[f.id] = f;
   for (const a of A) for (const s of a.s) mom[s.id] = {...s, an: a.a};
   const courts = {lucius:'Lucius',lucius2:'Petit Lucius',taurus:'Taurus',vitalis:'Vitalis',severus:'Severus',taurina:'Taurina',jesus:'Yeshoua',marie:'Maryam'}; for (const k in courts) par[k].court = courts[k];
   document.documentElement.style.setProperty('--taille', E.taille + 'px');
   Carte.charger(L).catch(() => { $('note').textContent = 'La carte n’a pas pu se charger. Vérifie ta connexion et relance l’appli.'; });
   $('barre').innerHTML = [['annee','L’année','lire'],['carte','Carte','carte'],['gens','Proches','gens'],['carnet','Carnet','reperes']].map(([k, n, i]) => `<button data-v="${k}">${IC[i]}${n}</button>`).join('');
-  $('fermer').innerHTML = $('lieu-x').innerHTML = $('lire-x').innerHTML = IC.croix; $('jouer').innerHTML = IC.jouer;
+  $('fermer').innerHTML = $('lieu-x').innerHTML = $('lire-x').innerHTML = $('jeu-x').innerHTML = IC.croix; Son.regle(E.son); bs(); $('r-fichier').addEventListener('change', e => { const f = e.target.files[0]; e.target.value = ''; if (f) choisitCopie(f); }); $('jouer').innerHTML = IC.jouer;
   addEventListener('click', clics); aller('menu'); setTimeout(precharge, 9000);
 }
 async function precharge() { // garde les tuiles de la carte pour lire sans réseau
@@ -72,7 +72,7 @@ function menu() {
   $('ou').textContent = !E.ouvert ? 'Trois familles, deux mille ans. Tu commences en l’an 1, et personne ne te dira la suite.' : fini ? 'Tu as vécu toutes les années écrites. Il te reste le quiz.' : `Tu en es à l’an ${E.an}. ${plur(annee().s.filter(s => !E.lus[s.id]).length, 'moment')} à vivre cette année.`;
   $('reprendre').textContent = E.ouvert ? 'Reprendre l’histoire' : 'Commencer l’histoire';
   $('m-libre').classList.toggle('ferme', !E.libre); $('m-libre').innerHTML = `<b>Mode libre</b><small>${E.libre ? 'Voyage dans les années que tu veux' : 'Fermé. Vis les dix premières années et réussis le quiz.'}</small>`;
-  $('m-quiz').innerHTML = `<b>Le quiz</b><small>${E.score != null ? `Ton meilleur score : ${E.score} sur ${QZ.length}` : fini ? 'Il est prêt' : 'S’ouvre à la fin de l’an 10'}</small>`; $('m-quiz').classList.toggle('ferme', !fini && !E.libre);
+  $('m-quiz').innerHTML = `<b>Le grand quiz</b><small>${E.score != null ? `Ton meilleur score : ${E.score} sur ${QZ.length}` : fini ? 'Il est prêt' : 'S’ouvre à la fin de l’an 10'}</small>`; $('m-quiz').classList.toggle('ferme', !fini && !E.libre);
   $('liste-chapitres').innerHTML = CH.map(c => `<li class="${c.n === 1 ? 'pret' : ''}"><b>${c.n}</b><span><strong>${esc(c.t)}</strong><small>${esc(c.s)}</small></span><small>${c.n === 1 ? 'Années 1 à 10' : 'À venir'}</small></li>`).join('');
 }
 
@@ -93,7 +93,9 @@ function hub() {
   $('moments').innerHTML = a.s.map(s => `<li><button data-s="${s.id}" class="${lu(s) ? 'lu' : ''}" style="--c:var(--${s.v})"><i>${Images.moment(s, 0, nuit(s))}</i><span><small>${esc(POV[s.v])}</small><strong>${esc(s.t)}</strong><small class="ou">${esc(s.q)}, ${esc(Carte.lieu(s.l)?.n || L.find(l => l.id === s.l).n)}</small></span><b>${lu(s) ? 'Vécu' : E.pg[s.id] && !libre ? 'En cours' : s.m + ' min'}</b></button></li>`).join('');
   const lx = [...new Set([...LIEUX_LIBRES, ...a.s.filter(s => libre || E.lus[s.id] || s.d !== 'tuilerie').map(s => s.d)])].filter(Images.visitable);
   $('lieux').innerHTML = lx.map(k => `<button data-lieu="${k}">${Images.lieu(k, false, true)}<b>${esc(Images.noms[k])}</b></button>`).join('');
-  $('fin-annee').innerHTML = libre ? '' : a.a < DER() ? `<button class="plein large" id="suite-an">${reste ? 'Laisser passer l’année' : `Passer à l’an ${a.a + 1}`}</button><p class="petit">${reste ? `Il te reste ${plur(reste, 'moment')} à vivre. On ne revient pas en arrière.` : 'Tu as tout vécu cette année.'}</p>` : reste ? '' : `<h3>C’est tout ce qui est écrit pour l’instant</h3><p>L’an 11 arrive. En attendant, le quiz ouvre le mode libre.</p><button class="plein large" id="va-quiz">Passer le quiz</button>`;
+  const nq = QA.filter(q => q.a === a.a).length, fq_ = E.qs[a.a], der = a.a === DER(), pasCopie = !reste && (E.copie?.n || 0) < Object.keys(E.lus).length;
+  $('fin-annee').innerHTML = libre ? `<button class="plein large" data-qa="${a.a}">Quiz de l’an ${a.a}</button>` : reste ? der ? '' : `<button class="plein large" id="suite-an">Laisser passer l’année</button><p class="petit">Il te reste ${plur(reste, 'moment')} à vivre. On ne revient pas en arrière.</p>`
+    : `<h3>Le quiz de l’an ${a.a}</h3><p>${fq_ == null ? `${nq} questions sur ce que tu viens de lire.` : `Ton meilleur score : ${fq_} sur ${nq}.`}</p><button class="${fq_ == null ? 'plein' : 'clair'} large" data-qa="${a.a}">${fq_ == null ? 'Commencer le quiz' : 'Refaire le quiz'}</button>${der ? '<h3>C’est tout ce qui est écrit pour l’instant</h3><p>L’an 11 arrive. En attendant, le grand quiz ouvre le mode libre.</p><button class="plein large" id="va-quiz">Passer le grand quiz</button>' : `<button class="${fq_ == null ? 'clair' : 'plein'} large" id="suite-an">Passer à l’an ${a.a + 1}</button>`}${pasCopie ? '<button class="lien" id="an-garde">Garder une copie de ta progression</button>' : ''}`;
   carteAn ||= new Carte.Vue($('mini'), {marge: [34, 30, 78, 30], pin: p => p.length === 1 ? lire(p[0].id) : ouvre(`<h2>${esc(Carte.lieu(p[0].l).n)}</h2><ul class="moments">${p.map(q => $('moments').querySelector(`[data-s="${q.id}"]`).parentNode.outerHTML).join('')}</ul>`)});
   carteAn.t = a.a + .5; carteAn.pins = a.s.map(s => ({id: s.id, l: s.l, im: (Images.moment(s, 0, nuit(s)).match(/src="([^"]+)/) || [])[1], v: s.v, lu: lu(s)})); requestAnimationFrame(() => { carteAn.taille(); if (carteAn.pour !== a.a) { carteAn.pour = a.a; cadre('lyon', 0); } });
 }
@@ -113,6 +115,7 @@ function feuille() {
   if (dec.innerHTML !== im) dec.innerHTML = im; dec.classList.toggle('vide', !im);
   $('points').innerHTML = [...Array(n + 1)].map((_, i) => `<i class="${i <= pg ? 'on' : ''}"></i>`).join('');
   T.innerHTML = fin ? finMoment() : (pg ? '' : `<header><small>${esc(POV[M.v])}</small><h2>${esc(M.t)}</h2><p>${esc(M.q)} de l’an ${M.an}, ${esc(L.find(l => l.id === M.l).n)}</p>${ouEst(M.l)}</header>`) + M.x[pg].map(p => `<p>${riche(p)}</p>`).join('');
+  fin ? Son.stop() : Son.moment(M, nuit(M));
   T.scrollTop = 0; T.classList.remove('entre'); void T.offsetWidth; T.classList.add('entre');
   $('avant').disabled = !pg; const s = prochain(); $('apres').textContent = !fin ? 'Suite' : s ? 'Moment suivant' : 'Retour à l’année';
   if (!libre) { E.pg[M.id] = Math.min(pg, n - 1); if (fin && !E.lus[M.id]) E.lus[M.id] = Date.now(); }
@@ -123,11 +126,11 @@ function finMoment() {
   const li = l => `<ul class="gens">${l.map(([i, t]) => { const p = CI[i] || par[i]; return `<li><button data-p="${i}">${tete(p)}<span><strong>${esc(NOM[i] || p.n)}</strong><small>${esc(t)}</small></span></button></li>`; }).join('')}</ul>`, v = [...M.r.filter(r => !par[r[0]].fam), ...M.n.map(i => [i, CI[i].ro])], f = M.r.filter(r => par[r[0]].fam), mo = alpha(motsDe(M));
   return `<div class="vrai"><strong>Ce qui est vrai</strong>${riche(M.vrai)}</div>${v.length ? `<h3>À retenir</h3><p class="petit">Ils ont vraiment existé.</p>${li(v)}` : ''}${f.length ? `<h3>Dans l’histoire</h3><p class="petit">Personnages inventés. Rien à apprendre, c’est pour suivre.</p>${li(f)}` : ''}${mo.length ? `<h3>Mots de ce moment</h3><p class="petit">Ils sont rangés dans ton lexique, dans le Carnet.</p><div class="mots-moment">${mo.map(i => `<button data-x="${i}">${esc(MOTS[i][0])}</button>`).join('')}</div>` : ''}`;
 }
-function ferme() { $('lecture').hidden = true; M = null; if (vue === 'annee') hub(); }
+function ferme() { Son.stop(); $('lecture').hidden = true; M = null; if (vue === 'annee') hub(); }
 
 // Un lieu à explorer
 function visite(k) {
-  if (!Images.visitable(k)) return; const P = Images.points[k];
+  if (!Images.visitable(k)) return; const P = Images.points[k]; Son.lieu(k, M && nuit(M));
   $('lieu').hidden = false; $('lieu-nom').textContent = Images.noms[k]; const d = $('lieu-dessin'); d.innerHTML = `<div>${Images.lieu(k, false, true)}${P.map(([x, y, t, f]) => `<button data-f="${f}" style="left:${x}%;top:${y}%"><i></i><b>${esc(t)}</b></button>`).join('')}</div>`; $('lieu-liste').innerHTML = [...new Set(P.map(p => p[3]))].map(f => `<button data-f="${f}">${esc(fic[f].t)}</button>`).join('');
   requestAnimationFrame(() => { d.scrollLeft = (d.scrollWidth - d.clientWidth) / 2; });
 }
@@ -188,7 +191,7 @@ function lexique(boite, l, vide) {
 // Carnet
 let th = '', cv = 'mots';
 function carnet() {
-  const lm = motsVus(); document.querySelectorAll('#c-choix button').forEach(b => b.setAttribute('aria-pressed', b.dataset.cv === cv)); $('c-mots').hidden = cv !== 'mots'; $('c-fiches').hidden = cv !== 'fiches'; lq = '';
+  const lm = motsVus(); document.querySelectorAll('#c-choix button').forEach(b => b.setAttribute('aria-pressed', b.dataset.cv === cv)); $('c-mots').hidden = cv !== 'mots'; $('c-fiches').hidden = cv !== 'fiches'; $('c-quiz').hidden = cv !== 'quiz'; if (cv === 'quiz') carnetQuiz(); lq = '';
   lexique($('c-mots'), lm, 'Rien pour l’instant. Les mots difficiles de chaque moment que tu finis viennent se ranger ici tout seuls.');
   const l = FI.filter(f => libre || E.vues[f.id]); $('c-compte').textContent = `${plur(l.length, 'fiche')} sur ${FI.length}. Tu les trouves en lisant et en visitant les lieux.`;
   $('themes').innerHTML = THEMES.map(t => { const n = l.filter(f => f.th === t).length; return n ? `<button data-th="${t}" aria-pressed="${th === t}">${t} ${n}</button>` : ''; }).join('');
@@ -213,7 +216,7 @@ const plat = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase
 const rom = n => ['I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII','XIII','XIV','XV','XVI','XVII','XVIII','XIX','XX','XXI'][n - 1];
 const puce = (at, v, t, on, c) => `<button data-${at}="${v}" aria-pressed="${on}"${c ? ` style="--c:${c}"` : ''}>${t}</button>`;
 function pages() {
-  $('p-titre').textContent = {frise:'La grande frise',figures:'Personnages historiques',rois:'Qui a dirigé la France',drapeaux:'Les drapeaux',lexique:'Le lexique',quiz:'Le quiz',reglages:'Réglages'}[mp]; const P = $('p-corps');
+  $('p-titre').textContent = {frise:'La grande frise',figures:'Personnages historiques',rois:'Qui a dirigé la France',drapeaux:'Les drapeaux',lexique:'Le lexique',quiz:'Le grand quiz',reglages:'Réglages'}[mp]; const P = $('p-corps');
   $('p-alerte').hidden = !['frise','figures','rois','drapeaux'].includes(mp);
   if (mp === 'frise') {
     const l = [...FR.map(e => ({a: e.a, k: 'e', t: e.t})), ...ROIS.filter(r => r.a > 0 || r.n === 'Auguste').map(r => ({a: Math.max(1, r.a), k: 'r', t: r.n, s: r.g, id: r.id})), ...F.filter(f => f.b > 0).map(f => ({a: Math.floor(f.b), k: 'n', t: f.n, id: f.id, niv: f.niv, ba: f.ba}))].filter(x => types.has(x.k)).sort((a, b) => a.a - b.a);
@@ -224,10 +227,75 @@ function pages() {
   if (mp === 'drapeaux') P.innerHTML = DRAP.map(d => `<div class="drap">${d.f ? `<button data-img="drapeaux/${d.f}" aria-label="Agrandir"><img src="drapeaux/${d.f}" alt="${esc(d.n)}"></button>` : '<div class="sans">Aucun connu</div>'}<div><h3>${esc(d.n)}</h3><b>${esc(d.q)}</b> <span class="fiable">${esc(d.v)}</span><p>${esc(d.t)}</p></div>${d.i ? `<figure><button data-img="drapeaux/${d.i}" aria-label="Agrandir"><img src="drapeaux/${d.i}" alt="${esc(d.l)}"></button><figcaption>${esc(d.l)}</figcaption></figure>` : ''}</div>`).join('') + `<h3>D’où viennent les images</h3><ul class="credits">${CRED.map(c => `<li>${esc(c)}</li>`).join('')}</ul>`;
   if (mp === 'lexique') { lq = ''; lexique(P, motsTous(), ''); }
   if (mp === 'quiz') quiz();
-  if (mp === 'reglages') P.innerHTML = `<div class="regl"><button id="r-taille"><b>Taille du texte</b> : ${E.taille}. Touche pour changer.</button>${E.libre ? '' : '<button id="r-libre"><b>Ouvrir le mode libre tout de suite</b><br>Sans passer le quiz. Ça raconte la suite.</button>'}<button id="r-zero"><b>Recommencer depuis l’an 1</b><br>Efface tout ce que tu as vécu.</button></div><h3>D’où viennent les informations</h3><p>Les trois familles sont inventées. Le reste s’appuie surtout sur Suétone, Tacite, Dion Cassius, Flavius Josèphe, Strabon, César, Pline, les Évangiles et l’archéologie. À la fin de chaque moment, « Ce qui est vrai » sépare l’attesté, la légende et l’inventé. Une erreur de détail reste possible.</p><p>Les images des lieux et des scènes sont imaginées, pas des documents d’époque.</p><p>Carte : relief Terrain Tiles (Mapzen, AWS), côtes et fleuves Natural Earth, frontières historical-basemaps (A. Ourednik, GPL-3). Les forêts et les champs sont imaginés, et les limites des provinces sont approximatives.</p>`;
+  if (mp === 'reglages') P.innerHTML = `<h3>Ta progression</h3><p>${E.copie ? `Dernière copie : le ${new Date(E.copie.le).toLocaleDateString('fr-FR', {day: 'numeric', month: 'long'})}.` : 'Elle n’existe que dans ce téléphone. Garde une copie dans Fichiers, ou envoie-la-toi.'}</p><div class="regl"><button id="r-garde"><b>Garder une copie</b><br>Crée un petit fichier avec tout ce que tu as vécu.</button><button id="r-remettre"><b>Remettre une copie</b><br>Après un changement de téléphone, par exemple.</button></div><h3>Lecture</h3><div class="regl"><button id="r-son"><b>Sons d’ambiance</b> : ${E.son ? 'oui' : 'non'}. Touche pour changer.</button><button id="r-taille"><b>Taille du texte</b> : ${E.taille}. Touche pour changer.</button>${E.libre ? '' : '<button id="r-libre"><b>Ouvrir le mode libre tout de suite</b><br>Sans passer le quiz. Ça raconte la suite.</button>'}<button id="r-zero"><b>Recommencer depuis l’an 1</b><br>Efface tout ce que tu as vécu.</button></div><h3>D’où viennent les informations</h3><p>Les trois familles sont inventées. Le reste s’appuie surtout sur Suétone, Tacite, Dion Cassius, Flavius Josèphe, Strabon, César, Pline, les Évangiles et l’archéologie. À la fin de chaque moment, « Ce qui est vrai » sépare l’attesté, la légende et l’inventé. Une erreur de détail reste possible.</p><p>Les images des lieux et des scènes sont imaginées, pas des documents d’époque.</p><p>Carte : relief Terrain Tiles (Mapzen, AWS), côtes et fleuves Natural Earth, frontières historical-basemaps (A. Ourednik, GPL-3). Les forêts et les champs sont imaginés, et les limites des provinces sont approximatives.</p>`;
 }
 function resultats() { const q = plat(fq.trim()), l = F.filter(p => (!q || plat(p.n).includes(q)) && (!fn || p.niv === fn) && (!fz || String(p.fr) === fz) && (q || !fs_ || p.ch === fs_)).sort((a, b) => a.ch - b.ch || 'OAB'.indexOf(a.niv) - 'OAB'.indexOf(b.niv) || a.b - b.b);
   $('res').innerHTML = `<p class="petit">${plur(l.length, 'figure')}</p><ul class="gens">${l.map(p => `<li><button data-pm="${p.id}">${visage(p) || medaille(p.niv)}<span><strong>${esc(p.n)}</strong><small>${deA(p)}. ${esc(p.role)}</small></span></button></li>`).join('')}</ul>` + (l.length ? '' : '<p>Aucun nom avec ces filtres.</p>'); }
+
+// Le quiz de chaque année, et les questions qui reviennent quelques jours plus tard
+const JOUR = 864e5, DELAIS = [0, 1, 3, 8, 21, 60], brasse = l => { l = [...l]; for (let i = l.length - 1; i > 0; i--) { const k = Math.floor(Math.random() * (i + 1)); [l[i], l[k]] = [l[k], l[i]]; } return l; };
+const anVecu = a => libre || A[a - 1].s.every(s => E.lus[s.id]);
+const aRevoir = () => QA.filter(q => E.qz[q.i] && E.qz[q.i][1] <= Date.now());
+let J = null;
+function lanceQuiz(liste, titre, an) { if (!liste.length) return; if ($('fiche').open) $('fiche').close(); Son.stop(); J = {file: [...liste], n: liste.length, titre, an, bon: 0, rate: [], fait: new Set(), k: 0}; $('jeu').hidden = false; question(); }
+function fermeJeu() { $('jeu').hidden = true; J = null; if (vue === 'annee') hub(); if (vue === 'carnet') carnet(); }
+function question() {
+  const q = J.file[J.k]; if (!q) return finJeu(); J.q = q; J.dit = null; J.ordre = [];
+  J.ch = q.t === 'V' ? [['Vrai', q.v], ['Faux', !q.v]] : brasse(q.r.map((r, i) => [r, i === 0, i]));
+  if (q.t === 'O' && J.ch.every((c, i) => c[2] === i)) J.ch.reverse();
+  dessineJeu(); $('jeu-corps').scrollTop = 0;
+}
+function dessineJeu() {
+  const q = J.q, rep = J.dit !== null, encore = J.fait.has(q.i) && !rep;
+  $('jeu-titre').textContent = J.titre; $('jeu-points').innerHTML = [...Array(J.n)].map((_, i) => `<i class="${i < J.fait.size ? 'on' : ''}"></i>`).join('');
+  const bouton = (c, k) => { const p = J.ordre.indexOf(k), cl = q.t === 'O' ? rep ? c[2] === p ? 'bon' : 'faux' : p >= 0 ? 'pris' : '' : rep ? c[1] ? 'bon' : J.dit === k ? 'faux' : 'reste' : ''; return `<button data-jr="${k}" class="${cl}" ${rep ? 'disabled' : ''}>${q.t === 'O' ? `<b>${rep ? c[2] + 1 : p >= 0 ? p + 1 : ''}</b>` : ''}<span>${esc(c[0])}</span></button>`; };
+  const juste = rep && J.juste, sol = rep && q.t === 'O' ? [...J.ch.keys()].sort((a, b) => J.ch[a][2] - J.ch[b][2]) : [...J.ch.keys()];
+  $('jeu-corps').innerHTML = `${encore ? '<p class="petit">On la refait, pour la retenir.</p>' : q.t === 'V' ? '<p class="petit">Vrai ou faux ?</p>' : q.t === 'O' ? '<p class="petit">Touche-les dans l’ordre, du premier au dernier.</p>' : ''}${q.p ? `<img class="jeu-image" src="${esc(PORT[q.p].f)}" alt="Portrait à reconnaître">` : ''}<h2>${esc(q.q).replace(/\S+-(?:t-)?(?:il|elle|on|ils|elles|ce)(?=\s|$)/g, '<span class="uni">$&</span>')}</h2><div class="jeu-choix ${q.t === 'V' ? 'vf' : ''}">${sol.map(k => bouton(J.ch[k], k)).join('')}</div>${rep ? `<div class="jeu-dit ${juste ? 'oui' : 'non'}" role="status"><strong>${juste ? 'Oui.' : 'Non.'}</strong> ${esc(q.e)}</div>` : ''}`;
+  $('jeu-suite').hidden = !rep; if (rep) { $('jeu-suite').textContent = J.k + 1 < J.file.length ? 'Suite' : 'Voir le résultat'; $('jeu-corps').querySelector('.jeu-dit').scrollIntoView({block: 'nearest'}); $('jeu-suite').focus({preventScroll: true}); }
+}
+function reponds(k) {
+  if (!J || J.dit !== null) return; const q = J.q;
+  if (q.t === 'O') { const p = J.ordre.indexOf(k); if (p >= 0) J.ordre.splice(p); else J.ordre.push(k); if (J.ordre.length < 4) return dessineJeu(); J.juste = J.ordre.every((c, i) => J.ch[c][2] === i); }
+  else J.juste = J.ch[k][1];
+  J.dit = k;
+  if (!J.fait.has(q.i)) { // seul le premier essai compte
+    J.fait.add(q.i); const b = E.qz[q.i]?.[0]; const n = J.juste ? Math.min(5, b == null ? 2 : b + 1) : 1; E.qz[q.i] = [n, Date.now() + DELAIS[n] * JOUR]; if (J.juste) J.bon++; else J.rate.push(q);
+    if (J.an && J.fait.size === J.n) E.qs[J.an] = Math.max(E.qs[J.an] || 0, J.bon); sauve();
+  }
+  if (!J.juste) J.file.push(q); dessineJeu();
+}
+function finJeu() {
+  const p = J.bon / J.n; J.q = null; $('jeu-points').innerHTML = [...Array(J.n)].map(() => '<i class="on"></i>').join('');
+  $('jeu-corps').innerHTML = `<p class="jeu-score">${J.bon}<small> sur ${J.n}</small></p><h2>${p === 1 ? 'Tout juste.' : p >= .7 ? 'Tu as bien suivi.' : p >= .4 ? 'La moitié est rentrée.' : 'C’est normal, ça vient en répétant.'}</h2>${J.rate.length ? `<p>${J.rate.length > 1 ? `Ces ${J.rate.length} questions reviendront` : 'Cette question reviendra'} demain dans ton Carnet, à « Réviser ».</p><ul class="gens simple">${J.rate.map(q => `<li><button data-s="${q.m}"><span><strong>${esc(q.p ? `Reconnaître ${q.r[0]}` : q.q)}</strong><small>Relire « ${esc(mom[q.m].t)} »</small></span></button></li>`).join('')}</ul>` : '<p>Quelques questions reviendront dans ton Carnet dans les prochains jours, pour ne pas les oublier.</p>'}`;
+  $('jeu-suite').hidden = false; $('jeu-suite').textContent = 'Terminer'; $('jeu-corps').scrollTop = 0;
+}
+function carnetQuiz() {
+  const r = aRevoir(), l = A.filter(a => anVecu(a.a));
+  $('c-quiz').innerHTML = `<h3>Réviser</h3>${r.length ? `<p>${plur(r.length, 'question')} à revoir aujourd’hui.</p><button class="plein large" id="q-revoir">Réviser maintenant</button>` : `<p>${Object.keys(E.qz).length ? 'Rien à revoir aujourd’hui. Les questions reviennent toutes seules, de plus en plus espacées.' : 'Quand tu auras fait un quiz, ses questions reviendront ici quelques jours plus tard. C’est comme ça qu’on retient.'}</p>`}<h3>Les quiz des années</h3>${l.length ? `<ul class="gens simple">${l.map(a => { const n = QA.filter(q => q.a === a.a).length; return `<li><button data-qa="${a.a}"><span><strong>An ${a.a}</strong><small>${E.qs[a.a] != null ? `Meilleur score : ${E.qs[a.a]} sur ${n}` : `${n} questions, pas encore fait`}</small></span></button></li>`; }).join('')}</ul>` : '<p>Le quiz d’une année s’ouvre quand tu as vécu tous ses moments.</p>'}`;
+}
+const quizAn = a => lanceQuiz(QA.filter(q => q.a === a), `Quiz de l’an ${a}`, a);
+
+// Garder sa progression dans un fichier, et la remettre
+async function garde() {
+  const f = new File([JSON.stringify({appli: 'histoire-de-france', v: 1, le: Date.now(), E})], `histoire-de-france-an-${E.an}.txt`, {type: 'text/plain'});
+  try { if (navigator.canShare?.({files: [f]})) await navigator.share({files: [f]}); else { const a = document.createElement('a'); a.href = URL.createObjectURL(f); a.download = f.name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 9000); } }
+  catch (e) { if (e.name !== 'AbortError') ouvre('<h2>Ça n’a pas marché</h2><p>Ta progression n’a pas bougé. Réessaie dans un instant.</p>'); return; }
+  E.copie = {le: Date.now(), n: Object.keys(E.lus).length}; sauve(); if (vue === 'page') pages(); if (vue === 'annee') hub();
+}
+function lisCopie(t) { // ne garde que ce qu'on connaît, avec le bon type
+  const d = JSON.parse(t), e = d.E; if (d.appli !== 'histoire-de-france' || !e || typeof e !== 'object') throw 0; const n = VIDE(), obj = (o, ok, val) => Object.fromEntries(Object.entries(o && typeof o === 'object' ? o : {}).filter(([k, v]) => ok(k) && val(v))), num = Number.isFinite;
+  n.an = Math.min(DER(), Math.max(1, Math.floor(+e.an) || 1)); n.ouvert = Math.min(n.an, Math.floor(+e.ouvert) || 0); n.anL = Math.min(DER(), Math.max(1, Math.floor(+e.anL) || 1)); n.libre = e.libre === true; n.son = e.son !== false; n.score = num(e.score) ? e.score : null; if ([16, 18, 20, 22].includes(e.taille)) n.taille = e.taille;
+  n.lus = obj(e.lus, k => mom[k], num); n.pg = obj(e.pg, k => mom[k], v => num(v) && v >= 0); n.vues = obj(e.vues, k => fic[k], v => v === 1); n.mots = obj(e.mots, k => MOTS[k], v => v === 1); const ids = new Set(QA.map(q => q.i)); n.qz = obj(e.qz, k => ids.has(k), v => Array.isArray(v) && v.length === 2 && v.every(num) && DELAIS[v[0]] != null); n.qs = obj(e.qs, k => A[k - 1], num); n.quiz = e.quiz && typeof e.quiz === 'object' ? obj(e.quiz, k => QZ[k], v => [0, 1, 2, 3].includes(v)) : null; return {E: n, le: num(d.le) ? d.le : 0};
+}
+let copie = null;
+async function choisitCopie(f) {
+  try { copie = lisCopie(await f.text()); } catch { copie = null; return ouvre('<h2>Ce n’est pas une sauvegarde</h2><p>Choisis le fichier dont le nom commence par « histoire-de-france-an ». Ta progression n’a pas bougé.</p>'); }
+  const m = Object.keys(copie.E.lus).length, ici = Object.keys(E.lus).length;
+  ouvre(`<h2>Remettre cette sauvegarde ?</h2><p>Elle date du ${new Date(copie.le).toLocaleDateString('fr-FR', {day: 'numeric', month: 'long', year: 'numeric'})}. Tu en étais à l’an ${copie.E.an}, avec ${plur(m, 'moment')} ${m > 1 ? 'vécus' : 'vécu'}.</p><p>Elle remplace ce qu’il y a ici : an ${E.an}, ${plur(ici, 'moment')} ${ici > 1 ? 'vécus' : 'vécu'}.</p><button class="plein large" id="r-remet">Oui, la remettre</button>`);
+}
+function remet() { if (!copie) return; E = copie.E; copie = null; E.copie = {le: Date.now(), n: Object.keys(E.lus).length}; libre = false; document.documentElement.style.setProperty('--taille', E.taille + 'px'); Son.regle(E.son); bs(); sauve(); if (carteAn) carteAn.pour = 0; $('fiche').close(); aller('menu'); }
+const bs = () => { $('son').innerHTML = E.son ? IC.son : IC.muet; $('son').setAttribute('aria-label', E.son ? 'Couper le son' : 'Mettre le son'); };
+
 const mele = (q, n) => q.r.map((r, i) => ({r, ok: !i, k: ((n + 3) * (i + 7) * 37) % 101})).sort((a, b) => a.k - b.k);
 function quiz() {
   const q = E.quiz ||= {}, n = Object.keys(q).length, bon = Object.entries(q).filter(([i, r]) => mele(QZ[i], +i)[r].ok).length, min = 8;
@@ -238,17 +306,19 @@ function fiche(id) { if (CI[id] && !(par[id] && (vue === 'page' || vue === 'menu
 const confirme = (b, t, f) => { if (b.dataset.sur) return f(); b.dataset.sur = 1; b.innerHTML = `<b>${t}</b>`; };
 
 function clics(e) {
-  const b = e.target.closest('button,[role=button]'); if (!b) { if (e.target === $('fiche')) $('fiche').close(); if (e.target.closest('#decor') && Images.visitable(M.d)) visite(M.d); return; } const d = b.dataset, i = b.id;
+  const b = e.target.closest('button,[role=button]'); if (b && b.dataset.jr) return reponds(+b.dataset.jr); if (b && b.dataset.s && !$('jeu').hidden) { $('jeu').hidden = true; J = null; } if (!b) { if (e.target === $('fiche')) $('fiche').close(); if (e.target.closest('#decor') && Images.visitable(M.d)) visite(M.d); return; } const d = b.dataset, i = b.id;
   if (d.v) return aller(d.v); if (d.img) return ouvre(`<img class="grand" src="${d.img}" alt="">`); if (d.s) return lire(d.s); if (d.g) { reels = d.g === 'reels'; return gens(); } if (d.x) return ficheMot(d.x); if (d.f) return ficheVie(d.f); if (d.p) return fiche(d.p); if (d.pm) return ficheMenu(par[d.pm]); if (d.lieu) return visite(d.lieu);
-  if (d.z) return cadre(d.z); if (d.th) { th = th === d.th ? '' : d.th; return carnet(); } if (d.cv) { cv = d.cv; return carnet(); }
+  if (d.z) return cadre(d.z); if (d.th) { th = th === d.th ? '' : d.th; return carnet(); } if (d.cv) { cv = d.cv; return carnet(); } if (d.qa) return quizAn(+d.qa);
   if (d.mp) { if (b.classList.contains('ferme')) return ouvre('<h2>Pas encore</h2><p>Le quiz s’ouvre quand tu as vécu tous les moments de l’an 10.</p>'); mp = d.mp; return aller('page'); }
   if (d.ty) { types.has(d.ty) ? types.delete(d.ty) : types.add(d.ty); return pages(); } if (d.sa) return $('si-' + d.sa).scrollIntoView({block: 'start'});
   if (d.fn) { fn = fn === d.fn ? '' : d.fn; return pages(); } if (d.fz) { fz = fz === d.fz ? '' : d.fz; return pages(); } if (d.fs) { fs_ = +d.fs; return pages(); }
   if (d.o) { E.quiz[b.closest('.q').dataset.q] = +d.o; const y = $('v-page').scrollTop; quiz(); $('v-page').scrollTop = y; return; }
-  ({fermer: () => $('fiche').close(), 'lieu-x': () => { $('lieu').hidden = true; }, 'lire-x': ferme,
-    reprendre: () => { libre = false; const n = !E.ouvert; if (n) { E.ouvert = 1; sauve(); } aller('annee'); if (n) passage(1); },
+  ({fermer: () => $('fiche').close(), 'lieu-x': () => { $('lieu').hidden = true; M && pg < M.x.length ? Son.moment(M, nuit(M)) : Son.stop(); }, 'lire-x': ferme,
+    reprendre: () => { libre = false; const n = !E.ouvert; if (n) { E.ouvert = 1; sauve(); navigator.storage?.persist?.().catch(() => {}); } aller('annee'); if (n) passage(1); },
     'm-libre': () => { if (!E.libre) return ouvre('<h2>Le mode libre est fermé</h2><p>Dans ce mode, tu te promènes d’une année à l’autre comme tu veux. Il s’ouvre quand tu as vécu l’histoire et réussi le quiz, pour que rien ne te soit raconté d’avance.</p>'); libre = true; aller('annee'); },
     entrer: () => { $('passage').hidden = true; }, sortir: () => aller('menu'), 'p-sortir': () => aller('menu'),
+    'jeu-x': fermeJeu, 'jeu-suite': () => { if (!J.q) return fermeJeu(); J.k++; question(); }, 'q-revoir': () => lanceQuiz(brasse(aRevoir()).slice(0, 12), 'Réviser'),
+    son: () => { E.son = !E.son; Son.regle(E.son); bs(); sauve(); }, 'r-son': () => { E.son = !E.son; Son.regle(E.son); bs(); sauve(); pages(); }, 'r-garde': garde, 'an-garde': garde, 'r-remettre': () => $('r-fichier').click(), 'r-remet': remet,
     'suite-an': () => annee().s.every(s => E.lus[s.id]) ? suivante() : confirme(b, 'Tu es sûr ? Touche encore.', suivante),
     'va-quiz': () => { mp = 'quiz'; aller('page'); }, 'q-zero': () => { E.quiz = null; pages(); $('v-page').scrollTop = 0; }, 'q-libre': () => { libre = true; aller('annee'); },
     avant: () => { if (pg) { pg--; feuille(); } }, apres: () => { if (pg < M.x.length) { pg++; return feuille(); } const s = prochain(); s ? lire(s.id) : ferme(); }, voir: () => visite(M.d),
