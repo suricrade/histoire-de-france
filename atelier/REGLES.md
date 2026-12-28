@@ -33,3 +33,7 @@
 - Un dialogue doit sonner vrai : on répond à ce qu'on vous dit. Pas de devinette, pas de bon mot gratuit, pas de blague qui revient (comme le nez sur la pièce).
 - Un objet inconnu se décrit avant de servir : ce que c'est, sa taille, où est le dessin.
 - Le désir et la séduction font partie de la vie, entre adultes, dits clairement et sans scène pornographique. Le corps de chacun est décrit une fois dans l'histoire et en détail dans `corps-01.txt` (pour un enfant : taille et santé seulement).
+
+## Le sale de l'histoire
+- Torture, exécutions, massacres : dits franchement, avec le nom, la méthode et ce que ça fait à un corps, quand c'est attesté. Un supplice douteux ou inventé plus tard est signalé dans « Ce qui est vrai ».
+- Mineurs : les faits sont dits (mariages de filles à douze ans, enfants esclaves abusés, puissants accusés), du côté de la victime, avec l'âge et les conséquences, et nommés pour ce que c'est. Jamais de scène sexuelle, de désir ni de description du corps d'un mineur.
