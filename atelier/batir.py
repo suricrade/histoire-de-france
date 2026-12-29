@@ -66,6 +66,12 @@ S=[s for a in AN for s in a['s']]
 for bloc in re.split(r'^@',brut,flags=re.M)[1:]:
     b=bloc.split('\n=')[0];corps=b.split('\n',1)[1];corps=re.split(r'^V:',corps,flags=re.M)[0]
     S[k]['x']=[p.strip().split('\n') for p in re.split(r'\n\s*\n',corps) if p.strip()];k+=1
+# la version courte (courts.txt) : même balises, mêmes pages
+KO={}
+for bloc in re.split(r'^@',open('courts.txt').read(),flags=re.M)[1:]:
+    i,c=bloc.split('\n',1);KO[i]=[p.strip().split('\n') for p in re.split(r'\n\s*\n',c) if p.strip()]
+assert set(KO)=={s['id'] for a in AN if a['a']>1 for s in a['s']},'versions courtes : il en manque ou il y en a en trop'
+for i,c in KO.items(): n=len(' '.join(p for g in c for p in g).split());assert 130<=n<=260,(i,n)
 mots=0
 # vraies personnes : chaque fois qu'on les nomme, le nom devient {id:nom} et prend la couleur or, argent ou bronze
 CI=[];formes={'Auguste':'auguste','Livie':'livie','Tibère':'tibere','Varus':'varus','Yeshoua':'jesus','Jésus':'jesus','Maryam':'marie','Germanicus':'germanicus','Wang Mang':'wangmang','Arminius':'arminius','Archélaos':'archelaus','Ovide':'ovide','Licinus':'licinus'};ici={'3e':{'Antipas':'antipas'},'10b':{'Agrippine':'agrippine1'},'9a':{'Agrippine':'agrippine1'}}
@@ -91,6 +97,7 @@ dejanom=set()
 for s in S:
     s['x']=[[nomme(p,s['id']) for p in pg] for pg in s['x']];s['vrai']=nomme(s['vrai'],s['id'])
     s['x']=[[famille(p) for p in pg] for pg in s['x']];s['vrai']=famille(s['vrai'])
+    if s['id'] in KO: s['k']=[[famille(nomme(p,s['id'])) for p in pg] for pg in KO[s['id']]]
     c=[i for i in dict.fromkeys(re.findall(r'\{(\w+):',' '.join(p for pg in s['x'] for p in pg))) if i not in gids]
     s['c']=c;s['n']=[i for i in c if i in cids and i not in dejanom];dejanom|=set(c)
     s['c']+=[i for i in dict.fromkeys(re.findall(r'\{(\w+):',s['vrai'])) if i not in gids and i not in c]
@@ -115,6 +122,13 @@ for s in S:
     for i in re.findall(r'\[(\w+):',t): assert i in fids,i
     assert s['vrai'] and s['r'],s['id']
     s['lx']=sorted({forme.get(f,forme.get(f[0].lower()+f[1:])) for _,f in RM.findall(re.sub(r'\[\w+:([^\]]*)\]',r'\1',t+' '+s['vrai'])) if f});utiles|=set(s['lx'])
+    if 'k' in s:
+        k=' '.join(p for pg in s['k'] for p in pg);s['mk']=max(1,round(len(k.split())/200*1.0+.4))
+        for i in re.findall(r'\{(\w+):',k): assert i in figs or i in gids or i in cids,i
+        for i in re.findall(r'\[(\w+):',k): assert i in fids and '['+i+':' in t,('fiche absente du récit entier',s['id'],i)
+        s['nk']=[i for i in s['n'] if '{'+i+':' in k]
+        s['lk']=sorted({forme.get(f,forme.get(f[0].lower()+f[1:])) for _,f in RM.findall(re.sub(r'\[\w+:([^\]]*)\]',r'\1',k+' '+s['vrai'])) if f})
+        dk=set();s['k']=[[explique(p,dk) for p in pg] for pg in s['k']]
     deja=set();s['x']=[[explique(p,deja) for p in pg] for pg in s['x']];s['vrai']=explique(s['vrai'],deja)
 # les fiches de vie quotidienne aussi, sauf le mot dont elles parlent
 for f in fi: f['x']=explique(f['x'],set(),(f['t'],))
@@ -159,6 +173,8 @@ for l in open('quiz-ans.txt'):
     elif t=='P': _,_,q['p'],*q['r'],q['e']=c;q['q']='Qui est-ce ?';assert len(q['r'])==4 and os.path.exists('../portraits/%s.webp'%q['p']),l
     elif t=='V': _,_,q['q'],v,q['e']=c;assert v in('vrai','faux'),l;q['v']=v=='vrai'
     elif t=='O': _,_,q['q'],o,q['e']=c;q['r']=o.split(';');assert len(q['r'])==4,l
+    elif t=='I': _,_,q['q'],o,*q['r'],q['e']=c;q['ind']=o.split(';');assert len(q['ind'])==4 and len(q['r'])==4 and not any(q['r'][0] in x for x in q['ind']),l
+    elif t=='C': _,_,q['q'],o,x,q['e']=c;q['r']=o.split(';')+[x];assert len(set(q['r']))==6,l
     else: raise Exception(l)
     QA.append(q)
 assert set(num)==set(a['a'] for a in AN) and min(num.values())>=10,num

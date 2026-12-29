@@ -198,3 +198,5 @@ dialog::backdrop{background:#000a}#fermer{position:sticky;top:12px;float:right;m
 .parente{display:flex;gap:14px;align-items:center;border-top:1px solid var(--ligne)}.parente b{flex:none}.parente:has(+p){border-bottom:1px solid var(--ligne);margin-bottom:14px}
 #fiche:focus{outline:none}
 .loin{display:block;width:100%;text-align:left;border-top:1px solid var(--ligne);margin-top:18px;padding:14px 0;text-decoration:underline;text-underline-offset:3px}
+.longueur{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:14px 0}.longueur[hidden]{display:none}.longueur button{display:grid;gap:2px;min-height:58px;padding:8px 10px;border:2px solid var(--ligne);border-radius:4px;color:var(--gris);text-align:center}.longueur [aria-pressed=true]{border-color:var(--rouge);color:var(--ink)}.longueur small{font-size:15px}
+.indices{margin:0 0 20px;padding:0;list-style:none;display:grid;gap:8px;font-size:19px;line-height:1.35}.indices li{padding:12px 14px;border-radius:4px;background:var(--fond2)}.buzz{display:grid;gap:10px}#page .vrai+.clair{margin:14px 0 4px;font-family:var(--ui)}

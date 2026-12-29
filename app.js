@@ -29,7 +29,7 @@ const plur = (n, m) => `${n} ${m}${n > 1 ? 's' : ''}`;
 
 // Sauvegarde
 const CLE = 'histoire-fr-2';
-const VIDE = () => ({an: 1, ouvert: 0, lus: {}, pg: {}, vues: {}, libre: false, score: null, quiz: null, taille: 18, anL: 1, ts: 0, qz: {}, qs: {}, son: true, copie: null});
+const VIDE = () => ({an: 1, ouvert: 0, lus: {}, pg: {}, vues: {}, libre: false, score: null, quiz: null, taille: 18, anL: 1, ts: 0, qz: {}, qs: {}, son: true, copie: null, entier: false});
 let E = VIDE();
 try { Object.assign(E, JSON.parse(localStorage.getItem(CLE) || '{}')); } catch {}
 const sauve = () => { E.ts = Date.now(); try { localStorage.setItem(CLE, JSON.stringify(E)); } catch {} };
@@ -90,7 +90,9 @@ function suivante() { E.an++; E.ouvert = E.an; sauve(); aller('annee'); passage(
 function hub() {
   const a = annee(), lu = s => libre ? false : !!E.lus[s.id], reste = a.s.filter(s => !E.lus[s.id]).length;
   $('an-hub').textContent = 'An ' + a.a; $('intro').innerHTML = riche(a.x); $('temps-libre').hidden = !libre; if (libre) { $('an-moins').disabled = a.a === 1; $('an-plus').disabled = a.a === DER(); }
-  $('moments').innerHTML = a.s.map(s => `<li><button data-s="${s.id}" class="${lu(s) ? 'lu' : ''}" style="--c:var(--${s.v})"><i>${Images.moment(s, 0, nuit(s))}</i><span><small>${esc(POV[s.v])}</small><strong>${esc(s.t)}</strong><small class="ou">${esc(s.q)}, ${esc(Carte.lieu(s.l)?.n || L.find(l => l.id === s.l).n)}</small></span><b>${lu(s) ? 'Vécu' : E.pg[s.id] && !libre ? 'En cours' : s.m + ' min'}</b></button></li>`).join('');
+  $('moments').innerHTML = a.s.map(s => `<li><button data-s="${s.id}" class="${lu(s) ? 'lu' : ''}" style="--c:var(--${s.v})"><i>${Images.moment(s, 0, nuit(s))}</i><span><small>${esc(POV[s.v])}</small><strong>${esc(s.t)}</strong><small class="ou">${esc(s.q)}, ${esc(Carte.lieu(s.l)?.n || L.find(l => l.id === s.l).n)}</small></span><b>${lu(s) ? 'Vécu' : E.pg[s.id] && !libre ? 'En cours' : (s.k && !E.entier ? s.mk : s.m) + ' min'}</b></button></li>`).join('');
+  const tot = c => { const n = a.s.reduce((t, s) => t + (c && s.k ? s.mk : s.m), 0); return n < 60 ? n + ' min' : `${Math.floor(n / 60)} h ${String(n % 60).padStart(2, '0')}`; };
+  $('longueur').hidden = !a.s.some(s => s.k); $('longueur').innerHTML = [[0, 'Version courte', 1], [1, 'Scènes entières', 0]].map(([v, t, c]) => `<button data-long="${v}" aria-pressed="${!!v === E.entier}"><b>${t}</b><small>${tot(c)}</small></button>`).join('');
   const lx = [...new Set([...LIEUX_LIBRES, ...a.s.filter(s => libre || E.lus[s.id] || s.d !== 'tuilerie').map(s => s.d)])].filter(Images.visitable);
   $('lieux').innerHTML = lx.map(k => `<button data-lieu="${k}">${Images.lieu(k, false, true)}<b>${esc(Images.noms[k])}</b></button>`).join('');
   const nq = QA.filter(q => q.a === a.a).length, fq_ = E.qs[a.a], der = a.a === DER(), pasCopie = !reste && (E.copie?.n || 0) < Object.keys(E.lus).length;
@@ -104,10 +106,12 @@ const nuit = s => /soir|nuit/i.test(s.q);
 
 // Lecture page par page
 let M = null, pg = 0, ret = 'annee';
+// Deux longueurs : la version courte (s.k), ou la scène entière (s.x). Les deux racontent la même chose.
+const version = (id, entier) => { const s = mom[id]; return entier || !s.k ? s : {...s, x: s.k, n: s.nk, lx: s.lk, bref: true}; };
 const riche = s => esc(s).replace(/\{(\w+):([^}]*)\}/g, (_, i, t) => `<span role="button" tabindex="0" class="nom ${(CI[i] || par[i]).niv || 'fam f' + par[i].fam}" data-p="${i}">${t}</span>`).replace(/\[(\w+):([^\]]*)\]/g, (_, i, t) => `<span role="button" tabindex="0" class="mot" data-f="${i}">${t}</span>`).replace(/¤(\d+):([^¤]*)¤/g, (_, i, t) => `<span role="button" tabindex="0" class="lex" data-x="${i}">${t}</span>`).replace(/\*([^*]+)\*/g, '<i>$1</i>');
 const ouEst = i => { const l = L.find(l => l.id === i); return l.auj === l.n ? '' : `<p>${/inventé/.test(l.auj) ? 'Lieu inventé : ' + esc(l.auj.replace(/ \(.*/, '')) : 'Aujourd’hui : ' + esc(l.auj)}</p>`; };
-function lire(id) {
-  M = mom[id]; pg = libre || E.lus[id] ? 0 : E.pg[id] || 0; if ($('fiche').open) $('fiche').close(); $('lecture').hidden = false;
+function lire(id, entier = E.entier) {
+  M = version(id, entier); pg = libre || E.lus[id] ? 0 : Math.min(E.pg[id] || 0, M.x.length - 1); if ($('fiche').open) $('fiche').close(); $('lecture').hidden = false;
   $('decor').innerHTML = ''; $('voir').hidden = !Images.visitable(M.d); $('lecture').style.setProperty('--c', `var(--${M.v})`); feuille();
 }
 function feuille() {
@@ -124,7 +128,7 @@ function feuille() {
 const prochain = () => { const l = annee().s, i = l.findIndex(s => s.id === M.id); return libre ? l[i + 1] : [...l.slice(i + 1), ...l.slice(0, i)].find(s => !E.lus[s.id]); };
 function finMoment() {
   const li = l => `<ul class="gens">${l.map(([i, t]) => { const p = CI[i] || par[i]; return `<li><button data-p="${i}">${tete(p)}<span><strong>${esc(NOM[i] || p.n)}</strong><small>${esc(t)}</small></span></button></li>`; }).join('')}</ul>`, v = [...M.r.filter(r => !par[r[0]].fam), ...M.n.map(i => [i, CI[i].ro])], f = M.r.filter(r => par[r[0]].fam), mo = alpha(motsDe(M));
-  return `<div class="vrai"><strong>Ce qui est vrai</strong>${riche(M.vrai)}</div>${v.length ? `<h3>À retenir</h3><p class="petit">Ils ont vraiment existé.</p>${li(v)}` : ''}${f.length ? `<h3>Dans l’histoire</h3><p class="petit">Personnages inventés. Rien à apprendre, c’est pour suivre.</p>${li(f)}` : ''}${mo.length ? `<h3>Mots de ce moment</h3><p class="petit">Ils sont rangés dans ton lexique, dans le Carnet.</p><div class="mots-moment">${mo.map(i => `<button data-x="${i}">${esc(MOTS[i][0])}</button>`).join('')}</div>` : ''}`;
+  return `<div class="vrai"><strong>Ce qui est vrai</strong>${riche(M.vrai)}</div>${M.bref ? `<button class="clair large" data-entier="${M.id}">Lire la scène entière (${mom[M.id].m} min)</button>` : ''}${v.length ? `<h3>À retenir</h3><p class="petit">Ils ont vraiment existé.</p>${li(v)}` : ''}${f.length ? `<h3>Dans l’histoire</h3><p class="petit">Personnages inventés. Rien à apprendre, c’est pour suivre.</p>${li(f)}` : ''}${mo.length ? `<h3>Mots de ce moment</h3><p class="petit">Ils sont rangés dans ton lexique, dans le Carnet.</p><div class="mots-moment">${mo.map(i => `<button data-x="${i}">${esc(MOTS[i][0])}</button>`).join('')}</div>` : ''}`;
 }
 function ferme() { Son.stop(); $('lecture').hidden = true; M = null; if (vue === 'annee') hub(); }
 
@@ -239,36 +243,37 @@ const JOUR = 864e5, DELAIS = [0, 1, 3, 8, 21, 60], brasse = l => { l = [...l]; f
 const anVecu = a => libre || A[a - 1].s.every(s => E.lus[s.id]);
 const aRevoir = () => QA.filter(q => E.qz[q.i] && E.qz[q.i][1] <= Date.now());
 let J = null;
-function lanceQuiz(liste, titre, an) { if (!liste.length) return; if ($('fiche').open) $('fiche').close(); Son.stop(); J = {file: [...liste], n: liste.length, titre, an, bon: 0, rate: [], fait: new Set(), k: 0}; $('jeu').hidden = false; question(); }
+function lanceQuiz(liste, titre, an) { if (!liste.length) return; if ($('fiche').open) $('fiche').close(); Son.stop(); J = {file: [...liste], n: liste.length, titre, an, bon: 0, pts: 0, max: liste.reduce((t, q) => t + (q.t === 'I' ? 4 : q.t === 'C' ? 5 : 0), 0), rate: [], fait: new Set(), k: 0}; $('jeu').hidden = false; question(); }
 function fermeJeu() { $('jeu').hidden = true; J = null; if (vue === 'annee') hub(); if (vue === 'carnet') carnet(); }
 function question() {
-  const q = J.file[J.k]; if (!q) return finJeu(); J.q = q; J.dit = null; J.ordre = [];
-  J.ch = q.t === 'V' ? [['Vrai', q.v], ['Faux', !q.v]] : brasse(q.r.map((r, i) => [r, i === 0, i]));
+  const q = J.file[J.k]; if (!q) return finJeu(); J.q = q; J.dit = null; J.ordre = []; J.vus = 1; J.buzz = false;
+  J.ch = q.t === 'V' ? [['Vrai', q.v], ['Faux', !q.v]] : brasse(q.r.map((r, i) => [r, q.t === 'C' ? i < 5 : i === 0, i]));
   if (q.t === 'O' && J.ch.every((c, i) => c[2] === i)) J.ch.reverse();
   dessineJeu(); $('jeu-corps').scrollTop = 0;
 }
 function dessineJeu() {
   const q = J.q, rep = J.dit !== null, encore = J.fait.has(q.i) && !rep;
   $('jeu-titre').textContent = J.titre; $('jeu-points').innerHTML = [...Array(J.n)].map((_, i) => `<i class="${i < J.fait.size ? 'on' : ''}"></i>`).join('');
-  const bouton = (c, k) => { const p = J.ordre.indexOf(k), cl = q.t === 'O' ? rep ? c[2] === p ? 'bon' : 'faux' : p >= 0 ? 'pris' : '' : rep ? c[1] ? 'bon' : J.dit === k ? 'faux' : 'reste' : ''; return `<button data-jr="${k}" class="${cl}" ${rep ? 'disabled' : ''}>${q.t === 'O' ? `<b>${rep ? c[2] + 1 : p >= 0 ? p + 1 : ''}</b>` : ''}<span>${esc(c[0])}</span></button>`; };
+  const bouton = (c, k) => { const p = J.ordre.indexOf(k), cl = q.t === 'C' ? !c[1] && rep ? 'faux' : p >= 0 || rep ? 'bon' : '' : q.t === 'O' ? rep ? c[2] === p ? 'bon' : 'faux' : p >= 0 ? 'pris' : '' : rep ? c[1] ? 'bon' : J.dit === k ? 'faux' : 'reste' : ''; return `<button data-jr="${k}" class="${cl}" ${rep || q.t === 'C' && p >= 0 ? 'disabled' : ''}>${q.t === 'O' ? `<b>${rep ? c[2] + 1 : p >= 0 ? p + 1 : ''}</b>` : ''}<span>${esc(c[0])}</span></button>`; };
   const juste = rep && J.juste, sol = rep && q.t === 'O' ? [...J.ch.keys()].sort((a, b) => J.ch[a][2] - J.ch[b][2]) : [...J.ch.keys()];
-  $('jeu-corps').innerHTML = `${encore ? '<p class="petit">On la refait, pour la retenir.</p>' : q.t === 'V' ? '<p class="petit">Vrai ou faux ?</p>' : q.t === 'O' ? '<p class="petit">Touche-les dans l’ordre, du premier au dernier.</p>' : ''}${q.p ? `<img class="jeu-image" src="${esc(PORT[q.p].f)}" alt="Portrait à reconnaître">` : ''}<h2>${esc(q.q).replace(/\S+-(?:t-)?(?:il|elle|on|ils|elles|ce)(?=\s|$)/g, '<span class="uni">$&</span>')}</h2><div class="jeu-choix ${q.t === 'V' ? 'vf' : ''}">${sol.map(k => bouton(J.ch[k], k)).join('')}</div>${rep ? `<div class="jeu-dit ${juste ? 'oui' : 'non'}" role="status"><strong>${juste ? 'Oui.' : 'Non.'}</strong> ${esc(q.e)}</div>` : ''}`;
+  $('jeu-corps').innerHTML = `${encore ? '<p class="petit">On la refait, pour la retenir.</p>' : q.t === 'V' ? '<p class="petit">Vrai ou faux ?</p>' : q.t === 'O' ? '<p class="petit">Touche-les dans l’ordre, du premier au dernier.</p>' : q.t === 'I' ? '<p class="petit">Finale. Plus tu réponds tôt, plus tu gagnes de points.</p>' : q.t === 'C' ? '<p class="petit">Finale. Touche les cinq bonnes réponses, une par une. Si tu touches l’intrus, c’est perdu.</p>' : ''}${q.p ? `<img class="jeu-image" src="${esc(PORT[q.p].f)}" alt="Portrait à reconnaître">` : ''}<h2>${esc(q.q).replace(/\S+-(?:t-)?(?:il|elle|on|ils|elles|ce)(?=\s|$)/g, '<span class="uni">$&</span>')}</h2>${q.t === 'I' ? `<ol class="indices">${q.ind.slice(0, rep ? 4 : J.vus).map(t => `<li>${esc(t)}</li>`).join('')}</ol>` : ''}${q.t === 'I' && !J.buzz ? `<div class="buzz"><button class="plein large" id="j-buzz">Je sais (${plur(5 - J.vus, 'point')})</button>${J.vus < 4 ? '<button class="clair large" id="j-indice">Indice suivant</button>' : ''}</div>` : `<div class="jeu-choix ${q.t === 'V' ? 'vf' : ''}">${sol.map(k => bouton(J.ch[k], k)).join('')}</div>`}${rep ? `<div class="jeu-dit ${juste ? 'oui' : 'non'}" role="status"><strong>${juste ? 'Oui.' : 'Non.'}</strong> ${esc(q.e)}</div>` : ''}`;
   $('jeu-suite').hidden = !rep; if (rep) { $('jeu-suite').textContent = J.k + 1 < J.file.length ? 'Suite' : 'Voir le résultat'; $('jeu-corps').querySelector('.jeu-dit').scrollIntoView({block: 'nearest'}); $('jeu-suite').focus({preventScroll: true}); }
 }
 function reponds(k) {
   if (!J || J.dit !== null) return; const q = J.q;
   if (q.t === 'O') { const p = J.ordre.indexOf(k); if (p >= 0) J.ordre.splice(p); else J.ordre.push(k); if (J.ordre.length < 4) return dessineJeu(); J.juste = J.ordre.every((c, i) => J.ch[c][2] === i); }
+  else if (q.t === 'C') { if (J.ordre.includes(k)) return; J.juste = J.ch[k][1]; if (J.juste) { J.ordre.push(k); if (J.ordre.length < 5) return dessineJeu(); } }
   else J.juste = J.ch[k][1];
   J.dit = k;
   if (!J.fait.has(q.i)) { // seul le premier essai compte
-    J.fait.add(q.i); const b = E.qz[q.i]?.[0]; const n = J.juste ? Math.min(5, b == null ? 2 : b + 1) : 1; E.qz[q.i] = [n, Date.now() + DELAIS[n] * JOUR]; if (J.juste) J.bon++; else J.rate.push(q);
+    J.fait.add(q.i); const b = E.qz[q.i]?.[0]; const n = J.juste ? Math.min(5, b == null ? 2 : b + 1) : 1; E.qz[q.i] = [n, Date.now() + DELAIS[n] * JOUR]; if (J.juste) J.bon++; else J.rate.push(q); if (q.t === 'I' && J.juste) J.pts += 5 - J.vus; if (q.t === 'C') J.pts += J.ordre.length;
     if (J.an && J.fait.size === J.n) E.qs[J.an] = Math.max(E.qs[J.an] || 0, J.bon); sauve();
   }
   if (!J.juste) J.file.push(q); dessineJeu();
 }
 function finJeu() {
   const p = J.bon / J.n; J.q = null; $('jeu-points').innerHTML = [...Array(J.n)].map(() => '<i class="on"></i>').join('');
-  $('jeu-corps').innerHTML = `<p class="jeu-score">${J.bon}<small> sur ${J.n}</small></p><h2>${p === 1 ? 'Tout juste.' : p >= .7 ? 'Tu as bien suivi.' : p >= .4 ? 'La moitié est rentrée.' : 'C’est normal, ça vient en répétant.'}</h2>${J.rate.length ? `<p>${J.rate.length > 1 ? `Ces ${J.rate.length} questions reviendront` : 'Cette question reviendra'} demain dans ton Carnet, à « Réviser ».</p><ul class="gens simple">${J.rate.map(q => `<li><button data-s="${q.m}"><span><strong>${esc(q.p ? `Reconnaître ${q.r[0]}` : q.q)}</strong><small>Relire « ${esc(mom[q.m].t)} »</small></span></button></li>`).join('')}</ul>` : '<p>Quelques questions reviendront dans ton Carnet dans les prochains jours, pour ne pas les oublier.</p>'}`;
+  $('jeu-corps').innerHTML = `<p class="jeu-score">${J.bon}<small> sur ${J.n}</small></p><h2>${p === 1 ? 'Tout juste.' : p >= .7 ? 'Tu as bien suivi.' : p >= .4 ? 'La moitié est rentrée.' : 'C’est normal, ça vient en répétant.'}</h2>${J.max ? `<p>En finale, tu as gagné <b>${plur(J.pts, 'point')}</b> sur ${J.max}.</p>` : ''}${J.rate.length ? `<p>${J.rate.length > 1 ? `Ces ${J.rate.length} questions reviendront` : 'Cette question reviendra'} demain dans ton Carnet, à « Réviser ».</p><ul class="gens simple">${J.rate.map(q => `<li><button data-s="${q.m}"><span><strong>${esc(q.p ? `Reconnaître ${q.r[0]}` : q.t === 'I' ? `Trouver ${q.r[0]}` : q.q)}</strong><small>Relire « ${esc(mom[q.m].t)} »</small></span></button></li>`).join('')}</ul>` : '<p>Quelques questions reviendront dans ton Carnet dans les prochains jours, pour ne pas les oublier.</p>'}`;
   $('jeu-suite').hidden = false; $('jeu-suite').textContent = 'Terminer'; $('jeu-corps').scrollTop = 0;
 }
 function carnetQuiz() {
@@ -286,7 +291,7 @@ async function garde() {
 }
 function lisCopie(t) { // ne garde que ce qu'on connaît, avec le bon type
   const d = JSON.parse(t), e = d.E; if (d.appli !== 'histoire-de-france' || !e || typeof e !== 'object') throw 0; const n = VIDE(), obj = (o, ok, val) => Object.fromEntries(Object.entries(o && typeof o === 'object' ? o : {}).filter(([k, v]) => ok(k) && val(v))), num = Number.isFinite;
-  n.an = Math.min(DER(), Math.max(1, Math.floor(+e.an) || 1)); n.ouvert = Math.min(n.an, Math.floor(+e.ouvert) || 0); n.anL = Math.min(DER(), Math.max(1, Math.floor(+e.anL) || 1)); n.libre = e.libre === true; n.son = e.son !== false; n.score = num(e.score) ? e.score : null; if ([16, 18, 20, 22].includes(e.taille)) n.taille = e.taille;
+  n.an = Math.min(DER(), Math.max(1, Math.floor(+e.an) || 1)); n.ouvert = Math.min(n.an, Math.floor(+e.ouvert) || 0); n.anL = Math.min(DER(), Math.max(1, Math.floor(+e.anL) || 1)); n.libre = e.libre === true; n.son = e.son !== false; n.entier = e.entier === true; n.score = num(e.score) ? e.score : null; if ([16, 18, 20, 22].includes(e.taille)) n.taille = e.taille;
   n.lus = obj(e.lus, k => mom[k], num); n.pg = obj(e.pg, k => mom[k], v => num(v) && v >= 0); n.vues = obj(e.vues, k => fic[k], v => v === 1); n.mots = obj(e.mots, k => MOTS[k], v => v === 1); const ids = new Set(QA.map(q => q.i)); n.qz = obj(e.qz, k => ids.has(k), v => Array.isArray(v) && v.length === 2 && v.every(num) && DELAIS[v[0]] != null); n.qs = obj(e.qs, k => A[k - 1], num); n.quiz = e.quiz && typeof e.quiz === 'object' ? obj(e.quiz, k => QZ[k], v => [0, 1, 2, 3].includes(v)) : null; return {E: n, le: num(d.le) ? d.le : 0};
 }
 let copie = null;
@@ -308,7 +313,7 @@ function fiche(id) { if (CI[id] && !(par[id] && (vue === 'page' || vue === 'menu
 const confirme = (b, t, f) => { if (b.dataset.sur) return f(); b.dataset.sur = 1; b.innerHTML = `<b>${t}</b>`; };
 
 function clics(e) {
-  const b = e.target.closest('button,[role=button]'); if (b && b.dataset.jr) return reponds(+b.dataset.jr); if (b && b.dataset.s && !$('jeu').hidden) { $('jeu').hidden = true; J = null; } if (!b) { if (e.target === $('fiche')) $('fiche').close(); if (e.target.closest('#decor') && Images.visitable(M.d)) visite(M.d); return; } const d = b.dataset, i = b.id;
+  const b = e.target.closest('button,[role=button]'); if (b && b.dataset.jr) return reponds(+b.dataset.jr); if (b && b.dataset.long) { E.entier = b.dataset.long === '1'; sauve(); return hub(); } if (b && b.dataset.entier) { const id = b.dataset.entier; M = version(id, true); pg = 0; return feuille(); } if (b && b.dataset.s && !$('jeu').hidden) { $('jeu').hidden = true; J = null; } if (!b) { if (e.target === $('fiche')) $('fiche').close(); if (e.target.closest('#decor') && Images.visitable(M.d)) visite(M.d); return; } const d = b.dataset, i = b.id;
   if (d.v) return aller(d.v); if (d.img) return ouvre(`<img class="grand" src="${d.img}" alt="">`); if (d.s) return lire(d.s); if (d.g) { reels = d.g === 'reels'; return gens(); } if (d.x) return ficheMot(d.x); if (d.ob) return ficheObjet(d.ob); if (d.f) return ficheVie(d.f); if (d.p) return fiche(d.p); if (d.pm) return ficheMenu(par[d.pm]); if (d.lieu) return visite(d.lieu);
   if (d.z) return cadre(d.z); if (d.th) { th = th === d.th ? '' : d.th; return carnet(); } if (d.cv) { cv = d.cv; return carnet(); } if (d.qa) return quizAn(+d.qa);
   if (d.mp) { if (b.classList.contains('ferme')) return ouvre('<h2>Pas encore</h2><p>Le quiz s’ouvre quand tu as vécu tous les moments de l’an 10.</p>'); mp = d.mp; return aller('page'); }
@@ -319,7 +324,7 @@ function clics(e) {
     reprendre: () => { libre = false; const n = !E.ouvert; if (n) { E.ouvert = 1; sauve(); navigator.storage?.persist?.().catch(() => {}); } aller('annee'); if (n) passage(1); },
     'm-libre': () => { if (!E.libre) return ouvre('<h2>Le mode libre est fermé</h2><p>Dans ce mode, tu te promènes d’une année à l’autre comme tu veux. Il s’ouvre quand tu as vécu l’histoire et réussi le quiz, pour que rien ne te soit raconté d’avance.</p>'); libre = true; aller('annee'); },
     entrer: () => { $('passage').hidden = true; }, sortir: () => aller('menu'), 'p-sortir': () => aller('menu'),
-    'jeu-x': fermeJeu, 'jeu-suite': () => { if (!J.q) return fermeJeu(); J.k++; question(); }, 'q-revoir': () => lanceQuiz(brasse(aRevoir()).slice(0, 12), 'Réviser'),
+    'jeu-x': fermeJeu, 'j-buzz': () => { J.buzz = true; dessineJeu(); }, 'j-indice': () => { J.vus++; dessineJeu(); }, 'jeu-suite': () => { if (!J.q) return fermeJeu(); J.k++; question(); }, 'q-revoir': () => lanceQuiz(brasse(aRevoir()).slice(0, 12), 'Réviser'),
     son: () => { E.son = !E.son; Son.regle(E.son); bs(); sauve(); }, 'r-son': () => { E.son = !E.son; Son.regle(E.son); bs(); sauve(); pages(); }, 'r-garde': garde, 'an-garde': garde, 'r-remettre': () => $('r-fichier').click(), 'r-remet': remet,
     'suite-an': () => annee().s.every(s => E.lus[s.id]) ? suivante() : confirme(b, 'Tu es sûr ? Touche encore.', suivante),
     'va-quiz': () => { mp = 'quiz'; aller('page'); }, 'q-zero': () => { E.quiz = null; pages(); $('v-page').scrollTop = 0; }, 'q-libre': () => { libre = true; aller('annee'); },

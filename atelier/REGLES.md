@@ -1,5 +1,8 @@
 # Règles d'écriture (demandes de l'auteur du projet)
-- Un chapitre = un siècle, raconté année par année, très lentement, plein de vie quotidienne : manger, dormir, se laver, se soigner, se rencontrer, s'aimer, jouer, travailler, croire.
+- **Objectif de lecture : un siècle = une semaine, tout jusqu'à 2027 en une vingtaine de semaines, en lisant beaucoup chaque jour.** Lecteur mesuré : 9 600 mots (l'an 1) en 5 heures, fiches comprises, soit environ 2 000 mots par heure. Un siècle doit donc tenir en 30 000 à 40 000 mots, version courte comprise. Les années importantes sont racontées en détail, les autres en passages plus courts, mais aucune famille ne disparaît entre deux.
+- Chaque moment (sauf l'an 1) a une version courte dans `courts.txt` : même histoire, 130 à 260 mots, affichée par défaut. Si le récit entier change, la version courte change aussi, et inversement.
+- Le quiz de chaque année finit par une « finale » du niveau des jeux télé : des « Qui suis-je ? » à quatre indices (I) et un intrus à éviter (C). Tout doit pouvoir se savoir grâce à l'appli.
+- Un chapitre = un siècle, raconté année par année, plein de vie quotidienne : manger, dormir, se laver, se soigner, se rencontrer, s'aimer, jouer, travailler, croire.
 - Le mode Histoire ne dévoile jamais la suite. Le menu, lui, dit tout.
 - Pas de drame obligatoire. Les malheurs arrivent à la fréquence où ils arrivaient à l'époque : des années calmes, heureuses ou banales sont bienvenues, et une époque sans drame n'en a pas.
 - Rien n'est adouci, mais rien n'est ajouté pour choquer. Surprendre, oui ; accabler, non.

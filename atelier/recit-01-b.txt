@@ -6,7 +6,7 @@ La sage-femme arrive avec [accoucher:sa propre chaise] attachée sur le dos. C'e
 Lucius descend l'échelle. Il se retourne à chaque barreau.
 
 En bas, Philon a rallumé la forge pour chauffer l'eau. Il n'y a rien d'autre à faire, et pour Lucius c'est le pire. Le plafond de l'atelier, c'est le plancher de la chambre. On entend tout : les pas, les voix, et Prisca qui crie, qui s'arrête, et qui recommence.
-Lucius a vingt-trois ans. Sa mère est morte en le mettant au monde, et il y pense depuis neuf mois sans en parler.
+Lucius a vingt-trois ans. Sa mère est morte en le mettant au monde, et il y pense depuis des mois sans en parler.
 — Elles sont combien à en mourir ? demande-t-il. Toi, tu sais ces choses-là.
 Philon continue de verser l'eau. Il pourrait mentir. Il choisit de dire vrai, parce que Lucius s'imagine sûrement pire.
 — À peu près une sur cinquante. Peut-être moins.
@@ -57,7 +57,7 @@ R:lucius2|Né en janvier. Il a reçu son nom le neuvième jour. Il hurle très f
 R:philon|La nuit de la naissance, il a rassuré Lucius comme on rassure un frère.
 @2b|R|taureau|villa|En mars|Le lait de Secunda
 De l'autre côté de la Saône, face à la colline du Frêne, il y a une grande maison blanche au toit rouge. C'est [villa:la villa] des Taurus.
-C'est à la fois un petit palais et une énorme ferme. Devant, la partie des maîtres : une cour avec des colonnes, un bassin où nagent trois poissons, des murs peints en rouge et en blanc. Derrière, un mur, une porte, et tout le reste : les étables, le pressoir, les greniers, et une longue rangée de petites pièces sans fenêtre où dorment les esclaves. Ils sont quarante. Trois personnes habitent devant. Bientôt quatre.
+C'est à la fois un petit palais et une énorme ferme. Devant, la partie des maîtres : une cour avec des colonnes, un bassin où nagent trois poissons, des murs peints en rouge et en blanc. Derrière, un mur, une porte, et tout le reste : les étables, le pressoir, les greniers, et une longue rangée de petites pièces sans fenêtre où dorment les esclaves. Ils sont quarante. Trois personnes habitent devant. Depuis ce matin, elles sont quatre.
 Dans la chambre du fond, Julia Vitalis vient d'accoucher. Elle a eu un médecin grec, une sage-femme, quatre servantes, et un [chauffage:sol tiède] sous les pieds : on fait passer de l'air chaud par-dessous.
 C'est une fille.
 
@@ -241,7 +241,7 @@ R:wangmang|En Chine, ce ministre gouverne à la place d'un empereur de dix ans. 
 @3a|P|frene|maison|Au début du printemps|La petite dernière
 Litugena est enceinte, et depuis l'automne personne n'en parle.
 On fait attention à elle, c'est tout. On lui prend les seaux des mains. Divixta lui donne le meilleur morceau et regarde ailleurs. Cintugnatos se lève avant elle pour rallumer le feu. Mais le mot, personne ne le dit, parce que la dernière fois tout le monde l'avait dit très fort, et qu'il a fallu ensuite creuser un petit trou derrière le grenier.
-Elle a trente ans. C'est la cinquième fois que son ventre s'arrondit. Il y a eu Bellicus. Il y a eu une fille, morte à quatre ans. Il y a eu Matugenos. Il y a eu le garçon qui n'a pas respiré. [enfants:Un enfant sur deux, à peu près.] C'est la même chose dans toutes les maisons du pays.
+Elle a trente ans. Pour toute la famille, c'est sa cinquième grossesse. Il y a eu Bellicus. Il y a eu une fille, morte à quatre ans. Il y a eu Matugenos. Il y a eu le garçon qui n'a pas respiré. [enfants:Un enfant sur deux, à peu près.] C'est la même chose dans toutes les maisons du pays.
 Chaque soir, elle pose les deux mains sur son ventre et elle attend de le sentir bouger. Tant qu'il bouge, elle peut dormir.
 
 Un matin de mars, il ne bouge pas.
@@ -308,7 +308,7 @@ Maintenant, une [porc:truie entière] tourne au-dessus du feu depuis l'aube, sou
 
 Nertomara s'habille chez son père, au bord de la rivière. Sa mère est morte il y a longtemps. C'est Litugena qui est venue l'aider.
 La robe est bleue. Elle a été teinte avec du pastel, une plante dont les feuilles, quand on les laisse pourrir dans l'urine, donnent un bleu qui ne part plus. Pendant la teinture, ça empeste à faire fuir les corbeaux. Une fois sec, c'est la plus belle couleur du monde. Litugena lui tresse les cheveux et y pique des fleurs jaunes.
-— J'ai l'air d'une vache de concours, dit Nertomara.
+— J'ai l'air d'une vache un jour de fête, dit Nertomara.
 — Tu as l'air heureuse, dit Litugena. Tu n'as pas l'habitude, c'est tout.
 Son père l'attend dehors. Il a mis une tunique propre et il a pleuré, ça se voit. Depuis la mort de sa femme, sa fille et lui n'ont pas passé une seule journée l'un sans l'autre.
 — Deux jours par semaine, lui rappelle-t-elle.
@@ -363,7 +363,7 @@ R:divixta|Mariée depuis trente-cinq ans. Elle dit qu'elle a failli refuser.
 — C'est l'odeur de l'argent, dit Lucius.
 — C'est l'odeur du bouc. On y va.
 Chez eux, il n'y a pas de quoi se laver vraiment. Ils ont une cuvette, une éponge et un seau qu'on monte par l'échelle. Pour être propre, on va aux [bains:bains]. On paie une petite pièce de cuivre à l'entrée, et on y passe tout l'après-midi.
-Philon vient aussi, avec le petit Lucius sur les épaules. L'enfant a un an et demi. Il est persuadé que ce bâtiment est rempli de monstres, à cause du bruit que fait l'eau dans les tuyaux.
+Philon vient aussi, avec le petit Lucius sur les épaules. L'enfant aura bientôt deux ans. Il est persuadé que ce bâtiment est rempli de monstres, à cause du bruit que fait l'eau dans les tuyaux.
 
 Voilà comment ça marche. Dans la première pièce, on se déshabille entièrement et on laisse ses affaires sur une étagère. On paie un gamin pour les surveiller, parce que les voleurs de tuniques adorent les bains.
 Ensuite, on passe d'une salle à l'autre. La première est tiède, pour s'habituer. La deuxième est brûlante : on a fait du feu sous le sol, et il faut garder des semelles de bois pour ne pas se griller les pieds. On transpire jusqu'à ce que ça coule. Puis on se frotte tout le corps avec de l'huile, et avec une lame courbe en métal, le strigile, on racle. L'huile emporte la sueur, la suie et la peau morte. Ça fait une sorte de crème grise qu'on jette par terre.
@@ -419,7 +419,7 @@ Depuis le lever du jour, ils sont des milliers sous les fenêtres d'Auguste, et 
 Julia est la fille de l'empereur. C'est son seul enfant. Et si elle n'est pas là, c'est qu'il l'a enfermée lui-même, il y a quatre ans, sur une île si petite qu'on en fait le tour à pied en deux heures.
 Pour comprendre, il faut revenir en arrière.
 
-Julia avait quatorze ans quand {auguste:Auguste} l'a mariée pour la première fois, avec un cousin. Le cousin est mort. À dix-huit ans, il l'a donnée à son meilleur ami, Agrippa, qui avait vingt-cinq ans de plus qu'elle. Elle lui a fait cinq enfants. Agrippa est mort. Alors Auguste l'a donnée à {tibere:Tibère}, qui aimait une autre femme et qu'on a forcé à divorcer. Julia et Tibère ne se supportaient pas. Il a fini par partir vivre sur une île grecque pour ne plus la voir.
+Julia avait quatorze ans quand {auguste:Auguste} l'a mariée pour la première fois, avec un cousin. Le cousin est mort. À dix-huit ans, il l'a donnée à son meilleur ami, Agrippa, qui avait vingt-quatre ans de plus qu'elle. Elle lui a fait cinq enfants. Agrippa est mort. Alors Auguste l'a donnée à {tibere:Tibère}, qui aimait une autre femme et qu'on a forcé à divorcer. Julia et Tibère ne se supportaient pas. Il a fini par partir vivre sur une île grecque pour ne plus la voir.
 À aucun moment, personne n'a demandé à Julia ce qu'elle en pensait.
 Elle était drôle, cultivée, elle aimait les robes, les poètes et les fêtes. Alors elle a commencé à vivre pour elle. Elle a eu des amants. On raconte qu'un jour, un ami curieux lui a demandé comment ses cinq enfants pouvaient tous ressembler à Agrippa.
 — C'est facile, a-t-elle répondu. Je ne prends des passagers que quand le bateau est déjà plein.
@@ -587,7 +587,7 @@ Le soir, {livie:Livie} entre dans la chambre de son fils sans frapper. Elle a so
 — Tu pourrais avoir l'air content, dit-elle.
 — Il m'a choisi parce que tous les autres sont morts.
 — Oui.
-— Tu aurais pu dire non.
+— Tu aurais pu me dire que ce n'est pas vrai.
 — Tu préfères que je te mente ?
 Tibère s'assoit sur le lit. Il pense à Vipsania. Elle s'est remariée. Il paraît qu'elle est heureuse. Il se demande si, en échange de l'Empire, on accepterait de lui rendre ces quinze dernières années.
 — Est-ce que tu es contente, toi ? demande-t-il à sa mère.
@@ -703,7 +703,7 @@ On entend une épingle tomber dans la coupe.
 Elle n'est pas insolente. Elle demande pour de bon. Elle cherche à qui il faudrait s'adresser, et elle ne trouve pas.
 
 Vitalis ne dit plus rien. Elle se regarde dans son miroir de bronze.
-Elle pense aux nuits où Taurus vient dans sa chambre à elle. Il ne demande pas non plus. Elle compte jusqu'à trois cents, et c'est fini. Mais elle, le lendemain matin, on lui apporte ses fruits au lit, et ses fils hériteront de la maison. La fille à la flûte, si elle a un enfant, il sera esclave de son propre père.
+Elle pense aux nuits où Taurus vient dans sa chambre à elle. Il ne demande pas non plus. Elle compte jusqu'à trois cents, et c'est fini. Mais elle, le lendemain matin, on lui apporte ses fruits au lit, et son fils héritera de la maison. La fille à la flûte, si elle a un enfant, il sera esclave de son propre père.
 Elle avait toujours cru être la plus malheureuse de cette maison. Elle s'aperçoit qu'elle n'a pas regardé très loin.
 — Et toi ? demande-t-elle tout à coup. Il t'a déjà…
 La servante a repris les épingles. Elle en pose une. Puis une autre. Elle ne répond pas.
@@ -800,7 +800,7 @@ Philon trouve qu'il a l'air un peu surpris.
 On lui bourre le trou de laine trempée dans du vin et du miel. Ça, c'est très bien : le vin et le miel empêchent vraiment les plaies de pourrir, même si personne ne sait pourquoi.
 — S'il n'a pas de fièvre dans trois jours, il vivra, dit le médecin.
 Il annonce ça gentiment, en rangeant ses affaires.
-Alors on attend. Trois jours, ça semble court. Prisca lui touche le front toutes les heures. Elle fait les comptes dans sa tête, elle ne peut pas s'en empêcher : l'atelier, le loyer, un enfant de trois ans, l'autre qui arrive. Une veuve avec deux petits, sans personne pour couler le bronze. On peut mourir d'une dent. On peut mourir d'une écharde, d'un accouchement, d'un verre d'eau. Le jour, on n'y pense pas.
+Alors on attend. Trois jours, ça semble court. Prisca lui touche le front toutes les heures. Elle fait les comptes dans sa tête, elle ne peut pas s'en empêcher : l'atelier, le charbon à payer, un enfant de trois ans, l'autre qui arrive. Une veuve avec deux petits, sans personne pour couler le bronze. On peut mourir d'une dent. On peut mourir d'une écharde, d'un accouchement, d'un verre d'eau. Le jour, on n'y pense pas.
 La deuxième nuit, elle se penche sur lui. Il est frais. Il ronfle. Elle s'assoit sur l'échelle, elle met son tablier devant sa bouche, et elle pleure un bon coup.
 Le quatrième jour, Lucius mange une soupe, et il déclare que c'est la meilleure de sa vie.
 
@@ -845,7 +845,7 @@ Vindulos paie avec ses trois pièces et un fromage. Ce n'est pas assez, tout le 
 Il n'accroche pas la broche à son manteau. Il l'épingle à l'intérieur de sa tunique, contre sa poitrine, pour être sûr de ne pas la perdre.
 — Dors ici, lui dit Prisca. Il y a de la place près de la forge. [routes:La nuit, la route n'est pas sûre.]
 Il hésite. Il pense à la pluie, aux deux heures de marche. Mais Nertomara l'attend depuis ce matin, avec son ventre de quatre mois, et elle va s'inquiéter. Surtout, il a la broche contre la peau, et il a envie de voir la tête qu'elle fera. Il ne tiendra jamais jusqu'à demain.
-— Il ne pleut plus et la lune est presque pleine, dit-il. Je connais le chemin. Je crie en arrivant au bac, et mon beau-père vient me chercher.
+— Il ne pleut plus et la lune est presque pleine, dit-il. Je connais le chemin. En arrivant au bac, je réveille mon beau-père, et il me fait passer la rivière.
 
 Sur le seuil, il se retourne. Il embrasse Cassia sur le crâne. On ne fait pas ça, chez des commerçants qu'on connaît depuis le matin. Personne n'y trouve rien à redire.
 Il descend la rue. Prisca le suit des yeux, le bébé sur la hanche. Il chante, et il chante vraiment très mal.
@@ -865,7 +865,7 @@ La pluie s'est arrêtée. La lune est grosse, on voit le chemin jusqu'au tournan
 — Il a dû s'arrêter pour boire, dit Cintugnatos.
 — Il a dû s'arrêter pour parler, dit Divixta.
 On rit, parce que c'est sûrement vrai. On va se coucher.
-Au bord de la Saône, le père de Nertomara a veillé tard, pour l'entendre crier depuis l'autre rive. Personne n'a crié.
+Au bord de la Saône, le père de Nertomara a veillé tard, pour lui faire passer la rivière. Personne n'est venu.
 
 Au matin, le bol est toujours là. La soupe a séché.
 À midi, Cintugnatos prend son bâton et part à la ville. Il pose des questions à tous ceux qu'il croise. Il trouve l'atelier. En le voyant, Prisca croit d'abord que l'autre est revenu, et elle sourit. Puis elle voit son visage.
@@ -942,7 +942,7 @@ Le deuxième jour, le port est vide.
 Le matin du troisième, à Ostie, un gamin qui ramassait des coquillages voit un point blanc sur la mer. Il en voit un deuxième. Il se met à courir.
 Ce sont des voiles.
 À Rome, la nouvelle arrive par la route, puis par les cris. Dans la file, les gens se prennent dans les bras sans se connaître. Le cordonnier s'assoit sur le trottoir. Il n'avait pas remarqué que ses jambes ne le tenaient plus.
-Dans la petite chambre, Auguste ouvre enfin la main. Il appelle un serviteur et lui demande de vider une fiole, dehors, loin des poissons.
+Dans la petite chambre, Auguste ouvre enfin la main. Il appelle un serviteur et lui demande de vider une fiole, dehors, loin du puits.
 Ce blé-là durera quelques semaines. Il faudra recommencer.
 V:Attesté : pour l'an 5, Dion Cassius note de violents séismes, une éclipse partielle, une crue du Tibre qui emporte un pont et rend la ville navigable pendant sept jours, et la famine. La peau de phoque et les chaussures sont chez Suétone, l'attaque de la foule chez Appien. L'histoire du poison et des trois jours vient d'un petit livre tardif, longtemps attribué à Aurelius Victor. Elle n'est pas datée avec précision et elle est peut-être fausse. Le cordonnier est inventé.
 R:auguste|Séismes, inondation, famine à Rome. On raconte qu'il a gardé du poison sur lui en attendant les bateaux de blé.
