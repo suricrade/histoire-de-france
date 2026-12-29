@@ -118,7 +118,7 @@ function feuille() {
   const n = M.x.length, fin = pg === n, T = $('page'), im = Images.moment(M, Math.min(pg, n - 1), nuit(M)), dec = $('decor');
   if (dec.innerHTML !== im) dec.innerHTML = im; dec.classList.toggle('vide', !im);
   $('points').innerHTML = [...Array(n + 1)].map((_, i) => `<i class="${i <= pg ? 'on' : ''}"></i>`).join('');
-  T.innerHTML = fin ? finMoment() : (pg ? '' : `<header><small>${esc(POV[M.v])}</small><h2>${esc(M.t)}</h2><p>${esc(M.q)} de l’an ${M.an}, ${esc(L.find(l => l.id === M.l).n)}</p>${ouEst(M.l)}</header>`) + M.x[pg].map(p => `<p>${riche(p)}</p>`).join('');
+  T.innerHTML = fin ? finMoment() : (pg ? '' : `<header><small>${esc(POV[M.v])}</small><h2>${esc(M.t)}</h2><p>An ${M.an}. ${esc(M.q)}, ${esc(L.find(l => l.id === M.l).n)}</p>${ouEst(M.l)}</header>`) + M.x[pg].map(p => `<p>${riche(p)}</p>`).join('');
   fin ? Son.stop() : Son.moment(M, nuit(M));
   T.scrollTop = 0; T.classList.remove('entre'); void T.offsetWidth; T.classList.add('entre');
   $('avant').disabled = !pg; const s = prochain(); $('apres').textContent = !fin ? 'Suite' : s ? 'Moment suivant' : 'Retour à l’année';
