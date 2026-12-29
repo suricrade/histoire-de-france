@@ -34,6 +34,29 @@ caelius|Marcus Caelius|B|Vers 45 av. J.-C. à 9|Un centurion tombé dans la guer
 virgile|Virgile|O|70 à 19 av. J.-C.|Le plus grand poète de Rome|Il a raconté dans l'Énéide les origines légendaires des Romains. Des enfants l'apprennent par cœur depuis deux mille ans.|Virgile
 catulle|Catulle|A|Vers 84 à 54 av. J.-C.|Un poète romain, amoureux et moqueur|Il a écrit des poèmes d'amour magnifiques et d'autres très grossiers. Il a ri d'un Celte d'Espagne aux dents trop blanches.|Catulle
 appien|Appien|B|Vers 95 à 165|Il a raconté les guerres civiles de Rome|Un historien d'Alexandrie, en Égypte. Il écrit en grec.|Appien
-florus|Florus|B|Vers 70 à 140|Il a résumé toutes les guerres de Rome|Son livre est court, vivant et plein d'exagérations. À lire avec prudence.|Florus
+florushist|Florus|B|Vers 70 à 140|Il a résumé toutes les guerres de Rome|Son livre est court, vivant et plein d'exagérations. À lire avec prudence.|Florus
 frontin|Frontin|B|Vers 35 à 103|Il a collectionné les ruses de guerre|Un général et ingénieur romain. Il a aussi dirigé les aqueducs de Rome.|Frontin
 crassus|Crassus|A|Vers 115 à 53 av. J.-C.|L'homme le plus riche de Rome|Un des trois hommes qui se partageaient Rome avant la guerre civile, avec César et Pompée. Il a fait fortune en rachetant pour presque rien les maisons brûlées et les biens des condamnés à mort. C'est Plutarque qui le raconte. Il est mort en attaquant les Parthes, à l'autre bout du monde connu.|Crassus
+cremutius|Cremutius Cordus|B|Mort en 25|Un historien accusé pour un livre|Il avait écrit du bien des assassins de Jules César, plus de soixante ans après. Sa fille Marcia a sauvé ses livres en les cachant.|Cremutius Cordus
+narcisse|Narcisse|B|Mort en 54|Secrétaire de l'empereur Claude|Un ancien esclave devenu l'un des hommes les plus riches et les plus puissants de Rome.|Narcisse
+chaerea|Cassius Chaerea|B|Mort en 41|Un officier de la garde de Caligula|L'empereur se moquait de sa voix et lui donnait des mots de passe humiliants.|Cassius Chaerea
+gratus|Gratus|B|Dates inconnues|Le soldat du rideau|Un simple garde du palais. C'est lui qui a vu les pieds de Claude.|Gratus
+britannicus|Britannicus|A|41 à 55|Le fils de Claude et de Messaline|Son père l'a appelé comme ça après la conquête de la Bretagne. Seize siècles plus tard, Racine a fait de lui une tragédie.|Britannicus
+octavie|Octavie|A|Vers 40 à 62|La fille de Claude, mariée à Néron|Elle a été mariée à treize ans environ, par intérêt. Le peuple l'aimait beaucoup.|Octavie
+locuste|Locuste|B|Morte vers 69|Une empoisonneuse connue|Elle aurait travaillé plusieurs fois pour le palais. Suétone raconte qu'on lui a même donné des terres et des élèves.|Locuste
+paulinus|Suetonius Paulinus|B|Dates inconnues|Gouverneur de la Bretagne|Un bon général. Il était le premier Romain à avoir traversé l'Atlas, en Afrique.|Suetonius Paulinus
+pedanius|Pedanius Secundus|B|Mort en 61|Préfet de la ville de Rome|Il était chargé de l'ordre dans la capitale.|Pedanius Secundus
+cassiusjur|Caius Cassius|B|Mort vers 70|Un grand juriste|Sa connaissance des lois était célèbre, sa sévérité aussi.|Caius Cassius
+antistius|Lucius Antistius Vetus|B|Mort en 65|Un général qui voulait un canal|Il commandait une armée sur le Rhin et ne savait pas quoi faire de ses soldats en temps de paix.|Lucius Antistius Vetus
+gracilis|Aelius Gracilis|B|Dates inconnues|Un gouverneur jaloux|Il gouvernait la Belgique, au nord de la Gaule. On ne sait de lui que cette histoire de canal.|Aelius Gracilis
+liberalis|Liberalis|B|Dates inconnues|Un Lyonnais ami de Sénèque|Il était à Rome quand sa ville a brûlé. Sénèque raconte qu'il en était effondré.|Liberalis
+martialis|Martialis|B|Dates inconnues|L'homme de confiance de Sabinus|Un ancien esclave. Plutarque a gardé son nom, ce qui est rare.|Martialis
+stephanus|Stephanus|B|Mort en 96|Un intendant du palais|Il travaillait pour une nièce de l'empereur, et on l'accusait d'avoir volé de l'argent.|Stephanus
+plotine|Plotine|A|Morte vers 121|La femme de Trajan|Elle aimait la philosophie et détestait le luxe. Elle est peut-être née à Nîmes, ce n'est pas sûr.|Plotine
+pison|Pison|B|Mort en 20|Gouverneur de Syrie|Un aristocrate très fier. Il ne supportait pas Germanicus, et c'était réciproque.|15b:Pison
+caecina|Caecina|B|Dates inconnues|Un général de Germanicus|Quarante ans de service. Il a fini par sortir son armée du marais.|15a:Caecina
+calusidius|Calusidius|B|Dates inconnues|Un soldat qui a tendu son épée|On ne connaît de lui qu'un nom et une phrase.|Calusidius
+aponius|Aponius Saturninus|B|Dates inconnues|Un sénateur qui avait sommeil|Il est resté dans l'histoire pour s'être endormi pendant une vente.|Aponius Saturninus
+atticus|Numerius Atticus|B|Dates inconnues|Un sénateur qui a vu une âme monter au ciel|On l'a très bien payé pour l'avoir vue.|Numerius Atticus
+titius|Titius Sabinus|B|Mort en 28|Un ami de Germanicus|Un chevalier romain, resté fidèle à la famille de son ami quand c'était devenu dangereux.|Titius Sabinus
+marcia|Marcia|B|Dates inconnues|La fille de Cremutius Cordus|Sénèque lui a écrit une lettre célèbre pour la consoler de la mort de son fils.|22a:Marcia

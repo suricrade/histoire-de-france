@@ -25,3 +25,47 @@ taurina||Grande pour son âge, bien nourrie
 secunda||1 m 53, 50 kilos. Maigre du dos et des bras, avec une poitrine gonflée de lait et des aréoles larges et foncées. Le visage plat et doux, les yeux cernés
 hilarus||1 m 66, 57 kilos. Mince et souple, presque sans poils, la peau pleine de taches de rousseur. Le visage pointu, les cheveux roux coupés très court. De vieilles traces de fouet dans le dos
 cintus||Petit et mince pour son âge, mais solide : il a survécu à son premier été
+ahta||1 m 63, 60 kilos. Large d'épaules, les bras forts, les mains gercées. Une poitrine lourde, le ventre marqué par une grossesse. Le visage carré, les yeux gris, un nez cassé
+dannillos||Très grand pour ses treize ans, en bonne santé
+dannillos|41b|1 m 78, 72 kilos, une taille rare. Des muscles longs, le torse presque sans poils. Le visage carré de sa mère
+dannillos|66a|Une grande cicatrice à la cuisse. Il s'est épaissi. Il tousse l'hiver
+banona||1 m 60, 62 kilos. Des épaules et des bras de paysanne, les hanches larges, la poitrine tombante. Le visage large, brûlé par le soleil, quelques dents en moins
+samogna||1 m 50, 47 kilos. Menue et nerveuse, de petits seins, le dos un peu rond à force de coudre. Le visage pointu, des yeux vifs
+nertus||Petit et solide pour son âge
+nertus|49c|1 m 65, 66 kilos. Trapu, le cou épais, les avant-bras noueux. Le visage tranquille
+vinda||Mince, une dent de lait en moins, en bonne santé
+vinda|49a|1 m 65, 58 kilos. Grande, les épaules droites, une poitrine moyenne, les hanches étroites. Des taches de rousseur jusque sur les bras
+cintu||Petit pour son âge : on mange mal cette année-là
+cintu|80a|1 m 70, 64 kilos. Sec, le dos brun, les mains fendues par la taille des vignes
+divica||Une petite fille solide
+divica|92a|1 m 60, 63 kilos. Ronde et forte, une poitrine généreuse, les mollets durs. Le visage plein, le rouge qui monte tout de suite
+aper||1 m 72, 80 kilos. Un dos énorme, les bras épais, pas de cils. Le visage large, une oreille décollée
+priscilla||Mince, en bonne santé, les genoux noirs de cendre
+priscilla|80a|1 m 62, 60 kilos après la naissance. Les seins gonflés de lait, le ventre encore mou, les bras durcis par la lime. Une brûlure à l'oreille gauche
+philo||Un petit costaud
+crispus||1 m 68, 70 kilos. Souple, un début de ventre, le torse frisé comme les cheveux. De très belles dents, il le sait
+lucius3||Un gros bébé
+lucius3|100a|1 m 68, 61 kilos. Mince, des mains déjà marquées par le métal
+lalla||Maigre et petite pour son âge, mais elle se remet
+salome||1 m 58, 48 kilos à son arrivée. Trop maigre, les omoplates marquées par les coups. Des mains de potière, larges et adroites
+victor||1 m 76, 78 kilos. Bien nourri, bien bâti, les cuisses d'un cavalier. Le menton de la famille
+juliasevera||1 m 64, 52 kilos. Mince, de petits seins, le cou long. Le menton de la famille, en plus fin
+secundus||Un petit garçon mince et sage
+secundina||1 m 57, 65 kilos. Ronde, les hanches larges, une belle poitrine qu'elle met en valeur. Les yeux très noirs de son père
+cintullus||1 m 70, 100 kilos. Un ventre qui passe devant, des doigts courts, les yeux noirs de la famille
+vindulos|11a|1 m 71, 54 kilos. Il reprend du poids lentement. Des marques sur tout le dos, deux dents cassées, les cheveux qui repoussent blancs
+bellicus|31b|1 m 67, 68 kilos. Un corps de soldat qui s'épaissit : la nuque large, des cicatrices aux jambes, un genou qui craque
+matugenos|15b|1 m 72, 66 kilos. Long et solide, comme son père
+carantillos|11a|Petit et vif, en bonne santé
+carantillos|39c|1 m 66, 70 kilos. Le dos rond du métier, des mains noires et dures, des sourcils épais
+suadugena|15b|En bonne santé, de taille moyenne
+suadugena|65b|1 m 56, 55 kilos. Sèche et droite, les mains toujours chaudes. Il lui reste la moitié de ses dents
+lucius2|14d|Solide, bien nourri, des brûlures aux doigts
+lucius2|39b|1 m 65, 71 kilos. Large et poilu, comme son père au même âge. Il a encore ses cheveux
+cassia|48a|1 m 55, 50 kilos. Petite et droite, peu de poitrine, les doigts tachés d'encre. Des yeux très noirs
+taurina|21a|1 m 66, 57 kilos. Des cuisses de cavalière, le dos droit, de petits seins. La peau hâlée, ce qu'on lui reproche
+severus|21a|1 m 72, 60 kilos. Mince, les épaules étroites, de belles mains
+cintus|22b|1 m 68, 61 kilos. Souple et sec, les cuisses d'un cavalier. Une cicatrice au sourcil. Des yeux très noirs
+philo|97a|1 m 66, 72 kilos. Rond et solide, le torse frisé, les avant-bras brûlés
+lalla|71b|1 m 57, 50 kilos. Mince, de petits seins, les bras secs. Une brûlure ancienne au pied
+secundus|97a|1 m 73, 66 kilos. Mince, les épaules larges, le menton de la famille

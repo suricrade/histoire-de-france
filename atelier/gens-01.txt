@@ -1,22 +1,42 @@
 carantos|Carantos|P|-58|6.1|Le grand-père|||divixta||frene
-divixta|Divixta|P|-53||La grand-mère|||carantos||frene
-cintugnatos|Cintugnatos|P|-31||Le chef de la ferme|carantos|divixta|litugena||frene
-litugena|Litugena|P|-28||Femme de Cintugnatos. Elle aide les bêtes et les gens à naître|||cintugnatos||frene
-vindulos|Vindulos|P|-19||Le petit frère de Cintugnatos, vendeur de fromages|carantos|divixta|nertomara|5.7|frene
-nertomara|Nertomara|P|-20||Fille du passeur, rameuse|||vindulos||frene
-bellicus|Bellicus|P|-9||Le fils aîné|cintugnatos|litugena|||frene;8.2:vetera;9.68:teutoburg;9.9:vetera
-matugenos|Matugenos|P|-2||Le deuxième fils|cintugnatos|litugena|||frene
-suadugena|Suadugena|P|3.2||La petite dernière|cintugnatos|litugena|||frene
-carantillos|Carantillos|P|6.1||Le fils de Vindulos et Nertomara|vindulos|nertomara|||frene
-lucius|Lucius Cassius Faber|M|-22||Bronzier, patron de l'atelier|||prisca||lugdunum
-prisca|Prisca|M|-20||Tient la boutique et les comptes|||lucius||lugdunum
-lucius2|Lucius le Jeune|M|2.05||Le fils des Faber|lucius|prisca|||lugdunum
-cassia|Cassia|M|5.3||La fille des Faber|lucius|prisca|||lugdunum
-philon|Philon|M|-36||Bronzier né à Éphèse|||||lugdunum
-taurus|Caius Julius Taurus|R|-36||Grand propriétaire, prêtre de l'autel|||vitalis||taureau
-vitalis|Julia Vitalis|R|-22||Femme de Taurus, maîtresse du domaine|||taurus||taureau
-severus|Caius Julius Severus|R|-3||Le fils des Taurus|taurus|vitalis|||taureau
-taurina|Julia Taurina|R|2.2||La fille des Taurus|taurus|vitalis|||taureau
-secunda|Secunda|R|-23||Esclave, nourrice de Taurina|||||taureau
-hilarus|Hilarus|R|-30||Esclave au service de Taurus|||||taureau
-cintus|Cintus|R|2.1||Le fils de Secunda||secunda|||taureau
+divixta|Divixta|P|-53|17.5|La grand-mère|||carantos||frene
+cintugnatos|Cintugnatos|P|-31|29.8|Le chef de la ferme|carantos|divixta|litugena||frene
+litugena|Litugena|P|-28|42.5|Femme de Cintugnatos. Elle aide les bêtes et les gens à naître|||cintugnatos||frene
+vindulos|Vindulos|P|-19|44.5|Le petit frère de Cintugnatos, vendeur de fromages|carantos|divixta|nertomara|5.7-10.4|frene
+nertomara|Nertomara|P|-20|58.2|Fille du passeur, rameuse|||vindulos||frene
+bellicus|Bellicus|P|-9|61.5|Le fils aîné|cintugnatos|litugena|ahta||frene;8.2:vetera;9.68:teutoburg;9.9:vetera;15.5:teutoburg;15.8:vetera;21.5:augustodunum;21.7:vetera;33.3:frene
+matugenos|Matugenos|P|-2|52.5|Le deuxième fils|cintugnatos|litugena|||frene;21.4:augustodunum;21.7:frene
+suadugena|Suadugena|P|3.2|88.5|La petite dernière|cintugnatos|litugena|||frene
+carantillos|Carantillos|P|6.1|71.8|Le fils de Vindulos et Nertomara|vindulos|nertomara|samogna||frene;14.2:lugdunum;65.6:frene
+lucius|Lucius Cassius Faber|M|-22|49.5|Bronzier, patron de l'atelier|||prisca||lugdunum
+prisca|Prisca|M|-20|53.5|Tient la boutique et les comptes|||lucius||lugdunum
+lucius2|Lucius le Jeune|M|2.05|65.5|Le fils des Faber|lucius|prisca|||lugdunum
+cassia|Cassia|M|5.3|78.8|La fille des Faber|lucius|prisca|||lugdunum;65.6:frene;66.3:lugdunum
+philon|Philon|M|-36|36.5|Bronzier né à Éphèse|||||lugdunum;30.4:massilia;31:ephese
+taurus|Caius Julius Taurus|R|-36|26.3|Grand propriétaire, prêtre de l'autel|||vitalis||taureau
+vitalis|Julia Vitalis|R|-22|41.6|Femme de Taurus, maîtresse du domaine|||taurus||taureau
+severus|Caius Julius Severus|R|-3|50.5|Le fils des Taurus|taurus|vitalis|||taureau;14.45:vetera;17:taureau;20:augustodunum;21.7:taureau
+taurina|Julia Taurina|R|2.2|70.05|La fille des Taurus|taurus|vitalis|||taureau;17:augustodunum;21.7:taureau
+secunda|Secunda|R|-23|43.5|Esclave, nourrice de Taurina|||||taureau
+hilarus|Hilarus|R|-30||Esclave au service de Taurus||||11.25|taureau
+cintus|Cintus|R|2.1|65.95|Le fils de Secunda|taurus@22b|secunda|||taureau;45:lugdunum
+ahta|Ahta|P|-6|68.5|Une veuve du pays des Frisons, près de la mer du Nord|||bellicus||vetera;33.3:frene
+dannillos|Dannillos|P|20.3|84.6|Fils de Bellicus et d'Ahta|bellicus|ahta|||vetera;33.3:frene;41:gesoriacum;43.6:camulodunum;60.8:londinium;61.2:camulodunum;66.3:frene
+banona|Banona|P|18.5||La fille de Matugenos|matugenos||||frene
+samogna|Samogna|P|10.5|76.5|Femme de Carantillos|||carantillos||lugdunum;65.6:frene
+nertus|Nertus|P|33.4|95.5|Le fils de Carantillos, revenu à la terre|carantillos|samogna|||lugdunum;50:frene
+vinda|Vinda|P|36.4|99.95|La fille de Carantillos|carantillos|samogna|aper||lugdunum;65.6:frene;66.3:lugdunum;90.5:frene
+cintu|Cintu|P|64.3||Le fils de Nertus|nertus||||frene
+divica|Divica|P|66.3||La fille de Nertus|nertus||||frene
+aper|Aper|M|32.4|90.4|Bronzier, fils de Lucius le Jeune|lucius2||vinda||lugdunum;65.6:frene;66.3:lugdunum
+priscilla|Priscilla|M|58.5||La fille d'Aper et de Vinda|aper|vinda|crispus||lugdunum;65.6:frene;66.3:lugdunum;78.2:pompei;79.85:capri;80.1:massilia;80.3:frene;80.9:lugdunum
+philo|Philo|M|62.3||Le fils d'Aper et de Vinda|aper|vinda|||lugdunum;65.6:frene;66.3:lugdunum
+crispus|Crispus|M|55.3|79.8|Marchand à Pompéi|||priscilla||pompei
+lucius3|Lucius, fils de Priscilla|M|80.3||Le fils de Priscilla|crispus|priscilla|||frene;80.9:lugdunum
+lalla|Lalla|M|53.3||Apprentie de l'atelier|||||lugdunum;65.6:frene;66.3:lugdunum
+salome|Salomé|M|53.2||Fille de potier, venue de Galilée|||||lugdunum
+victor|Caius Julius Victor|R|26.3|70.3|Le fils de Severus|severus||||taureau;68.2:vienna;68.37:vesontio;68.5:taureau;70.2:andematunnum
+juliasevera|Julia Severa|R|48.3||La fille de Victor|victor||||taureau;79.2:rome;79.4:taureau
+secundus|Secundus|R|72.3||Le fils de Julia Severa||juliasevera|||taureau
+secundina|Julia Secundina|R|35.3|93.5|La fille de Cintus, marchande de vin|cintus||||lugdunum
+cintullus|Caius Julius Cintullus|R|62.4||Le petit-fils de Cintus||secundina|||lugdunum

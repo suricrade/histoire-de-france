@@ -32,3 +32,15 @@ tekton|judee
 chine|chine
 wang|chine
 autels|rhin
+horoscope|rome
+triomphe|rome
+apotheose|rome|14b
+majeste|rome
+concours|gaule
+claudienne|gaule
+poison|rome
+chretiens|rome
+pompei|pompei
+colisee|rome
+vin|gaule
+calendrier|gaule

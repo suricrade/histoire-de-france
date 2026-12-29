@@ -218,3 +218,39 @@ trousseau|Trousseau de clés|Un gros anneau où l'on accroche toutes ses clés.
 courroie|Courroie|Une bande de cuir qui sert à attacher.
 réfugiés|Réfugié|Quelqu'un qui a dû quitter sa maison pour rester en vie.
 encoches|Encoche|Une petite entaille faite au couteau dans le bois.
+astrologue,astrologues|Astrologue|Quelqu'un qui lit l'avenir dans la position des étoiles et des planètes.
+plaider,plaide|Plaider|Défendre quelqu'un ou une idée devant un juge.
+présure|Présure|Un liquide tiré de l'estomac des veaux. Il fait durcir le lait pour en faire du fromage.
+triomphe|Triomphe|Le grand défilé d'un général vainqueur dans les rues de Rome.
+intendant|Intendant|Celui qui gère une maison ou un domaine pour quelqu'un d'autre.
+éclaireurs|Éclaireur|Un soldat qui marche devant l'armée pour voir le chemin et l'ennemi.
+épieux,épieu|Épieu|Un gros bâton à la pointe de fer, fait pour chasser le sanglier.
+décurion|Décurion|Dans la cavalerie, l'officier qui commande une trentaine d'hommes.
+cohortes,cohorte|Cohorte|Une unité d'environ cinq cents soldats.
+creuset|Creuset|Le pot très résistant dans lequel on fait fondre le métal.
+moralistes|Moraliste|Quelqu'un qui écrit sur la bonne façon de vivre.
+oracles,oracle|Oracle|La réponse d'un dieu à une question, donnée par un prêtre ou un devin.
+alêne|Alêne|Une grosse aiguille à manche, pour percer le cuir.
+préteur|Préteur|À Rome, un magistrat important, juste en dessous du consul.
+poix|Poix|Une pâte noire et collante tirée de la résine de pin. Elle brûle très bien.
+devins,devin|Devin|Quelqu'un qui prétend connaître l'avenir.
+colons|Colon|Un ancien soldat installé avec une terre dans un pays conquis.
+préfet|Préfet|Un haut responsable nommé par l'empereur.
+juriste|Juriste|Un spécialiste des lois.
+cithare|Cithare|Un instrument à cordes, une sorte de grande lyre.
+grâce|Grâce|Le pardon accordé à un condamné par celui qui a le pouvoir.
+phallus|Phallus|Une image de sexe d'homme en érection. Les Romains en mettaient partout, pour porter chance.
+pierres ponces|Pierre ponce|Une pierre de volcan si légère qu'elle flotte sur l'eau.
+amphithéâtre|Amphithéâtre|Un grand bâtiment rond, avec des gradins, pour les combats et les spectacles.
+graffitis|Graffiti|Un mot ou un dessin gravé ou peint sur un mur.
+imbuvable|Imbuvable|Si mauvais qu'on ne peut pas le boire.
+piquette|Piquette|Un vin faible et aigre.
+estrade|Estrade|Un plancher surélevé, pour être vu de tous.
+batelière|Batelière|Une femme qui conduit une barque pour gagner sa vie.
+gonds,gond|Gond|La pièce de métal sur laquelle tourne une porte.
+Frisons,Frise|Frisons|Un peuple du bord de la mer du Nord, dans les Pays-Bas actuels.
+Séquanes|Séquanes|Un peuple gaulois de la région de Besançon.
+Éduens|Éduens|Un grand peuple gaulois de Bourgogne, vieil ami de Rome. Sa capitale est Augustodunum, Autun.
+Boïens|Boïens|Un petit peuple gaulois installé dans le Bourbonnais actuel.
+Allobroges|Allobroges|Le peuple gaulois de Vienne, de Grenoble et de Genève.
+Bretagne|Bretagne|À cette époque, c'est la Grande-Bretagne d'aujourd'hui. La Bretagne française ne s'appelle pas encore comme ça.

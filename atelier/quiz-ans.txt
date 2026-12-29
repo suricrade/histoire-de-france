@@ -149,3 +149,216 @@
 10b|I|Qui suis-je ?|J'ai inauguré l'autel des Trois Gaules;J'ai mené les armées de Rome au cœur de la Germanie;Je suis mort à vingt-neuf ans d'une chute de cheval;Mon frère Tibère a ramené mon corps à pied|Drusus|Germanicus|Agrippa|Caius César|C'est le père de Germanicus. Tibère a fait graver son nom à côté du sien sur le temple de la Concorde.
 10a|I|Qui suis-je ?|On ne sait presque rien de moi, sauf un siège;Je commande un fort de bois au bord de la Lippe;J'ai attendu une nuit d'orage pour faire sortir tout le monde;Mes trompettes ont trompé les Germains|Lucius Caedicius|Marcus Caelius|Velleius Paterculus|Ségeste|Le fort s'appelait Aliso. Frontin, un général qui collectionnait les ruses de guerre, parle aussi de lui.
 10d|C|Sur des tuiles antiques, on a retrouvé tout ça, sauf une chose. Évite l'intrus.|Des comptes d'ouvriers;Des empreintes de chiens;Des empreintes de pieds d'enfants;Des dessins;Des phrases gravées|Le visage peint de l'ouvrier|L'argile fraîche a tout gardé : un chien qui passe, un enfant qui court. Mais presque jamais le visage de ceux qui travaillaient là.
+=10
+10e|Q|Pendant le procès, un homme réclamé comme libre par un citoyen est traité comment ?|Comme un homme libre|Comme un esclave en fuite|Comme un prisonnier de guerre|Comme un témoin gênant|C'est la règle romaine : tant que le juge n'a pas tranché, on penche pour la liberté.
+10e|V|À Rome, un esclave pouvait défendre lui-même sa liberté devant le juge.|faux|Il lui fallait un citoyen qui pose la main sur lui et parle à sa place. On l'appelait l'adsertor.
+=11
+11a|Q|Pourquoi Vindulos dort-il dehors en plein hiver ?|Il ne supporte plus les portes fermées|On manque de place dans la maison|Il surveille les moutons|Le druide le lui a conseillé|Cinq ans dans une cave fermée à clé. Le bruit du loquet suffit à le réveiller en hurlant.
+11a|Q|Qu'apporte Carantillos à son père, pour son front ?|Un bandeau de laine|Un chapeau de paille|Un peu de lait caillé|Une feuille de frêne|D'anciens esclaves cachaient vraiment leur marque. Le poète Martial se moque d'un homme qui la couvrait de mouches en tissu.
+11b|Q|Que répond Divixta quand on lui demande si elle connaît cet homme ?|« Je l'ai fait »|« Je l'ai nourri »|« Je l'ai cherché »|« Je l'ai perdu »|Au tribunal, elle ajoute qu'elle ne sait pas mentir, et que toute la vallée peut le confirmer.
+11b|Q|En cas de doute sur la liberté d'un homme, que recommandait le droit romain ?|De pencher pour la liberté|De tirer au sort|De donner raison au propriétaire|D'attendre dix ans|C'est l'un des beaux côtés du droit romain. Encore fallait-il arriver jusqu'au juge.
+11c|Q|Qui a eu l'idée du beau discours de Taurus au procès ?|Sa femme Vitalis|Son avocat|Le gouverneur|Hilarus|Elle l'a menacé la veille avec la tablette, puis elle lui a montré la seule sortie possible.
+11c|V|Hilarus est puni pour avoir obéi à son maître.|vrai|Il part aux mines, et Taurus ne le regarde même pas. Dans l'Antiquité, l'esclave payait souvent pour les ordres du maître.
+11d|Q|Que fait afficher Auguste en l'an 11, pour montrer qu'il n'a pas peur ?|La position des étoiles à sa naissance|La liste de ses ennemis|Le montant de sa fortune|Son testament complet|En même temps, il interdit de demander à un devin la date d'une mort. Dion Cassius raconte les deux.
+11d|Q|Quel signe Auguste a-t-il fait mettre sur ses pièces ?|Le Capricorne|Le Lion|Le Taureau|Le Scorpion|On en a retrouvé beaucoup. Il était pourtant né fin septembre : les spécialistes en discutent encore.
+11d|I|Qui suis-je ?|Je suis un animal imaginaire, moitié chèvre, moitié poisson;Je suis dans le ciel;Un empereur m'a choisi pour ses pièces;Je suis un signe du zodiaque|Le Capricorne|Le Verseau|Le Bélier|Le Sagittaire|Pour les Romains, l'horoscope d'un empereur était presque un secret d'État.
+=12-13
+12a|Q|Avec quoi les paysans paient-ils l'atelier de Lucius ?|Des œufs, de la laine, du jambon|Des pièces d'argent|Des journées de travail à la forge|Des peaux de bœufs|Dans les campagnes, beaucoup d'affaires se réglaient sans argent.
+12a|Q|Comment Vindulos retrouve-t-il les villages des autres prisonniers ?|Il se souvient de tout ce qu'ils racontaient|Il a volé le registre du domaine|Il suit les bornes de la route|Il demande aux soldats|La couleur d'une grange, le nom d'un chien. Pendant cinq ans, il a écouté.
+12b|Q|Que fait Tibère devant Auguste, en plein triomphe ?|Il descend du char et s'agenouille|Il lui tend sa couronne d'or|Il le fait monter à côté de lui|Il lui offre un prisonnier|Suétone le raconte. Le message est clair : le vainqueur, c'est lui, mais le chef, c'est toujours Auguste.
+12b|Q|Quel cadeau Tibère fait-il à Bato, le chef révolté des Balkans ?|Une maison à Ravenne|Un commandement à Rome|Une statue sur le Forum|La citoyenneté|Bato l'avait un jour laissé sortir d'un piège. D'habitude, le chef vaincu finissait étranglé.
+12b|Q|Où est né Caligula, d'après les archives vérifiées par Suétone ?|À Antium, au bord de la mer|À Lugdunum|À Rome, au palais|Dans un camp du Rhin|De son temps, on racontait déjà qu'il était né dans un camp ou près de Coblence. Suétone a vérifié.
+12b|V|Pendant un triomphe, le visage du général était peint en rouge.|vrai|Comme la statue de Jupiter. Le temps d'une journée, il ressemblait à un dieu.
+12b|O|Remets ce défilé dans l'ordre : que voit-on passer d'abord ?|Le butin et les prisonniers;Le général sur son char;Ses soldats qui chantent;La foule qui rentre chez elle|Les soldats avaient le droit de chanter des chansons très grossières sur leur chef, ce jour-là.
+=14
+14a|Q|Que veut dire « Caligula » ?|Petite chaussure de soldat|Petit cheval|Petit empereur|Petit lion|Les caligae étaient les sandales cloutées des légionnaires. On l'habillait comme eux au camp.
+14a|Q|Comment Taurina calme-t-elle le petit Caius ?|Elle lui montre une jument|Elle lui chante une chanson|Elle lui donne du miel|Elle lui prête ses noix|Il a mal aux dents, et onze personnes courent autour de lui. Elle, elle l'emmène à l'écurie.
+14b|Q|Sur son lit de mort, à quoi Auguste compare-t-il sa vie ?|À une comédie bien jouée|À un long voyage en mer|À une guerre gagnée|À une maison en brique|« Si la pièce vous a plu, applaudissez. » Les acteurs grecs finissaient comme ça.
+14b|Q|D'après la rumeur, avec quels fruits Livie aurait-elle empoisonné Auguste ?|Des figues|Des prunes|Des cerises|Des pommes|Dion Cassius le rapporte sans y croire vraiment. Rien ne le prouve.
+14b|Q|Quel est « le premier crime du nouveau règne », selon Tacite ?|Le meurtre d'Agrippa Postumus|La mort de Germanicus|L'exil d'Ovide|Le massacre de Vetera|C'était le dernier petit-fils d'Auguste encore vivant. Tibère a juré qu'il n'avait rien ordonné.
+14b|I|Qui suis-je ?|Mon vrai nom était Octave;Mon grand-oncle a été tué par des sénateurs;J'ai gouverné plus de quarante ans;Un mois de l'année porte encore mon nom|Auguste|Tibère|Jules César|Agrippa|Le mois d'août s'appelait Sextilis. On lui a donné son nom de son vivant.
+14c|Q|Pourquoi les légions du Rhin se révoltent-elles en 14 ?|Leur service ne finit jamais|On veut les envoyer en Afrique|Elles refusent un général gaulois|On a interdit le vin|On avait promis seize ou vingt ans. Certains en faisaient trente, et la solde était maigre.
+14c|Q|Un vieux soldat met les doigts de son chef dans sa bouche. Pour lui montrer quoi ?|Qu'il n'a plus de dents|Qu'il a de la fièvre|Que le pain est trop dur|Qu'on lui a coupé la langue|Tacite raconte la scène. Une façon de dire : regarde depuis combien de temps je sers.
+14c|Q|Que dit un soldat à Germanicus, qui menace de se tuer ?|« Prends la mienne, elle coupe mieux »|« Vive l'empereur Germanicus »|« Attends la fin du mois »|« Fais-le, on te suivra »|Il s'appelait Calusidius. Même ses camarades ont trouvé qu'il allait trop loin.
+14d|V|Les statues d'Auguste le montraient vieux à la fin de sa vie.|faux|Il est resté jeune sur toutes ses statues jusqu'à sa mort, à presque soixante-seize ans.
+=15-20
+15a|Q|Six ans après la bataille, que trouve Germanicus dans la forêt de Teutoburg ?|Des os blanchis sur le chemin|Des tombes bien rangées|Un village germain tout neuf|Un temple aux morts romains|Personne n'était revenu enterrer les trois légions. Il a posé lui-même la première motte de terre.
+15a|Q|Que laisse Bellicus sur la pierre pour son ami mort ?|Quarante et une pièces|Une cuillère en bois|Son casque|Une galette d'orge|C'est ce que Dannos lui devait. « C'est toi qui me devais », lui dit-il.
+15a|V|Un soldat romain avait le droit de se marier pendant son service.|faux|C'était interdit, et beaucoup avaient quand même une femme et des enfants près du camp.
+15b|Q|Divixta avait menti une seule fois dans sa vie, ou presque. À propos de quoi ?|Elle croyait Vindulos mort|Elle n'aimait pas la bière|Elle avait cassé le chaudron|Elle savait lire|Nertomara lui avait posé la question. Elle s'était mise à tousser.
+15b|Q|Où meurt Germanicus, en l'an 19 ?|À Antioche, en Syrie|À Rome, au palais|Sur le Rhin, au combat|À Lugdunum, de la peste|Il avait trente-trois ans. Beaucoup ont cru au poison, et personne ne l'a prouvé.
+15b|Q|À Rome, comment la foule montre-t-elle sa colère à la mort de Germanicus ?|Elle jette des pierres sur les temples|Elle brûle le palais|Elle ferme les bains un an|Elle refuse de payer l'impôt|Une façon de punir les dieux de ne pas l'avoir protégé.
+15b|I|Qui suis-je ?|Je suis mort loin de Rome, à trente-trois ans;Mon surnom vient des victoires de mon père contre un peuple du nord;Ma femme s'appelle Agrippine;Mon fils portait de toutes petites chaussures de soldat|Germanicus|Tibère|Drusus|Varus|L'homme le plus aimé de son temps. Son frère, celui qui boite, deviendra célèbre d'une autre façon.
+=21
+21a|Q|Quelle est la première cause de la révolte gauloise de l'an 21 ?|Les dettes et l'impôt|La religion des druides|Le recrutement de soldats|Le prix du vin|Tacite le dit clairement : l'impôt sans fin et les intérêts écrasants.
+21a|Q|Que conseille Vitalis à son mari face à la révolte ?|De ne rien faire, et d'attendre|De prêter ses chevaux aux révoltés|De tout avouer au gouverneur|De s'enfuir en Italie|Elle a fait le compte des épées. Il allait décider la même chose, et ça le vexe.
+21b|Q|Que faisait la jeunesse noble de Gaule à Augustodunum ?|Des études|Son service militaire|Des courses de chevaux|Du commerce de vin|C'était la grande école du pays. Sacrovir a pris les élèves en otage pour tenir leurs pères.
+21b|Q|Comment les Romains viennent-ils à bout des gladiateurs tout en fer ?|À coups de hache et de pioche|Avec de l'eau bouillante|En creusant des fossés|En les laissant s'épuiser|« Comme pour abattre un mur », écrit Tacite. Une fois tombés, ils ne pouvaient plus se relever.
+21b|Q|Qu'est-ce que Bellicus perd en sauvant son frère ?|La citoyenneté romaine|Deux doigts de plus|Sa solde de l'année|Sa place dans la cavalerie|Son nom était sur la liste du général. Il ne le dit pas à Matugenos.
+21c|Q|Comment finit Sacrovir ?|Il se tue, et sa maison brûle|Il est jugé à Rome|Il s'enfuit en Bretagne|Il est livré par ses soldats|Ses compagnons se sont tués les uns les autres dans une villa près d'Autun.
+21c|V|Sur l'arc de triomphe d'Orange, on peut lire le nom de Sacrovir.|vrai|Il est gravé sur un bouclier. On discute encore de la date exacte du monument.
+21c|C|Lesquels sont de vrais peuples de Gaule ? Évite l'intrus.|Les Éduens;Les Trévires;Les Séquanes;Les Allobroges;Les Boïens|Les Étrusques|Les Étrusques vivaient en Italie, avant les Romains.
+=22-29
+22a|Q|Sous Tibère, que gagne celui qui dénonce quelqu'un ?|Une part des biens du condamné|Une place au Sénat|Une année sans impôt|Un esclave public|C'est devenu un métier. On appelait ces gens des délateurs.
+22a|Q|Où des sénateurs se cachent-ils pour espionner un ami de Germanicus ?|Entre le toit et le plafond|Sous son lit|Dans une jarre à vin|Derrière une statue|Trois sénateurs, l'oreille contre les fentes. Leur victime est morte au jour de l'an.
+22a|Q|Sur quelle île Tibère se retire-t-il pour ne plus voir personne ?|Capri|Rhodes|La Corse|La Sicile|Il quitte Rome en 26. Il gouverne par lettres, et les lettres passent par Séjan.
+22a|Q|Qu'est-il arrivé aux livres de Cremutius Cordus ?|Sa fille en a sauvé des copies|Ils ont tous disparu en fumée|Tibère les a gardés pour lui|On les a cachés en Gaule|Il avait loué les assassins de César. On a brûlé ses livres, et ils ont eu encore plus de lecteurs.
+22b|Q|Quel nom de famille prend un esclave libéré ?|Celui de son ancien maître|Celui de sa mère|Celui de sa ville|Celui du magistrat|Cintus devient Caius Julius Cintus. Personne au bureau ne remarque que c'est vraiment le nom de son père.
+22b|V|Un maître pouvait léguer à son fils un esclave qui était en réalité son demi-frère.|vrai|L'enfant d'une esclave naissait esclave, quel que soit le père. Ça arrivait souvent.
+22c|Q|Que veut dire Aremos, le nom de l'enfant mort ?|Le premier|Le petit|Le pressé|L'aimé|« Je trouvais qu'il avait l'air pressé », explique Cintugnatos.
+22c|Q|Que retrouve-t-on dans le vieux pot de Cintugnatos ?|Une moitié de pièce|Une dette signée|Un dé en os|Une mèche de cheveux|Celle du percepteur, gardée vingt-huit ans.
+=30
+30a|Q|Quel gouverneur romain fait exécuter Jésus ?|Ponce Pilate|Hérode Antipas|Quintilius Varus|Séjan|Tacite et Flavius Josèphe le nomment tous les deux.
+30a|Q|De quoi meurt un crucifié, en général ?|Il n'arrive plus à respirer|Il se vide de son sang|Il meurt de faim|Il est frappé par une lance|Il doit pousser sur ses pieds pour prendre de l'air. Quand il n'a plus de force, c'est fini.
+30a|Q|D'après les Évangiles, qui voit Jésus la première après sa mort ?|Marie Madeleine|Sa mère Marie|Pierre|Ponce Pilate|Elle l'aurait d'abord pris pour le jardinier.
+30a|V|Les Évangiles ont été écrits l'année de la mort de Jésus.|faux|Ils datent de quarante à soixante-dix ans plus tard. C'est pour ça que les historiens les comparent avec prudence.
+30a|Q|Qu'écrit-on au-dessus de la croix de Jésus ?|« Roi des Juifs »|« Ennemi de César »|« Voleur »|« Faux prophète »|Le motif de la condamnation. Pour Rome, se dire roi, c'était se révolter.
+30b|Q|Quel est le vrai nom de Philon ?|Eirénaios|Éphésios|Alexandros|Philippos|« Le pacifique ». Ça a donné Irénée. Il avait attendu vingt-six ans pour le dire.
+30b|Q|Qu'est-ce que Philon emporte en partant ?|La clé de l'atelier|Une statue d'Auguste|Le marteau de Lucius|Le livre de comptes|Celle que Lucius lui avait donnée le jour où il était devenu libre.
+30b|V|Au printemps, on recommençait à naviguer en Méditerranée après des mois d'arrêt.|vrai|On évitait la mer de novembre à mars : trop de tempêtes, pas assez de ciel clair pour se diriger.
+=31-38
+31a|Q|Comment Tibère se débarrasse-t-il de Séjan ?|Par une longue lettre lue au Sénat|Par un duel sur le Forum|En l'invitant à Capri|En l'envoyant sur le Rhin|Elle commence gentiment, et finit par un ordre d'arrestation. Autour de lui, les bancs se sont vidés.
+31a|Q|Que fait-on avec le bronze des statues de Séjan ?|Des casseroles et des pots de chambre|Des pièces de monnaie|Des boucliers|Une statue de Tibère|C'est le poète Juvénal qui s'en amuse.
+31a|Q|Comment la foule appelle-t-elle Caligula, à son arrivée au pouvoir ?|« Mon poussin »|« Mon lion »|« Petit César »|« Le sauveur »|Et aussi « notre étoile ». Suétone a fait la liste de tous ces petits noms.
+31b|Q|En quoi les Frisons payaient-ils l'impôt à Rome ?|En peaux de bœufs|En poisson séché|En ambre|En chevaux|Quand un officier a voulu des peaux grandes comme celles des taureaux sauvages, ils se sont révoltés.
+31b|Q|Que répond Bellicus quand on lui demande où est sa citoyenneté ?|« Ils ont perdu mon nom »|« Je l'ai refusée »|« Je l'aurai l'an prochain »|« Je l'ai vendue »|Il ment pour protéger son frère. À cette date, d'ailleurs, rien n'était garanti à un auxiliaire.
+31a|O|Remets ces maîtres de Rome dans l'ordre.|Jules César;Auguste;Tibère;Caligula|César n'a jamais été empereur, mais c'est son nom que tous les autres ont pris.
+31a|I|Qui suis-je ?|J'ai été un grand général, et un homme triste;On m'a forcé à divorcer de la femme que j'aimais;J'ai fini ma vie sur une île;J'ai laissé les caisses de Rome pleines|Tibère|Auguste|Séjan|Germanicus|À sa mort, la foule criait : « Au Tibre ! »
+=39-40
+39a|Q|Que vend Caligula aux enchères à Lyon ?|Les meubles de sa famille|Des prisonniers germains|Des terres gauloises|Des places au Sénat|Il en a fait venir tant de Rome qu'il manquait de charrettes pour transporter le pain.
+39a|Q|Pourquoi Severus achète-t-il treize vieux lits ?|Il s'est endormi, et sa tête hochait|Il voulait plaire à l'empereur|Il les a pris pour des tables|Sa sœur le lui avait demandé|C'est arrivé à un vrai sénateur, Aponius Saturninus.
+39a|Q|Quelle folie Caligula fait-il pour son cheval préféré ?|Une écurie de marbre|Un tombeau en or|Une ville à son nom|Un bateau privé|Avec une mangeoire en ivoire. On racontait même qu'il voulait le nommer consul.
+39b|Q|Au concours de Lyon, comment les plus mauvais effacent-ils leur texte ?|Avec la langue|Avec du sable|Avec leur toge|Avec du vin|Ou avec une éponge. Sinon, c'était le bâton, ou la rivière.
+39b|Q|Qui sort Severus de l'eau glacée ?|Nertomara|Lucius le Jeune|Taurina|Un soldat|Elle a reconnu le menton de Taurus. Elle lui a quand même donné son manteau.
+39c|Q|Que répond le cordonnier quand Caligula lui demande ce qu'il voit ?|Une grosse bêtise|Un dieu vivant|Un acteur mal payé|Un homme perdu|Dion Cassius a gardé la réplique. Le cordonnier n'a pas été puni.
+39c|Q|En quoi Caligula est-il déguisé ce jour-là ?|En Jupiter|En Hercule|En Mars|En Neptune|Barbe en or et éclair à la main. Il lui arrivait aussi de se déguiser en Vénus.
+39c|V|Caligula a puni de mort le cordonnier qui avait ri de lui.|faux|Il l'a laissé partir. D'après Dion Cassius, les puissants supportent mieux la franchise des petites gens.
+=41-47
+41a|Q|Où un garde trouve-t-il Claude, le jour de la mort de Caligula ?|Derrière un rideau|Sous une table|Dans les cuisines|Au théâtre|Ses pieds dépassaient. Il a cru qu'on venait le tuer.
+41a|Q|Dans quelle ville Claude est-il né ?|Lyon|Rome|Marseille|Trèves|Le 1ᵉʳ août de l'an 10 avant notre ère. C'est le premier empereur né hors d'Italie.
+41a|Q|Sur quel peuple Claude avait-il écrit une grande histoire ?|Les Étrusques|Les Gaulois|Les Germains|Les Égyptiens|Vingt livres, tous perdus. C'est un crève-cœur pour les historiens.
+41b|Q|Que crient les soldats à Narcisse, l'ancien esclave venu leur parler ?|Le cri des Saturnales|Le nom de César|Le cri de guerre gaulois|Une chanson de triomphe|« Io Saturnalia ! » C'est la fête où les esclaves commandent. Ils ont tellement ri qu'ils ont embarqué.
+41b|Q|Combien de temps Claude reste-t-il en Bretagne pour sa conquête ?|Seize jours|Six mois|Deux ans|Une seule nuit|Avec des éléphants. À Rome, il a quand même eu son triomphe.
+41c|Q|D'après Vinda, que veulent dire les lettres FUG sur le front de son grand-père ?|Fromage, avec une faute|Frêne|Fugitif|Fils de Gaulois|« C'est exactement ça, ils ont fait une faute. » C'était en vrai le début de fugitivus.
+41c|V|À cette époque, le mot « Bretagne » désigne la Grande-Bretagne.|vrai|Notre Bretagne s'appelait l'Armorique. Elle a pris ce nom plusieurs siècles après, avec des gens venus de l'île.
+41a|I|Qui suis-je ?|Ma mère disait que j'étais une ébauche;Je boite et je lis tout le temps;Je suis né en Gaule;Des soldats m'ont fait empereur malgré moi|Claude|Caligula|Narcisse|Germanicus|Il régnera treize ans. L'homme qui lui donnait trois mois s'est trompé.
+=48
+48a|Q|Où a-t-on retrouvé la Table de Claude, en 1528 ?|Dans une vigne à Lyon|Au fond de la Saône|Sous une église à Rome|Dans un grenier à Autun|À la Croix-Rousse. On la voit aujourd'hui au musée Lugdunum.
+48a|Q|Que demande Claude dans son discours au Sénat ?|Que des Gaulois deviennent sénateurs|Que les druides soient libres|Que Lyon soit capitale|Que l'impôt gaulois baisse|Les sénateurs étaient furieux. Il a gagné quand même.
+48a|V|Dans son discours gravé, Claude se dit à lui-même d'en venir au fait.|vrai|« Il est temps, Claude, de montrer où tu veux en venir. » Tacite a coupé ce passage, mais le bronze l'a gardé.
+48b|Q|Quel argument Claude utilise-t-il pour défendre les Gaulois ?|Rome a toujours accueilli des étrangers|Les Gaulois sont plus riches|Les dieux l'ont demandé|César l'avait promis|Il rappelle que les premiers rois de Rome venaient d'ailleurs, et ses propres ancêtres aussi.
+48b|Q|Quel peuple gaulois obtient ce droit le premier ?|Les Éduens|Les Arvernes|Les Parisii|Les Allobroges|C'étaient les plus vieux amis de Rome en Gaule. Leur ville, c'est Autun.
+48b|Q|Pourquoi Cintus, très riche, ne pourra-t-il jamais être sénateur ?|Il a été esclave|Il est né hors d'Italie|Il vend du vin|Il ne sait pas le grec|Un affranchi ne pouvait pas occuper ces fonctions. Pour ses petits-enfants, c'était possible.
+48b|C|Tous ces mots français viennent du gaulois, sauf un. Évite l'intrus.|Chêne;Mouton;Charrue;Ruche;Boue|Fromage|« Fromage » vient du latin formaticus, « mis en forme ». Il nous reste une centaine de mots gaulois.
+=49-58
+49a|Q|Aper est citoyen, Vinda non. Que deviendront leurs enfants, pour Rome ?|Ils ne seront pas citoyens|Ils seront à moitié citoyens|Ils seront esclaves|Ils choisiront à vingt ans|Sans « droit de mariage », l'enfant prend le moins bon des deux statuts.
+49b|Q|Avec quel plat Claude aurait-il été empoisonné ?|Des champignons|Des huîtres|Un gâteau au miel|Du sanglier|Néron s'en moquera : il appelait les champignons « le plat des dieux », puisque Claude était devenu un dieu.
+49b|Q|Quel lien y avait-il entre Claude et Agrippine avant leur mariage ?|C'était sa nièce|C'était sa cousine|C'était sa belle-mère|Aucun lien|Il a fallu changer la loi pour les marier.
+49b|Q|Quel mot de passe Néron donne-t-il le premier soir de son règne ?|« La meilleure des mères »|« Vive le poète »|« La paix pour tous »|« Britannicus »|Suétone et Tacite le notent tous les deux. La suite le rend encore plus étrange.
+49b|Q|Quel philosophe élève et conseille le jeune Néron ?|Sénèque|Épictète|Aristote|Platon|Il parlait de sagesse et il était l'un des hommes les plus riches de Rome.
+49c|Q|Quelles rivières un général veut-il relier par un canal, en 58 ?|La Moselle et la Saône|La Loire et la Seine|Le Rhône et la Garonne|Le Rhin et le Danube|On serait allé en bateau de la Méditerranée à la mer du Nord. Ce canal existe depuis le dix-neuvième siècle.
+49c|V|César a écrit qu'on ne voit pas dans quel sens coule la Saône.|vrai|« Avec une lenteur incroyable », dit-il. Nertomara, elle, savait attendre.
+49b|O|Remets ces empereurs dans l'ordre.|Tibère;Caligula;Claude;Néron|Ils sont tous de la même famille, celle d'Auguste et de Livie.
+=59-63
+59a|Q|Comment Néron essaie-t-il d'abord de tuer sa mère ?|Avec un bateau truqué|Avec un serpent|En brûlant sa maison|En l'exilant sur une île|Le plafond devait tomber et la coque s'ouvrir. Elle est rentrée à la nage.
+59a|Q|Qui écrit la lettre qui justifie le meurtre d'Agrippine ?|Sénèque|Burrus|Tacite|Octavie|Le philosophe a mis son talent au service du crime. On le lui a beaucoup reproché.
+60a|Q|Quel peuple Boudicca dirige-t-elle ?|Les Icènes|Les Frisons|Les Éduens|Les Chérusques|Ils vivaient dans l'est de l'Angleterre. Elle a brûlé Colchester, Londres et Saint Albans.
+60a|Q|Que voit-on encore sous les rues de Londres ?|Une couche de terre rouge, brûlée|Le char de Boudicca|Un mur couvert d'os|Un pont en pierre|C'est la ville incendiée en 60 ou 61. Les archéologues la reconnaissent tout de suite.
+60a|Q|Pourquoi les Bretons n'arrivent-ils pas à fuir après leur défaite ?|Leurs propres chariots bloquent la route|La rivière est en crue|Il fait nuit|Les Romains ont creusé un fossé|Ils avaient amené leurs familles pour voir la victoire.
+61a|Q|Pourquoi exécute-t-on les quatre cents esclaves de Pedanius ?|L'un d'eux a tué leur maître|Ils ont refusé de travailler|Ils étaient chrétiens|Ils ont mis le feu|La règle voulait que tous ceux qui dormaient sous le toit meurent, enfants compris.
+61a|V|Tout le peuple de Rome approuvait l'exécution des quatre cents esclaves.|faux|La foule s'est révoltée, avec des pierres et des torches. Néron a fait venir l'armée.
+61a|I|Qui suis-je ?|Mon mari avait laissé la moitié de ses biens à Rome;On m'a fouettée devant mon peuple;Je suis montée sur mon char avec mes filles;J'ai brûlé Londres|Boudicca|Agrippine|Messaline|Éponine|Une statue d'elle et de ses filles se dresse aujourd'hui à Londres, au bord de la Tamise.
+=64-65
+64a|Q|Où était Néron quand Rome a commencé à brûler ?|À Antium, au bord de la mer|Sur le toit de son palais|En Grèce, à un concours|À Lugdunum|Il est revenu en vitesse. L'histoire du chant devant les flammes n'était déjà qu'une rumeur à l'époque.
+64a|Q|Qui Néron accuse-t-il de l'incendie ?|Les chrétiens|Les Gaulois|Les sénateurs|Les vigiles|C'est la première fois qu'ils apparaissent dans un texte romain sur Rome. Tacite ne les aimait pas, mais il les plaint.
+64a|Q|Que fait construire Néron sur les quartiers brûlés ?|Une maison couverte d'or|Le Colisée|Un temple au feu|Une école d'éloquence|Avec un lac, et une statue de lui de trente mètres. « Enfin, je vais être logé comme un homme. »
+65a|Q|Combien de temps faut-il pour que Lyon brûle ?|Une nuit|Six jours|Une semaine|Un mois|« Une nuit a séparé une très grande ville de rien du tout », écrit Sénèque.
+65a|Q|Combien Néron envoie-t-il à Lyon pour reconstruire ?|Quatre millions de sesterces|Cent mille sesterces|Un milliard de sesterces|Rien du tout|C'est la somme que Lyon avait envoyée à Rome après son incendie à elle.
+65a|Q|Pourquoi Lucius le Jeune retourne-t-il dans la forge en feu ?|Pour sortir l'apprentie|Pour sauver les comptes|Pour prendre la statue|Pour fermer la porte|Elle s'appelle Lalla. Elle dormait derrière, et personne n'y avait pensé.
+65b|Q|Que répond Taurina quand on lui demande combien on lui doit ?|« Rien, c'est nous qui n'avions pas fini de payer »|« Un tiers en plus, comme d'habitude »|« La moitié de la prochaine récolte »|« Un merci suffira »|La fille de Taurus sait d'où vient la fortune de sa famille.
+64a|V|Dans l'incendie de 64, les quatorze quartiers de Rome ont tous été touchés.|faux|Quatre sont restés intacts. Trois ont été entièrement détruits, et sept très abîmés.
+=66-67
+66a|Q|Que reçoit un soldat auxiliaire au bout de vingt-cinq ans ?|La citoyenneté romaine|Une ferme en Italie|Une rente à vie|Un cheval|Pour lui et pour ses enfants. C'est gravé sur deux plaques de bronze.
+66a|Q|Combien de témoins mettent leur sceau sur un diplôme militaire ?|Sept|Deux|Trois|Douze|On connaît beaucoup de leurs noms. Ce sont souvent d'anciens soldats.
+66a|Q|Pourquoi beaucoup de nouveaux citoyens s'appellent-ils Tiberius Claudius ?|Ils prennent le nom de l'empereur|C'est le nom de leur légion|C'est un nom gaulois courant|Leur général s'appelait comme ça|Un nom romain raconte souvent qui a donné la citoyenneté à la famille.
+66a|Q|Que grave Dannillos au dos de son diplôme ?|Le nom de son père|La date de sa blessure|Le nom de son général|Une cuillère|Bellicus n'avait jamais eu le sien.
+66a|V|En Grèce, Néron a gagné une course de chars dans laquelle il était tombé.|vrai|On lui a donné la couronne quand même. Il est rentré avec mille huit cent huit couronnes.
+66a|Q|Pourquoi Bellicus n'avait-il jamais dit la vérité à son frère ?|Pour qu'il ne se sente pas en dette|Parce qu'il en avait honte|Pour ne pas être puni|Parce qu'il l'avait oubliée|« L'autre aurait passé sa vie à rembourser », explique Ahta.
+=68
+68a|Q|Qu'est-ce qui vexe le plus Néron dans les paroles de Vindex ?|Qu'il joue mal de la cithare|Qu'il a tué sa mère|Qu'il a brûlé Rome|Qu'il est trop gros|Suétone raconte qu'il demandait à tout le monde s'ils connaissaient un meilleur musicien.
+68a|Q|Quel était le métier de Vindex avant sa révolte ?|Gouverneur en Gaule|Chef des gardes de Néron|Marchand de vin|Prêtre de l'autel|Il descendait de rois gaulois, et son père était déjà sénateur.
+68a|Q|Près de quelle ville Vindex est-il battu ?|Besançon|Lyon|Reims|Autun|Vesontio, en latin. La bataille semble avoir commencé sans que les chefs l'aient voulu.
+68a|V|Si Vindex avait attendu un mois, il aurait vu la chute de Néron.|vrai|Il se tue en mai, Néron meurt le 9 juin.
+68b|Q|Quelle phrase Néron répète-t-il avant de mourir ?|« Quel artiste va mourir avec moi ! »|« Rome m'oubliera vite ! »|« J'ai perdu ma journée ! »|« Toi aussi, mon fils ! »|Il est mort à trente ans, dans la maison d'un ancien esclave.
+68b|Q|Combien de temps Néron a-t-il régné ?|Presque quatorze ans|Quatre ans|Trente ans|Un an et demi|D'octobre 54 à juin 68. Avec lui, la famille d'Auguste s'arrête.
+68b|Q|Que voit-on apparaître en Orient après la mort de Néron ?|De faux Néron|Des temples de Néron|Son fils caché|Son fantôme|Au moins trois hommes se sont fait passer pour lui, et des gens les ont suivis.
+68b|C|Tous ces noms ont été empereurs, sauf un. Évite l'intrus.|Tibère;Caligula;Claude;Néron;Galba|Séjan|Séjan a commandé la garde et presque tout le reste, mais jamais l'Empire.
+=69
+69a|Q|Comment les habitants de Vienne sauvent-ils leur ville ?|Ils supplient à genoux sur la route|Ils inondent la vallée|Ils ferment les portes|Ils attaquent de nuit|Avec des bandeaux blancs et leurs enfants devant eux. Et sans doute beaucoup d'argent pour le général.
+69a|Q|Combien Valens donne-t-il à chaque soldat pour qu'il épargne Vienne ?|Trois cents sesterces|Dix sesterces|Trois mille sesterces|Un bœuf|À ce prix, dit Tacite, ils ont trouvé soudain que la ville était très respectable.
+69b|Q|Que font les bêtes de l'arène devant Mariccus ?|Elles ne le touchent pas|Elles s'enfuient|Elles l'attaquent toutes|Elles se battent entre elles|La foule l'a cru invulnérable. Vitellius l'a fait tuer par des soldats.
+69b|Q|Que promettait Mariccus aux paysans ?|De libérer les Gaules|De les emmener en Germanie|De leur donner Rome|De faire pleuvoir|Il rassembla huit mille personnes. Tacite lui consacre à peine quelques lignes.
+69c|O|Remets les quatre empereurs de l'an 69 dans l'ordre.|Galba;Othon;Vitellius;Vespasien|Un vieux, un élégant, un gourmand, un paysan. Seul le dernier restera.
+69c|Q|Quelle phrase coûte la vie à Galba ?|« Je choisis mes soldats, je ne les achète pas »|« Rome n'a pas besoin de soldats »|« Je ne crains que les dieux »|« Un empereur ne s'excuse pas »|Les gardes attendaient la prime promise. Ils l'ont tué deux semaines après.
+69c|Q|Pourquoi Othon se tue-t-il alors qu'il a encore une armée ?|Pour arrêter la guerre|Parce qu'il est malade|Parce que sa femme l'a quitté|Pour échapper à un procès|« C'est trop cher pour un seul homme. » Il avait régné trois mois.
+69c|Q|Pendant les combats dans Rome, que fait une partie de la foule ?|Elle applaudit comme au cirque|Elle prie dans les temples|Elle éteint les incendies|Elle prend les armes|C'était la fête des Saturnales. Tacite en a été horrifié.
+69c|I|Qui suis-je ?|Mon grand-père encaissait des dettes;J'ai un accent et une tête de paysan;J'assiégeais Jérusalem quand on m'a choisi;Je suis le dernier empereur de l'an 69|Vespasien|Titus|Othon|Vitellius|Il a remis les comptes de Rome en ordre. Et il a fait construire quelque chose de très grand.
+=70
+70a|Q|De qui Julius Sabinus prétend-il descendre ?|De Jules César|De Vercingétorix|D'Hercule|D'Auguste|Son arrière-grand-mère aurait plu à César pendant la guerre des Gaules.
+70a|Q|Comment Sabinus fait-il croire à sa mort ?|Il brûle sa maison de campagne|Il jette un casque dans la rivière|Il échange ses habits avec un mort|Il fait graver sa tombe|Tout le monde a cru qu'il s'était tué dedans.
+70a|Q|Pourquoi les peuples gaulois votent-ils la paix à Reims ?|Personne n'est d'accord sur le chef|Ils ont peur des Bretons|Ils n'ont pas d'épées|Rome a baissé l'impôt|Si on gagne, qui commande ? Et où sera la capitale ? La question a suffi.
+70a|Q|Comment Julia Severa comprend-elle que Sabinus est vivant ?|Au visage d'Éponine|Par une lettre anonyme|En suivant un serviteur|En voyant de la fumée|Une lampe qui s'allume, et qu'on éteint aussitôt.
+70b|Q|Quel monument de Jérusalem brûle en 70 ?|Le Temple|Le palais de Pilate|Le tombeau de Jésus|La bibliothèque|Il n'a jamais été reconstruit. Le mur des Lamentations est un reste de son esplanade.
+70b|Q|Qui commande l'armée romaine devant Jérusalem ?|Titus|Domitien|Agricola|Trajan|Son père, Vespasien, venait de partir pour devenir empereur.
+70b|Q|Grâce à quel écrivain connaît-on le siège de Jérusalem ?|Flavius Josèphe|Tite-Live|Sénèque|Suétone|Il était juif, il s'était battu contre Rome, puis il a changé de camp. À lire avec prudence.
+70b|V|L'historien Josèphe a vu lui-même le siège de Jérusalem.|vrai|Il était dans le camp romain, et il servait d'interprète.
+=71-78
+71a|Q|Comment Éponine cache-t-elle sa grossesse ?|Une pommade la fait gonfler de partout|Elle porte trois manteaux|Elle ne sort plus de chez elle|Elle part en voyage|C'était une pommade pour rougir les cheveux. Plutarque trouvait la ruse géniale.
+71a|Q|Combien d'anciens esclaves connaissent le secret de la cachette ?|Deux|Aucun|Sept|Vingt|Ils auraient pu devenir riches en parlant. Ils n'ont rien dit.
+71a|Q|Sur quoi Vespasien met-il un impôt, au grand dégoût de son fils ?|L'urine|Les perruques|Les enterrements|Les chiens|Elle servait à laver et à tanner. « L'argent n'a pas d'odeur » vient de là.
+71b|Q|Pourquoi Salomé siffle-t-elle sur les marchés ?|Au cas où quelqu'un répondrait|Pour faire fuir les acheteurs|Pour appeler un chien|Pour se donner du courage|C'est ce qu'on faisait dans son village quand on perdait quelqu'un dans la foule.
+71b|V|Après la chute de Jérusalem, les prisonniers étaient si nombreux que leur prix s'est effondré.|vrai|Flavius Josèphe parle de quatre-vingt-dix-sept mille captifs.
+71c|Q|Pourquoi ne reste-t-il aucun texte des druides ?|Ils refusaient d'écrire leur savoir|Les Romains ont tout brûlé|On ne sait pas lire leur écriture|Ils écrivaient sur du bois|César le dit déjà. Ils apprenaient tout par cœur, pendant vingt ans.
+71c|Q|Qui sauve la récitation des noms, le jour de l'enterrement ?|Divica, cinq ans|Nertus|Une vieille voisine|Un druide de passage|Elle n'en dit que quelques-uns, dans le désordre, avec une histoire pour chacun.
+71c|Q|Quel empereur a interdit la religion des druides en Gaule ?|Claude|Néron|Vespasien|Galba|Suétone le dit. Auguste l'avait déjà interdite aux citoyens romains.
+=79
+79a|Q|Combien de temps Sabinus est-il resté caché ?|Neuf ans|Un an|Trois ans|Vingt ans|On l'a découvert et emmené à Rome avec sa femme et ses deux fils.
+79a|Q|Que dit Éponine à Vespasien en lui montrant ses fils ?|Qu'ils sont nés pour mieux le supplier|Qu'ils seront de bons soldats|Qu'ils ne savent rien|Qu'ils portent son nom|« Je les ai mis au monde dans un tombeau. » Il a pleuré, et il a dit non.
+79a|Q|Quelle plaisanterie attribue-t-on à Vespasien mourant ?|« Je crois que je deviens un dieu »|« L'argent n'a pas d'odeur »|« Applaudissez, la pièce est finie »|« Qu'on m'apporte un champignon »|Les empereurs aimés étaient déclarés dieux après leur mort. Il le savait bien.
+79b|Q|À quoi ressemble le nuage du Vésuve, d'après Pline le Jeune ?|À un pin|À un cheval|À un bateau|À une montagne à l'envers|Un long tronc, puis des branches qui s'ouvrent. Les savants parlent encore d'éruptions « pliniennes ».
+79b|Q|Avec quoi les gens se protègent-ils la tête des pierres ?|Des oreillers|Des boucliers|Des marmites|Des tonneaux|Attachés avec des serviettes. Pline le Jeune l'a vu.
+79b|V|La plupart des historiens pensent aujourd'hui que Pompéi a été détruite en octobre.|vrai|Une inscription trouvée en 2018 et des fruits d'automne l'indiquent. On disait le 24 août, à cause d'une copie du texte de Pline.
+79b|Q|Pourquoi Crispus fait-il demi-tour ?|Pour aller chercher la caisse|Pour sauver un voisin|Pour fermer la boutique|Pour prendre des oreillers|« Et le petit, il mangera quoi ? » Il avait deviné.
+79b|I|Qui suis-je ?|J'ai écrit une encyclopédie de trente-sept livres;Je suis amiral;Je suis parti en bateau vers un volcan;Mon neveu a raconté ma mort|Pline l'Ancien|Pline le Jeune|Agricola|Sénèque|Il voulait sauver des amis et prendre des notes. On lui doit une grande partie de ce qu'on sait sur la nature antique.
+=80-91
+80a|Q|Que garde Cintu au bout du champ de vigne, pour son arrière-grand-oncle ?|Une rangée d'orge|Une ruche|Un banc|Un pommier|Il aimait la bière.
+80a|Q|Quel goût avait le vin des Allobroges, que les riches s'arrachaient ?|Un goût de poix|Un goût de miel|Un goût de violette|Un goût de sel|La résine de pin. Pline l'Ancien dit qu'il se vendait très cher.
+80b|Q|Qu'est-ce qu'il y avait à la place du Colisée avant sa construction ?|Le lac de Néron|Un camp militaire|Le Forum|Un temple d'Auguste|Un geste politique : rendre au peuple ce que Néron avait pris pour lui.
+80b|Q|Combien de jours dure la fête d'inauguration du Colisée ?|Cent|Un seul|Sept|Mille|Titus y a pleuré le dernier jour devant tout le monde.
+80b|Q|Pourquoi Titus dit-il un soir qu'il a perdu sa journée ?|Il n'a rendu service à personne|Il a perdu aux dés|Il a dormi trop tard|Il a raté une bataille|La phrase est restée. Suétone l'appelait « l'amour du genre humain ».
+80b|Q|Que trouvent les invités de Domitien à côté de leur place, au dîner noir ?|Une petite tombe à leur nom|Un poignard|Une lettre d'adieu|Un masque de mort|Rien ne leur est arrivé. Ils ont juste passé la pire nuit de leur vie.
+80b|O|Remets cette famille d'empereurs dans l'ordre du pouvoir.|Vitellius;Vespasien;Titus;Domitien|Le premier n'est pas de la famille : Vespasien l'a renversé. Titus et Domitien sont ses fils.
+80b|V|Le général Agricola a emmené ses soldats jusqu'en Écosse.|vrai|Tacite, son gendre, l'a raconté. Il était né à Fréjus.
+=92
+92a|Q|Que veut Domitien pour la vigne des provinces ?|Qu'on en arrache la moitié|Qu'on en plante le double|Qu'on envoie tout le vin à Rome|Qu'on ne la taille plus|Trop de vin, pas assez de blé. L'ordre n'a presque pas été appliqué.
+92a|Q|Combien de pieds de vigne Nertus déclare-t-il ?|Quatre|Quarante|Quatre cents|Aucun|Il y en avait quatre mille deux cent vingt. Divica l'a dit dès que l'homme a tourné le dos.
+92a|Q|Pourquoi Divica se met-elle à tousser ?|Pour ne pas répondre|Parce qu'elle est malade|Pour prévenir son frère|À cause de la poussière|Elle ne sait pas mentir. Dans cette famille, ça vient de loin.
+92a|Q|Qui parle à l'empereur dans la chanson qui circule alors ?|Une vigne|Un vigneron ruiné|Un tonneau|Une chèvre|« Mange-moi jusqu'à la racine, je donnerai toujours assez de vin pour ta tombe. »
+92a|V|Domitien a fini par renoncer à faire arracher les vignes.|vrai|Suétone dit qu'il n'a pas insisté. Les gens riches y avaient trop à perdre.
+92a|C|On trouve tout ça dans une ferme gauloise de l'an 92, sauf une chose. Évite l'intrus.|De la bière;Des fèves;Du porc salé;Des tonneaux;Du miel|Des tomates|Les tomates viennent d'Amérique. Elles arriveront quatorze siècles plus tard.
+=93-99
+96a|Q|Pourquoi Domitien fait-il poser des pierres brillantes sur ses murs ?|Pour voir derrière lui|Pour paraître plus riche|Pour éclairer ses livres|Pour chasser les mouches|Il se savait menacé. Suétone raconte qu'il s'y promenait.
+96a|Q|Comment trompe-t-on Domitien, le matin de sa mort ?|On lui ment sur l'heure|On change son vin|On imite la voix de sa femme|On cache ses chaussures|Il craignait la cinquième heure. On lui a dit qu'elle était passée.
+96a|Q|Comment Nerva choisit-il son successeur ?|Il adopte le meilleur général|Il désigne son fils aîné|Il fait voter le peuple|Il tire au sort|Il n'avait pas d'enfant. C'est le début d'une série d'empereurs choisis, et pas des pires.
+96a|Q|Où est né l'empereur Trajan ?|En Espagne|En Gaule|En Italie|En Syrie|À Italica, près de Séville. Il est entré dans Rome à pied.
+96a|I|Qui suis-je ?|Mon beau-père a combattu en Écosse;Je me suis tu pendant quinze ans;Je viens peut-être du sud de la Gaule;J'ai raconté Néron, Agrippine et Mariccus|Tacite|Suétone|Sénèque|Martial|Sans ses livres, une bonne partie de ce siècle serait perdue.
+97a|Q|Combien d'hommes Cintullus finit-il par libérer ?|Onze sur trente|Tous|Aucun|Six sur trente|Il avait commencé par dire « je vais y réfléchir ».
+97a|V|Des descendants d'esclaves possédaient eux-mêmes des esclaves.|vrai|C'était courant. Presque personne, dans l'Antiquité, n'imaginait un monde sans esclaves.
+=100
+100a|Q|Que devient la tablette des vingt et un hommes ?|On y écrit les noms des morts|On l'enterre sous le frêne|On la donne au gouverneur|On la jette dans la Saône|La cire a fondu près du feu, et Lucius a écrit par-dessus.
+100a|Q|Qui se souvient du nom que tout le monde a oublié ?|La vieille Banona|Divica|Julia Severa|Salomé|Elle avait onze ans, elle était sur la charrette.
+100a|Q|Quel nom Salomé ajoute-t-elle à la liste ?|Shimon|Judas|Yeshoua|Maryam|Il apprenait aux enfants à siffler. Tu l'as connu, toi, en l'an 6.
+100a|Q|Que trouve la petite fille entre les racines ?|Un manche de cuillère|Une moitié de pièce|Une broche|Un dé en os|Carantos en taillait une pour chaque mort.
+100a|V|Le plus long texte en langue gauloise qu'on possède est un calendrier.|vrai|Il a été trouvé à Coligny, dans l'Ain, en 1897. Il est au musée Lugdunum, à Lyon.
+100a|O|Remets ces moments du siècle dans l'ordre.|Le désastre de Teutoburg;Le discours de Claude pour les Gaulois;L'incendie de Lyon;L'éruption du Vésuve|9, 48, 65 et 79. Tu viens de traverser tout ça.
+100a|O|Remets ces empereurs dans l'ordre.|Auguste;Claude;Vespasien;Trajan|Du premier au treizième, en cent ans.

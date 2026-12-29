@@ -1,7 +1,7 @@
 // L'arbre des familles : une grande feuille qu'on déplace, qu'on agrandit et qu'on réduit.
 // familles : [{f, titre, texte, gens:[{id, pere, mere, co, html, fin}]}] ; seuls les gens déjà rencontrés sont donnés.
 const Arbre = (() => {
-  const W = 128, H = 132, COUPLE = 74, ECART = 22, ETAGE = 74, MARGE = 26, TETE = 92, GENS = ['Enfants', 'Parents', 'Grands-parents', 'Arrière-grands-parents'];
+  const W = 128, H = 132, COUPLE = 74, ECART = 22, ETAGE = 74, MARGE = 26, TETE = 92, GENS = ['Enfants', 'Parents', 'Grands-parents', 'Arrière-grands-parents', 'Les plus anciens', 'Encore plus anciens'];
   let cadre, feuille, blocs = {}, taille, x = 0, y = 0, z = 1, vu = '', cible = 'P';
 
   function famille({f, titre, texte, gens}) {

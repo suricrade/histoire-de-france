@@ -1,0 +1,489 @@
+=21|Partout en Gaule, on doit de l'argent. Il faut payer l'impôt, puis emprunter pour payer l'impôt, puis payer l'emprunt. On se réunit le soir, chez l'un ou chez l'autre. On parle bas. On dit que l'armée du Rhin pleure encore Germanicus, et que c'est le moment.
+@21a|R|taureau|villa|Au printemps|Ceux qui doivent
+L'homme est venu à cheval, sans escorte, à la tombée de la nuit. C'est un noble d'Augustodunum, la grande ville du nord. Il boit deux coupes avant de parler.
+— Combien tu dois ? demande-t-il à Taurus.
+Taurus a cinquante-six ans. Il a l'air de quelqu'un qui possède la moitié de la vallée. Il possède surtout des dettes. Il y a eu la dot de Taurina, les études de Severus, les jeux offerts à la ville, les chevaux donnés à l'armée. Il a emprunté à Rome, à des gens très polis. L'un d'eux est un sénateur connu pour ses livres sur la sagesse. Il prend douze pour cent.
+— Assez, dit-il.
+— Alors écoute.
+
+Deux hommes préparent quelque chose. Au nord, {florus:Julius Florus}. Ici, {sacrovir:Julius Sacrovir}. Tous les deux sont citoyens, nobles, comblés d'honneurs, et ruinés.
+— On n'est plus sous César, dit le visiteur. Regarde leurs légions : il n'y a plus un Italien dedans, il n'y a que nous. L'Italie est pauvre. Rome ne sait plus se battre. Et si on arrêtait simplement de payer ?
+Taurus pense à son grand-père à grande moustache, qui a choisi César. Toute la famille vient de ce choix-là. Il se demande, une seconde, ce que serait la vie s'il avait choisi l'autre côté.
+— Je vais réfléchir, dit-il.
+Le visiteur sourit. Tout le monde lui répond ça.
+
+Vitalis attendait dans la galerie. Elle a tout entendu. C'est devenu une spécialité.
+— Ils vont perdre, dit-elle.
+— Tu n'en sais rien.
+— Je tiens les comptes. Un homme sur cinq aura une épée. Les autres auront des épieux. Tu les laisseras faire, et ensuite tu diras que tu as toujours été contre.
+C'est exactement ce qu'il venait de décider. Il est vexé.
+— Il y a une chose que tu oublies, ajoute-t-elle, et sa voix change. Taurina est là-bas.
+Il l'a mariée à quinze ans à un homme d'Augustodunum, riche, plus vieux qu'elle. Severus y est aussi. Il a vingt-trois ans, il apprend à plaider dans la grande école où toute la jeunesse noble de Gaule fait ses études.
+Tous les fils de bonne famille, dans la même ville. Taurus vient de comprendre à quoi ça peut servir.
+V:Attesté : la révolte de l'an 21, ses deux chefs, la dette comme cause principale, les réunions secrètes et les arguments du visiteur, qui sont chez Tacite. La grande école d'Autun aussi. Le sénateur aux livres sages est inventé, mais il a des modèles : de grands moralistes romains prêtaient à des taux terribles. Les Taurus sont inventés.
+R:taurus|Couvert de dettes, il a refusé de choisir entre Rome et les révoltés.
+R:vitalis|Elle a prévu que la révolte échouerait, en faisant le compte des épées.
+R:severus|Vingt-trois ans. Il étudie à Augustodunum avec tous les fils de la noblesse gauloise.
+R:taurina|Mariée à un noble d'Augustodunum. Elle a dix-neuf ans.
+@21b|P|augustodunum|champ|En été|Le commandement des moutons
+{sacrovir:Sacrovir} a pris la ville. Il a gardé les étudiants : si leurs pères veulent les revoir, ils se battront. Il a quarante mille hommes. Un sur cinq a une arme.
+{silius:Silius}, le général romain, arrive du Rhin avec deux légions. Devant, il y a les auxiliaires. Et parmi eux, un sous-officier de vingt-neuf ans à qui il manque deux doigts. Bellicus rentre au pays pour la première fois depuis treize ans. Il y rentre avec une lance.
+La bataille dure à peine une matinée. Au premier rang des révoltés, on a mis des gladiateurs couverts de fer de la tête aux pieds. Les épées glissent dessus. Alors les légionnaires prennent des haches et des pioches, comme pour casser un mur. Les hommes de fer tombent, et ils ne peuvent plus se relever. On les laisse là, sur le dos, encore vivants.
+Derrière eux, il y a des paysans avec des épieux et des couteaux de chasse. Ils courent.
+
+Dans un champ d'orge, Bellicus en rattrape un. L'homme se retourne. Il est jeune, grand, avec une moustache couleur de paille. Il tient une fourche. Il a si peur qu'il la tient à l'envers.
+Bellicus baisse sa lance. Il connaît ce nez. C'est le sien.
+L'autre ne le reconnaît pas. Il voit un casque, un uniforme.
+— Descends de cet arbre, dit Bellicus en gaulois.
+Le garçon ouvre la bouche.
+— Je t'avais laissé le commandement des moutons, dit Bellicus. Et du chien. Qu'est-ce que tu fais là ?
+Matugenos lâche la fourche. Il a vingt-deux ans, et il se met à pleurer comme à neuf.
+— Ils disaient qu'on ne paierait plus, dit-il. Tu étais où ? Pourquoi tu es avec eux ?
+Il n'y a pas le temps. Des cavaliers arrivent.
+
+Bellicus le jette par terre et se couche sur lui. Il sait comment on fait. On l'a fait pour lui.
+— Ne respire pas.
+Les chevaux passent. L'un d'eux revient. Le décurion regarde la moustache qui dépasse, la fourche, l'uniforme. Il connaît Bellicus depuis six ans.
+— Celui-là est mort ? demande-t-il.
+— Oui, dit Bellicus.
+Le décurion voit le mort cligner des yeux. Il réfléchit.
+— Tu devais avoir ta citoyenneté, dit-il enfin. Ton nom est sur la liste du général. Tu comprends que je ne peux pas laisser ton nom sur la liste.
+— Je comprends.
+Le cavalier s'en va. Matugenos n'a pas compris un mot. Ils ont parlé latin.
+— Il a dit quoi ?
+— Que tu devais rentrer, dit Bellicus. Par la rivière. Tu la cherches, et tu la descends. Dis à maman que j'ai toujours la cuillère.
+V:Attesté : la prise d'Autun, les étudiants gardés comme otages, les quarante mille hommes dont un cinquième armé, les gladiateurs couverts de fer, qu'on appelait *crupellaires*, abattus à la hache et à la pioche. Beaucoup d'auxiliaires de Rome étaient gaulois : des gens du même pays se sont battus face à face. Des soldats distingués recevaient parfois la citoyenneté par faveur. Les deux frères sont inventés.
+R:bellicus|Sur le champ de bataille, il a retrouvé son petit frère dans l'autre camp et il l'a sauvé. Ça lui a coûté sa citoyenneté. Il ne le lui a pas dit.
+R:matugenos|Parti avec les révoltés, une fourche à la main. Son frère l'a renvoyé à la maison.
+R:sacrovir|Il a soulevé quarante mille Gaulois contre l'impôt et les dettes. Il a perdu en une matinée.
+@21c|R|augustodunum|autun|Trois jours après|Une maison qui brûle
+Taurina a un mari qui ne rentrera pas. Elle le sait depuis hier. Elle cherche en elle du chagrin, et elle en trouve un peu. Il n'était pas méchant. En quatre ans, il ne lui a pas posé une seule question.
+Il est mort dans une villa, près de la ville, avec {sacrovir:Sacrovir} et ses derniers fidèles. Ils se sont tués les uns les autres, et ils ont mis le feu à la maison pour qu'on ne les retrouve pas. De la terrasse, on a vu la fumée.
+En ce moment, les soldats de Rome sont à la porte. On cherche tous ceux qui ont aidé.
+
+Son frère est dans l'écurie, sous la paille.
+Severus tremble. Il a fait quelque chose. Quand Sacrovir a demandé aux étudiants de choisir, il est monté sur une table, et il a parlé. Il a très bien parlé. Il a dit que la Gaule n'était pas une vache qu'on trait. On l'a applaudi, et pendant cinq minutes, il y a cru de toutes ses forces.
+— C'était un exercice, dit-il. On nous apprend ça. À parler pour, à parler contre.
+— Combien t'ont entendu ?
+— Cent. Peut-être deux cents.
+Elle réfléchit. Elle a dix-neuf ans, elle est veuve depuis un jour, et elle s'aperçoit qu'elle est très calme. C'est comme avec un cheval qui s'emballe. Il ne faut surtout pas tirer.
+
+Elle ouvre la grande porte elle-même. Un officier entre avec six hommes.
+— Je suis la fille de Caius Julius Taurus, prêtre de l'autel des Trois Gaules, dit-elle. Mon frère a servi sous {germanicus:Germanicus}, à Vetera. Ces gens l'ont gardé prisonnier pendant un mois. Vous arrivez enfin.
+L'officier a perdu des amis avec Germanicus. Il enlève son casque.
+Severus sort de la paille. Il en a dans les cheveux, il a une mine affreuse, il est parfait.
+— Ils vous ont forcé à quelque chose ? demande l'homme.
+Severus regarde sa sœur.
+— À parler, dit-il.
+Sur la route du retour, il ne dit rien pendant deux jours. Le troisième, il pose une question.
+— Et si on avait gagné ? Est-ce que ce serait un beau discours ?
+— Oui, dit Taurina. C'est ça qui est terrible.
+V:Attesté : la mort de Sacrovir et de ses compagnons dans une villa en flammes, et celle de Florus dans la forêt d'Ardenne. Tacite ne dit pas quelles familles furent punies ensuite. Dans les écoles romaines, on apprenait à défendre une idée, puis l'idée contraire. Beaucoup d'historiens placent vers cette époque l'arc de triomphe d'Orange, où l'on lit le nom de Sacrovir. Les Taurus sont inventés.
+R:taurina|Veuve à dix-neuf ans. Elle a sauvé son frère avec un demi-mensonge.
+R:severus|Il a fait un beau discours pour les révoltés, et il l'a payé par la peur.
+R:sacrovir|Il s'est donné la mort, et ses amis ont brûlé la maison.
+=22-29|On ne parle plus de révolte. On ne parle plus beaucoup, en général. À Rome, des hommes gagnent leur vie en dénonçant les autres. En Gaule, on enterre deux pères, un riche et un pauvre.
+@22a|D|rome|rome|De l'an 23 à l'an 29|Les murs écoutent
+Maintenant, à Rome, on fait attention à ce qu'on dit aux bains.
+[majeste:Une loi punit ceux qui insultent l'empereur], et celui qui dénonce touche une part des biens du condamné. C'est devenu un métier. Trois sénateurs se sont cachés dans un grenier, l'oreille contre les fentes du plafond, pendant qu'un quatrième faisait boire un ami pour le faire parler. L'ami est mort au jour de l'an.
+Le chien de cet ami est resté dans l'histoire. Il a suivi le corps de son maître, il l'a suivi jusque dans le Tibre, et il a nagé dessous pour le tenir hors de l'eau.
+
+Un historien, Cremutius Cordus, a écrit que les assassins de Jules César étaient des hommes honnêtes. On l'accuse. Il rentre chez lui, et il se laisse mourir de faim. On brûle ses livres.
+— Ils n'ont pas brûlé ceux de sa fille, chuchote la femme du cordonnier. Elle en a caché un.
+— Tais-toi, dit son mari.
+Il regarde le mur.
+
+Celui qui organise tout ça s'appelle {sejan:Séjan}. Il commande la garde. Il a réuni ses neuf mille soldats dans un seul camp, aux portes de la ville. {tibere:Tibère} l'appelle « l'associé de mes travaux ». Il lui fait confiance, à lui qui se méfie de tout le monde.
+En l'an 26, Tibère s'en va. Il a soixante-sept ans, il ne supporte plus les gens, ni leur façon de se courber. Il s'installe à Capri, une île entourée de falaises, où une seule plage permet de débarquer. Il gouverne le monde par lettres. Et les lettres passent par Séjan.
+En l'an 29, {livie:Livie} meurt, à quatre-vingt-six ans. Son fils ne vient pas à l'enterrement. On l'a attendu plusieurs jours, et il a fallu brûler le corps sans lui.
+Les histoires sur ce qu'il fait là-bas, sur son île, se mettent à courir. Elles sont horribles. Personne n'a rien vu. Tout le monde les répète, en regardant d'abord derrière soi.
+V:Attesté : la garde regroupée en l'an 23, le procès de Cremutius Cordus en 25, dont la fille Marcia sauva les livres, les espions du plafond et le chien de cet ami, qui s'appelait Titius Sabinus, en 28. Attesté aussi : le départ pour Capri et la mort de Livie en 29. Les récits de débauche à Capri viennent de Suétone et de Tacite, qui détestaient Tibère : les historiens s'en méfient.
+R:tibere|Il s'est retiré sur l'île de Capri. Il gouverne par lettres.
+R:sejan|Chef de la garde. Il décide de ce que l'empereur lit, et de ce qu'il ne lit pas.
+R:livie|Morte à quatre-vingt-six ans. Son fils n'est pas venu.
+@22b|R|taureau|villa|En l'an 26|Le partage
+Taurus est mort en se levant de table. Il avait soixante et un ans, il racontait une histoire drôle, et il n'a pas fini la phrase.
+On lit le testament dans la grande salle. Severus reçoit la terre et les dettes. Taurina, veuve et têtue, reçoit les chevaux. Puis vient la liste des gens. Un à un, avec leur âge et leur prix, comme les coupes et les tapis.
+— Felix, dit le scribe. Vingt-quatre ans. Palefrenier. À mon fils.
+C'est Cintus. Il est debout près de la porte, avec les autres. Personne n'a jamais su monter comme lui.
+— Je te l'achète, dit Taurina à son frère. Ton prix sera le mien.
+— Il n'est pas à vendre, dit Severus. J'en ai besoin.
+Il n'est pas cruel. Il a surtout besoin qu'on lui obéisse, une fois.
+
+Le soir, elle va voir Secunda, dans la petite pièce sans fenêtre. C'est elle qui l'a nourrie. Elle a quarante-huit ans, elle en paraît soixante-dix.
+— Je vais le voler, dit Taurina. Je l'emmène cette nuit, avec deux juments. On ira loin. Il est comme mon frère, tu comprends ?
+Secunda pose sa laine. Elle a attendu vingt-quatre ans que cette phrase arrive. Elle avait espéré qu'elle n'arriverait pas.
+— Il n'est pas comme ton frère, dit-elle.
+Et elle se tait, en la regardant.
+Taurina rit d'abord. Puis elle voit la pièce, elle voit la porte sans verrou, du côté de la maison des maîtres. Elle pense à une flûte qui jouait faux, quand elle était petite, et que personne ne remarquait. Elle pense aux yeux de Cintus, très noirs. Elle les voit tous les matins, dans son miroir.
+— Est-ce que tu…
+— Non, dit Secunda. On ne m'a pas demandé.
+
+Taurina traverse la cour sans rien voir. Elle entre chez sa mère. Vitalis est assise devant son coffre ouvert. Elle a déjà un paquet de soie sur les genoux.
+— Je le savais, dit-elle. Enfin, je savais compter. Cinq semaines d'écart. Il est né cinq semaines avant toi.
+Elle a mis très longtemps à trouver à quoi pourrait encore servir cette tablette. Un fils de citoyen honorable, héritier d'un prêtre de l'autel, n'aimerait sûrement pas qu'on la lise.
+Le lendemain, Severus signe tout ce qu'on lui tend. Il ne regarde pas Cintus. Il a compris, et il ne trouvera jamais le bon moment pour le dire.
+Devant le magistrat, on demande à l'homme libre comment il va s'appeler. La loi est simple : il prend le nom de son ancien maître.
+— Caius Julius, dit le fonctionnaire. Et ensuite ?
+— Cintus, dit-il. C'est le nom que ma mère m'a donné.
+Il a maintenant le nom de son père. Il l'a obtenu comme tous les affranchis. Personne, au bureau, n'y voit rien de spécial.
+V:Attesté : les enfants qu'un maître avait avec une esclave naissaient esclaves, et ils pouvaient être légués à leurs propres demi-frères. Un homme libéré prenait le nom de famille de celui qui l'avait possédé. Avant trente ans, il fallait donner une bonne raison à un conseil, et être parent du maître en était une. Une esclave n'avait aucun moyen légal de refuser son maître. La famille est inventée. Ce secret-là, il y en a eu dans des milliers de maisons.
+R:taurus|Mort à table, à soixante et un ans, au milieu d'une histoire drôle.
+R:secunda|Elle a révélé à Taurina que Cintus est le fils de Taurus. On ne lui avait pas demandé son avis.
+R:cintus|Libre à vingt-quatre ans. Il s'appelle désormais Caius Julius Cintus. Taurina est sa demi-sœur.
+R:taurina|Elle a découvert que son ami d'enfance est son demi-frère.
+R:vitalis|Elle a ressorti la tablette pour obliger Severus à libérer Cintus.
+R:severus|Il a hérité de la terre, des dettes et d'un secret.
+@22c|P|frene|frene|En l'an 29|Le champ long
+Cintugnatos a cinquante-neuf ans. Il n'arrive plus à finir un sillon sans s'asseoir. Alors un matin d'octobre, il demande qu'on l'emmène au champ long, celui du bord de l'eau.
+On l'installe sur la charrette, avec une couverture. Matugenos laboure. Il est bon, maintenant. Depuis qu'il est revenu de la révolte, il travaille comme un homme qui rembourse.
+Le vieux regarde la terre se retourner, noire et grasse. Il l'a perdue pendant cinq ans, ce champ, avec une croix au bas d'une tablette. Il l'a retrouvée un matin de procès, parce qu'un riche pleurait bien.
+— Je n'ai rien fait pour l'avoir, dit-il. Ni pour la perdre.
+— Tu as labouré, dit Litugena.
+
+Elle s'est assise à côté de lui. Ses tresses sont grises. Elle a mis au monde la moitié des enfants de la vallée, et Suadugena fait l'autre moitié.
+Il y a trente ans, derrière le grenier, il lui avait dit qu'il avait donné un nom à leur garçon, celui qui n'a pas respiré. Elle ne lui avait pas demandé lequel. Elle a attendu. Quelquefois, il ouvrait la bouche, et il parlait du temps.
+— Dis-le-moi, maintenant, demande-t-elle.
+Il n'a pas besoin qu'elle explique.
+Il regarde les bœufs aller jusqu'au bout, tourner, revenir. Il avale.
+— Aremos, dit-il. Ça veut dire « le premier ». Je sais bien qu'il n'était pas le premier. Mais je trouvais qu'il avait l'air pressé.
+Elle répète le nom. Elle le dit plusieurs fois, tout bas, pour l'essayer. Elle a cinquante-six ans, et elle vient enfin de rencontrer son fils.
+
+Ils rentrent quand le soleil passe derrière les bois. Il a froid. Il lui prend la main devant tout le monde. Il a mis le temps, mais il a fini par écouter sa mère.
+Il meurt dans la nuit, sans bruit, comme il faisait presque tout.
+Quand on vide la paillasse, on retrouve le vieux pot. Dedans, il n'y a pas d'argent. Il y a une moitié de pièce, coupée au ciseau, avec un nez et un front d'empereur. C'est ce qui lui était resté, un matin de mars, quand il avait trente et un ans. Il ne l'a jamais dépensée.
+Matugenos la donne à sa fille. Elle a onze ans, et elle demande combien ça vaut.
+— Rien, dit-il. C'est ce qu'on avait en trop.
+V:Attesté : les pièces coupées en deux sont fréquentes en Gaule au début du siècle. On n'en coupait presque plus vers l'an 30. Mourir à cinquante-neuf ans, pour un paysan de cette époque, c'était une vie longue. *Aremos* est un mot reconstruit par les spécialistes à partir d'autres langues proches du gaulois, il n'est pas sûr. La famille est inventée.
+R:cintugnatos|Mort à cinquante-neuf ans, après avoir vu labourer le champ long. Il a dit à Litugena le nom de leur fils mort.
+R:litugena|Elle a attendu près de trente ans pour demander un nom.
+R:matugenos|Il dirige la ferme depuis la mort de son père.
+=30|À Lugdunum, l'année est bonne et le vin est bon marché. Personne n'y entend parler de ce qui s'est passé à Jérusalem au printemps. C'est un petit pays, très loin. Les Romains y ont exécuté trois hommes, comme souvent.
+@30a|D|jerusalem|jerusalem|Un vendredi d'avril|Celui qui sifflait
+{marie:Maryam} connaît la hauteur exacte d'une [croix:croix]. Quand elle était jeune, il y en avait deux mille au bord de la route.
+Celle-ci est petite. Les pieds de son fils sont presque à la hauteur de ses yeux.
+{jesus:Yeshoua} a un peu plus de trente ans. Pendant deux ou trois ans, il a marché de village en village. Il parlait aux gens que personne ne touche : les malades, les prostituées, les collecteurs d'impôt. Il disait que les derniers seraient les premiers. Des foules l'ont suivi. On raconte qu'il a guéri des aveugles, et qu'il a rendu un fils à une veuve.
+Elle, elle avait surtout peur. Un jour, elle est allée le chercher avec ses frères, parce qu'on disait qu'il avait perdu la tête.
+
+Il est monté à Jérusalem pour la Pâque. Il a renversé les tables des changeurs, dans la cour du [temple:Temple]. Avec la ville pleine à craquer, ça a suffi. Un de ses amis l'a vendu. Les autres se sont sauvés. Les prêtres l'ont remis au gouverneur, {pilate:Ponce Pilate}, un homme connu pour ne pas hésiter.
+On l'a d'abord fouetté avec des lanières garnies d'os. Puis on a planté les clous.
+Un crucifié ne meurt pas de ses blessures. Il meurt de fatigue, en essayant de respirer. Pour prendre de l'air, il doit pousser sur ses pieds. Quand il n'a plus la force, c'est fini. Ça peut durer des jours. Lui, ça prend six heures.
+Au-dessus de sa tête, on a écrit de quoi il est coupable : « roi des Juifs ». C'est une plaisanterie de soldat.
+
+Presque tout le monde est parti. Il reste des femmes. {madeleine:Marie Madeleine} lui tient le bras pour qu'elle ne tombe pas.
+Maryam regarde ses mains à lui. Il faisait des oiseaux avec de la boue. Il lavait les pieds des gens, il avait pris cette habitude petit, un jour où son père saignait. Il savait siffler avec deux doigts. Un voisin le lui avait appris, et le voisin aussi était mort sur une croix, sans doute.
+À trois heures, il crie quelque chose. Puis il ne pousse plus sur ses pieds.
+On le met dans un tombeau creusé dans la roche, vite, avant le coucher du soleil, parce que le sabbat commence.
+
+Le dimanche, à l'aube, des femmes retournent là-bas avec des parfums. On raconte que la pierre était roulée, et qu'il n'y avait plus personne. On raconte que Marie Madeleine l'a vu dans le jardin, et qu'elle l'a pris pour le jardinier.
+Ses amis étaient cachés, la porte fermée à clé. Quelques semaines plus tard, ils sont sur les places. Ils disent qu'il est vivant, et ils n'ont plus peur de mourir. Il s'est passé quelque chose. On ne saura jamais prouver quoi.
+Maryam est rentrée chez Jean, un de ses amis, qui s'occupe d'elle. Elle ne discute pas avec ceux qui posent des questions.
+Un soir, sur le pas de la porte, elle entend siffler dans la rue. Avec deux doigts. C'est un gamin qui appelle son chien. Elle reste là jusqu'à la nuit.
+V:Attesté : Jésus a été crucifié sous Ponce Pilate. Tacite et Josèphe le disent, et presque tous les historiens l'acceptent. La date la plus souvent proposée est le vendredi 7 avril 30, ou le 3 avril 33. Les récits de la Passion et du tombeau vide viennent des Évangiles, écrits entre quarante et soixante-dix ans après. La résurrection, c'est une question de foi : l'histoire peut seulement constater que ses disciples y ont cru très vite. Le voisin et le sifflement sont inventés.
+R:jesus|Crucifié à Jérusalem, sur ordre du gouverneur Ponce Pilate. Ses amis disent qu'il est vivant.
+R:marie|Elle est restée au pied de la croix.
+R:pilate|Gouverneur de Judée. Il a fait exécuter Jésus.
+R:madeleine|Elle a accompagné Maryam jusqu'au bout. On raconte qu'elle est la première à l'avoir revu.
+@30b|M|massilia|massilia|En mai|Pas aujourd'hui
+Philon a soixante-cinq ans et une valise en peau de chèvre.
+Ils sont descendus tous les trois jusqu'à Massilia : Lucius, Prisca et lui. Il y a un bateau pour l'est. Il est rond, sale, et il sent le poisson. Philon le trouve magnifique.
+Cinquante ans plus tôt, il est arrivé sur un quai comme celui-là, attaché par le cou. Il a dit toute sa vie qu'il voulait revoir le port d'Éphèse. Tout le monde croyait que c'était une façon de parler. Et puis cet hiver, il a posé sa lime et il a dit :
+— J'y vais.
+— Mais tu ne connais plus personne, là-bas, a répondu Lucius.
+— Non. C'est pour ça qu'il faut que je me dépêche.
+
+Prisca a cousu de l'argent dans la doublure de son manteau. Elle lui a donné aussi le vieux rouleau taché de vin, celui qu'il fallait brûler.
+— Il manque des pages, dit-elle.
+— C'est moi qui les ai enlevées, avoue Philon. Le petit apprenait à lire.
+Elle éclate de rire, et ensuite elle doit se retourner vers la mer.
+Lucius, lui, a cinquante et un ans, et il ne sait pas quoi faire de ses bras. Il a été son maître. Il a été son patron, son associé, son enfant aussi, puisque c'est Philon qui lui a appris à tenir un marteau quand il avait dix ans. Il n'y a pas de mot pour tout ça ensemble.
+
+On crie depuis le bateau. Il faut monter.
+— Je peux te poser une question ? demande Lucius.
+— Tu me la poses depuis vingt-six ans. Avec les yeux.
+Le jour où il est devenu libre, au bord de la Saône, Lucius lui avait demandé son vrai nom. Il avait répondu : pas aujourd'hui.
+Philon regarde l'eau, les amphores, les hommes qui courent. Il se redresse un peu. On voit très bien, tout à coup, à quoi il ressemblait à quinze ans.
+— Je m'appelle Eirénaios, dit-il. Ça veut dire « le pacifique ». Ma mère disait Irénée, pour aller plus vite.
+Lucius essaie. Il le prononce mal.
+— Encore, dit Philon.
+— Irénée.
+— Voilà. Ça fait cinquante ans que personne ne m'a appelé.
+
+Il monte. Il ne se retourne pas tout de suite. Il attend d'être en haut, et là, il lève la main, et il montre une chose qui brille. C'est la clé de l'atelier. Il est parti avec.
+La lettre arrive un an et demi plus tard. Elle a voyagé avec un marchand de tapis. Il a retrouvé la rue. La maison est devenue une boutique de lampes. Sa mère est morte depuis longtemps. Mais une vieille femme s'est arrêtée devant lui, sur la place. Elle l'a regardé longtemps, et elle a pincé son oreille, celle qui est un peu pliée.
+Il ne se rappelait pas avoir eu une petite sœur. Elle avait trois ans quand on l'a pris.
+*Elle parle sans arrêt,* écrit-il. *Je suis très heureux. Fermez bien la porte de l'atelier. Ah non, c'est vrai. J'ai la clé.*
+V:Attesté : les bateaux de commerce prenaient des voyageurs, et la mer se rouvrait au printemps. Des affranchis sont retournés dans leur pays, mais on en a peu de traces. *Eirénaios* est un vrai nom grec, qui a donné Irénée. Des familles séparées par l'esclavage se retrouvaient rarement. Ça arrivait quand même. L'histoire est inventée.
+R:philon|Il est rentré à Éphèse, cinquante ans après. Il s'appelle Eirénaios, Irénée. Il a retrouvé une sœur.
+R:lucius|Il a enfin appris le vrai nom de celui qui l'a élevé.
+R:prisca|Elle a donné à Philon le livre qu'elle avait refusé de brûler.
+=31-38|À Rome, on tombe plus vite qu'on ne monte. Au Frêne, on attend quelqu'un : vingt-cinq ans, c'est long, mais ça finit par finir. Et tout le monde a hâte d'avoir un empereur jeune.
+@31a|D|rome|rome|De l'an 31 à l'an 37|Une très longue lettre
+Le 18 octobre 31, {sejan:Séjan} entre au Sénat en souriant. On lui a dit que la lettre de l'empereur contenait une bonne nouvelle. Il est presque aussi puissant que {tibere:Tibère}. Ses statues sont partout, et on leur offre des sacrifices.
+La lettre est très longue. Elle commence par parler d'autre chose. Puis il y a un petit reproche. Puis on revient à autre chose. Autour de Séjan, les sénateurs l'écoutent, la bouche ouverte. Au deuxième reproche, un voisin se lève et va s'asseoir plus loin. Au troisième, il n'y a plus personne sur son banc.
+La dernière ligne demande qu'on l'arrête.
+Depuis Capri, Tibère avait tout préparé. Un bateau l'attendait, au cas où ça tournerait mal.
+
+Il est étranglé le soir même. On traîne son corps dans les rues pendant trois jours. Ses statues sont fondues, et le lendemain on se sert du bronze pour faire des casseroles et des pots de chambre.
+On tue aussi ses enfants. La petite demandait ce qu'elle avait fait. Elle disait qu'elle ne recommencerait pas.
+La femme du cordonnier était au marché quand on les a emmenés. Elle est rentrée sans rien acheter. Elle n'a jamais voulu en parler.
+— On a gagné, non ? a dit un voisin. C'était un tyran.
+Elle l'a regardé d'une drôle de façon.
+
+Tibère vit encore six ans. Il ne revient jamais à Rome. Il s'en approche, il fait le tour des murs, et il repart.
+Il garde auprès de lui un jeune homme pâle, très poli. C'est Caius, le fils de {germanicus:Germanicus}, celui des petites chaussures. Sa mère et deux de ses frères sont morts en prison ou en exil, par la faute du vieux. {caligula:Caligula} n'en parle pas. Il ne se plaint de rien. On l'observe, on l'interroge, et il sourit.
+— Jamais il n'y a eu un meilleur esclave, dira quelqu'un plus tard, ni un plus mauvais maître.
+En mars 37, Tibère meurt, à soixante-dix-sept ans. À Rome, les gens courent dans la rue en criant : « Au Tibre ! » Et quand le jeune homme arrive, on l'appelle « mon petit », « mon poussin », « notre étoile ». Les vieux soldats pleurent. En trois mois, on sacrifie cent soixante mille bêtes pour remercier les dieux.
+V:Attesté : la chute de Séjan le 18 octobre 31, la lettre, le vide autour de lui, le bronze refondu (Dion Cassius, Juvénal). La mort de ses enfants et les paroles de sa fille sont dans Tacite, qui raconte pire encore. L'accueil de Caligula, les surnoms et les cent soixante mille victimes viennent de Suétone.
+R:sejan|Renversé par une lettre, et tué le jour même.
+R:tibere|Mort à soixante-dix-sept ans. À Rome, on a crié de joie.
+R:caligula|Il a vingt-quatre ans, il est l'empereur le plus aimé qu'on ait jamais eu.
+@31b|P|frene|frene|En l'an 33|Le nom sur la liste
+C'est le chien qui aboie. Ce n'est plus le même chien, mais c'est la même façon.
+Un homme monte le chemin. Il a quarante et un ans, un sac, et une cicatrice sur le crâne. Derrière lui, il y a une femme aux yeux gris qui regarde tout d'un air critique, et un garçon de treize ans, déjà plus grand qu'elle.
+Litugena est en train de porter de l'eau. Elle s'arrête. Elle a soixante ans. La dernière fois, il lui avait dit : « Je reviendrai. » Elle lui avait répondu de ne pas promettre.
+Elle pose le seau bien droit, pour ne rien renverser. Et là seulement, elle se met à courir.
+
+On ne se dit rien d'important, le premier soir. On montre les enfants. On dit qui est mort. Bellicus va s'asseoir un moment sur le banc de son grand-père.
+Il sort de son sac une cuillère en bois, noircie, usée jusqu'au trou.
+— Je devais la ramener à grand-mère.
+— Donne, dit Vindulos. Je la lui porterai demain.
+Lui aussi, il a une chose à demander. Il l'a gardée vingt-trois ans.
+— Au camp, tu as cherché quelqu'un ? Un homme blond, qui parlait beaucoup de fromage ?
+— Partout, dit Bellicus. Tous les soirs. Je ne pouvais pas savoir que tu étais en face.
+Ils se mettent à rire tous les deux, et c'est un rire un peu dangereux.
+
+Ahta a visité la maison. Elle trouve la fumée ridicule, les vaches trop maigres, et la porte absente. Mais elle s'arrête devant le bouquet de laine de Nertomara, qui n'a jamais su tisser.
+— C'est quoi ? demande-t-elle.
+— Une couverture, dit Nertomara.
+— Non, dit Ahta.
+Elles deviennent amies tout de suite.
+Chez elle, en Frise, Rome demandait des peaux de bœufs. Un officier a décidé un jour qu'il voulait des peaux grandes comme celles des taureaux sauvages. Les gens n'en avaient pas. Ils ont donné leurs vaches, puis leurs champs, puis leurs femmes et leurs enfants. Et un matin, ils ont pendu les collecteurs. C'était en l'an 28. Ahta avait emporté son fils juste à temps.
+Il s'appelle Dannillos, « le petit Dannos ». C'était le nom de quelqu'un.
+
+— Montre ton bronze, dit Matugenos à son frère.
+Il a trente-quatre ans, il est chef de ferme. Il parle fort, il a bu.
+— Quel bronze ?
+— Tu es citoyen, maintenant. Vingt-cinq ans ! C'est pour ça que tu es parti. Tu avais dit : moi, et mes enfants après moi.
+Le garçon regarde son père. Ahta aussi.
+Bellicus voit un champ d'orge, un cavalier, une liste. Il voit une fourche tenue à l'envers. Il regarde son frère, qui a trois enfants, un bon dos, et de la terre sous les ongles.
+— Ils ont perdu mon nom, dit-il. Ça arrive. Il y a beaucoup de papiers, tu sais.
+— C'est trop bête, dit Matugenos.
+— Oui, dit Bellicus. Repasse-moi la bière.
+V:Attesté : les auxiliaires servaient souvent vingt-cinq ans ou plus. À cette date, rien n'obligeait encore Rome à leur donner la citoyenneté à la fin. La révolte des Frisons, en l'an 28, avec les peaux de bœufs, est racontée par Tacite. Les enfants d'un soldat non citoyen et de sa compagne ne recevaient aucun droit. La famille est inventée.
+R:bellicus|Rentré après vingt-cinq ans d'armée, avec une femme et un fils. Il n'est pas citoyen, et il a menti à son frère sur la raison.
+R:ahta|Elle vit maintenant au Frêne. Elle trouve la fumée ridicule.
+R:dannillos|Treize ans, fils de Bellicus et d'Ahta. Il porte le nom d'un ami mort.
+R:litugena|Son fils est revenu. Elle a couru.
+R:matugenos|Il ne sait pas ce que son frère a payé pour lui.
+=39-40|L'empereur arrive en Gaule avec une armée, des acteurs, des gladiateurs et sa cour. Il passera l'hiver à Lugdunum. On repeint les maisons. En deux ans, il a déjà dépensé tout l'argent que Tibère avait mis vingt-trois ans à économiser.
+@39a|R|lugdunum|lyon|À l'automne de l'an 39|Une fois, deux fois
+{caligula:Caligula} a vingt-sept ans. Il vend des meubles.
+Il fait ça en personne, sur le forum de Lugdunum. Il a exilé ses deux sœurs, et il liquide leurs affaires : les robes, les lits, la vaisselle, les serviteurs. Ça s'est vendu tellement cher qu'il a fait venir de Rome les vieilleries du palais. On a pris toutes les charrettes du pays pour les transporter, et même les bêtes des boulangers. Il n'y a plus de pain nulle part.
+Severus est au troisième rang. Il a quarante et un ans, il est le fils d'un prêtre de l'autel. On l'a invité. Ce n'est pas le genre d'invitation qu'on refuse.
+
+— Ce vase appartenait à mon arrière-grand-père {auguste:Auguste}, dit l'empereur. Celui-là vient d'Égypte. Vous n'avez pas honte, d'être plus riches que moi ? Allons ! Qui dit mieux ?
+Il est grand, très pâle, avec des yeux enfoncés et des jambes maigres. Il est drôle. C'est ce qui surprend. Il est même très drôle, et tout le monde rit une demi-seconde trop vite.
+Severus est assis dans un courant d'air. Il a sommeil. Il n'a pas dormi depuis trois nuits. Sa tête tombe un peu, elle remonte, elle retombe.
+— Le monsieur du troisième rang est d'accord ! crie Caligula, ravi. Il fait oui. Il fait encore oui !
+Quand Severus ouvre les yeux, il est propriétaire de treize vieux lits et d'un vase fêlé. Il doit plus d'argent que le domaine n'en rapporte en dix ans.
+
+Taurina est venue à cheval, comme toujours. Elle a trente-sept ans, elle élève les meilleures bêtes de la région. Elle s'est frayé un chemin jusqu'à l'estrade sans demander.
+— Tu es qui, toi ? dit l'empereur.
+— La sœur de l'homme qui dort, dit-elle. Vous êtes venu chez nous. Vous aviez mal aux dents. Je vous ai montré une jument.
+Autour d'elle, les gens s'écartent, comme on s'écarte d'un mur qui va tomber.
+Il la regarde. Il ne sourit plus du tout. Quelque chose passe sur sa figure, de très loin, quelque chose qui a deux ans.
+— Ça, c'est un nez, dit-il lentement.
+Il a fait construire à Rome, pour son cheval préféré, une écurie de marbre, avec une mangeoire en ivoire. On croit que c'est de la folie. C'est peut-être seulement la dernière créature devant qui il n'a pas peur.
+— Laissez-leur la terre, dit-il à un secrétaire. Prenez les chevaux.
+Elle en avait soixante. Ils partent le soir même. Elle les a tous regardés passer, un par un, en leur disant leur nom.
+V:Attesté : le séjour de Caligula à Lyon pendant l'hiver 39-40, les ventes aux enchères qu'il animait lui-même, les bêtes réquisitionnées et le manque de pain. L'homme endormi dont chaque signe de tête faisait monter le prix a existé : c'était un ancien préteur, Aponius Saturninus, et Suétone place la scène dans une autre vente. L'écurie de marbre du cheval Incitatus est dans Suétone aussi. Les Taurus sont inventés.
+R:caligula|À Lugdunum, il vend aux enchères les meubles de sa famille, et il ruine ceux qui s'endorment.
+R:severus|Il s'est endormi à une vente de l'empereur. Il s'est réveillé ruiné.
+R:taurina|Elle a sauvé la terre de la famille. Elle a perdu ses soixante chevaux.
+@39b|M|condate|autel|En décembre 39|Avec la langue
+Devant l'autel de Condate, {caligula:Caligula} organise un concours. C'est un [concours:concours de beau langage], en grec et en latin. Les gagnants reçoivent des prix. Et comme l'argent manque, ce sont les perdants qui les paient. Ils doivent en plus écrire un poème pour féliciter les vainqueurs.
+Pour les plus mauvais, il a inventé une règle spéciale. Ils doivent effacer leur propre texte avec une éponge, ou avec la langue. Celui qui refuse, on le bat à coups de bâton, ou on le jette dans la rivière.
+C'est l'hiver. Il y a de la glace au bord.
+
+Lucius le Jeune est là pour son travail. Il a trente-sept ans, il dirige l'atelier avec sa sœur Cassia, et il a livré les couronnes. Il voit monter Caius Julius Severus.
+Severus n'avait pas le choix. Depuis la vente, l'empereur l'aime bien, comme un chat aime bien une souris.
+Il a préparé une page parfaite sur la grandeur de l'Empire. Il commence. Il a la voix qui tremble. Et puis il s'arrête. On voit qu'il pense à autre chose. Il pense à une table sur laquelle il est monté, à vingt-trois ans, quand il croyait ce qu'il disait.
+— Une province n'est pas une vache qu'on trait, dit-il.
+Il ne l'a pas dit fort. Mais le silence est très bon, à cet endroit.
+
+L'empereur se penche en avant. Il a l'air enchanté.
+— C'est vraiment très mauvais, dit-il. Tu choisis quoi ? L'éponge ? La langue ?
+Severus a quarante et un ans. Il a menti toute sa vie, poliment. Il regarde son texte, avec ses belles lettres. Il a un goût d'encre dans la bouche rien que d'y penser.
+— La rivière, dit-il.
+On n'entend plus un bruit. Caligula éclate de rire. Il applaudit même.
+Quatre soldats le prennent par les bras et les jambes. Lucius voit la toge s'ouvrir dans l'air comme un drap, et disparaître.
+
+Il court jusqu'à la berge, il ne sait pas pourquoi. L'homme a le nom d'un ennemi. Plus bas, il y a une barque arrêtée dans les roseaux. Dedans, une très grande vieille femme aux cheveux gris tient une perche. Au bout de la perche, il y a un sénateur manqué, tout bleu, qui crache de l'eau.
+Nertomara a cinquante-huit ans. Elle était venue voir si l'on pouvait encore passer entre les glaces.
+— J'ai jeté deux hommes à l'eau, dans ma vie, dit-elle en le hissant à bord. C'est le premier que je sors.
+Elle le regarde mieux. Elle a reconnu le menton. C'est celui du père.
+— Tu es un Taurus, dit-elle.
+Il claque tellement des dents qu'il ne peut pas répondre.
+Elle a le temps de penser à beaucoup de choses. Cinq ans de choses. Puis elle enlève son manteau et elle le lui met sur le dos.
+V:Attesté : le concours d'éloquence de Lyon, les perdants obligés d'effacer leurs textes à l'éponge ou à la langue, ou jetés dans la rivière. Suétone le raconte. Le poète Juvénal, longtemps après, disait encore « pâle comme un orateur devant l'autel de Lyon ». Severus et sa phrase sont inventés.
+R:severus|Devant l'empereur, il a dit une phrase vraie. On l'a jeté dans la Saône gelée.
+R:nertomara|Elle a repêché le fils de l'homme chez qui son mari a été enchaîné.
+R:lucius2|Trente-sept ans, bronzier. Il a vu Severus choisir la rivière.
+@39c|P|lugdunum|lyon|Au printemps de l'an 40|Le cordonnier qui a ri
+Un matin, sur une haute estrade, il y a Jupiter. Il a une barbe en or, un éclair à la main, et il rend des oracles. C'est {caligula:Caligula}. Il se déguise en dieu, maintenant. Un autre jour, il est en Vénus.
+La foule est à genoux. Les notables baissent le nez. Depuis l'hiver, des gens sont morts pour moins qu'un éternuement. Il a demandé un jour la liste des Gaulois les plus riches, il a coché des noms, et il a dit à ses compagnons de dés qu'il venait de gagner cent cinquante millions.
+Au milieu de tous ces dos, un homme est resté debout.
+
+C'est Carantillos. Il a trente-quatre ans, un tablier de cuir, une alêne derrière l'oreille. Le vieux cordonnier est mort, la boutique est à lui. Il connaît aussi par cœur, sans que personne le sache, les noms de six mille morts de la vallée.
+Il regarde Jupiter. Il voit la barbe qui se décolle à gauche. Et il regarde les pieds.
+Il se met à rire.
+Ce n'est pas un petit rire. C'est celui de son père, avant. Il vient du ventre, il est immense, il ne peut pas l'arrêter. Vindulos disait qu'on n'attrape pas un rire, c'est comme une chèvre.
+
+Tout s'est figé. Les gardes ont déjà la main sur l'épée. {caligula:Caligula} descend une marche, puis une autre.
+— Qu'est-ce que je suis, d'après toi ? demande-t-il doucement.
+Carantillos s'essuie les yeux. Il est honnête, il tient ça de sa grand-mère. Il cherche le mot juste.
+— Une grosse bêtise, dit-il.
+Quelqu'un gémit dans la foule. Deux personnes s'évanouissent.
+L'empereur le dévisage. On n'entend plus que les pigeons. Il pourrait le faire scier en deux, il l'a déjà fait. Il regarde le tablier, l'outil, les mains noires.
+— C'est quoi, ton métier ?
+— Cordonnier.
+— Ah, dit Caligula.
+Et il remonte sur son estrade. C'est tout. Un sénateur serait mort trois fois. Mais ce que pense un cordonnier, pour un dieu, ça ne compte pas.
+
+Carantillos rentre chez lui avec les jambes en laine. Sa femme, Samogna, lui donne du vin, puis une gifle, puis encore du vin.
+— Tu as des enfants ! Qu'est-ce qui t'a pris ?
+— Ses chaussures, dit-il. Tu n'as pas vu ses chaussures ? Il s'est mis des sandales dorées de Jupiter, et il marche avec les pieds en dedans. Comme quand il était petit.
+— Comment tu peux savoir comment il marchait, quand il était petit ?
+Carantillos ferme les volets. Il va chercher tout au fond d'une boîte un morceau de cuir pas plus long qu'un doigt. C'est un modèle, une toute petite semelle, percée de trous.
+— Parce que c'est moi qui ai planté les clous, dit-il.
+V:Attesté, et c'est le plus beau : un cordonnier gaulois a vraiment éclaté de rire devant Caligula déguisé en Jupiter. Quand l'empereur lui demanda ce qu'il voyait, il répondit : « une énorme bêtise », et il ne lui arriva rien. Dion Cassius explique que les puissants supportent mieux la franchise des petites gens. Il ne donne ni son nom, ni celui de la ville. Nous lui avons prêté une famille. La liste des riches et la partie de dés sont aussi chez Dion Cassius.
+R:carantillos|Cordonnier à Lugdunum. Il a ri au nez de l'empereur, et il en est revenu vivant.
+R:caligula|Il se déguise en dieu et demande de l'argent à tout le monde. Un cordonnier l'a trouvé ridicule.
+R:samogna|La femme de Carantillos. Elle lui a donné du vin, une gifle, et encore du vin.
+=41-47|L'empereur suivant est né à Lugdunum. Personne n'avait parié sur lui, pas même sa mère. En Gaule, on voit passer des légions, des bateaux et même des éléphants, qui montent vers la mer du Nord.
+@41a|D|rome|palatin|Le 24 janvier 41|Deux pieds sous un rideau
+{caligula:Caligula} est mort dans un couloir. Il sortait du théâtre pour aller déjeuner. Un officier de sa garde l'a frappé le premier. C'était un homme à la voix aiguë, et l'empereur se moquait de lui tous les jours. On a compté trente coups. Il avait vingt-huit ans. On a aussi tué sa femme, et sa petite fille, qui avait un an.
+Il était resté quatre ans. Les premiers mois, on l'appelait « mon poussin ».
+
+Dans le palais, c'est la panique. Des gardes courent de pièce en pièce, et ils volent au passage.
+L'un d'eux voit un rideau, sur un balcon. En dessous, il y a deux pieds.
+Il tire le rideau. Un homme de cinquante ans tombe à genoux et lui attrape les jambes en bégayant. C'est l'oncle, {claude:Claude}. C'est celui dont on se moque à table. Il boite, il bave quand il est en colère, sa tête tremble. Sa propre mère disait de lui : « un monstre, une ébauche que la nature n'a pas finie. » On lui jetait des noyaux d'olives quand il s'endormait. Comme il n'était pas dangereux, on l'a laissé vivre. Il a passé sa vie à lire, et il a écrit l'histoire des Étrusques en vingt livres.
+Il attend le coup d'épée.
+— Salut, empereur, dit le soldat.
+
+Ils le portent jusqu'à leur camp, sur une chaise. Dans la rue, les gens le plaignent. Ils croient qu'on l'emmène mourir.
+Au Sénat, on discute pendant deux jours. Certains parlent de rétablir la liberté, comme autrefois. C'est beau. Pendant ce temps, Claude promet quinze mille sesterces à chaque garde. La discussion s'arrête là.
+— C'est donc ça, dit la fille du cordonnier. On l'achète.
+Son père et sa mère sont morts tous les deux, à trois jours d'écart. Elle tient la boutique.
+— Et il est comment ? lui demande un client.
+— Il est né à Lugdunum, en Gaule. Il boite. Il lit.
+— Un empereur qui lit, dit l'homme. Il ne tiendra pas trois mois.
+V:Attesté : l'assassinat de Caligula, le tribun Cassius Chaerea qu'il insultait, le meurtre de sa femme et de sa fille, le soldat Gratus qui trouve Claude derrière un rideau, la phrase de sa mère et la promesse d'argent. Claude est bien né à Lugdunum, le 1ᵉʳ août de l'an 10 avant notre ère. Son histoire des Étrusques est perdue.
+R:caligula|Assassiné par ses gardes à vingt-huit ans.
+R:claude|Trouvé derrière un rideau, il est devenu empereur. Il est né à Lugdunum.
+@41b|P|gesoriacum|camp|À l'été 43|Au bout du monde
+Dannillos a vingt-trois ans, et il est soldat, comme son père.
+Bellicus lui avait dit tout ce qu'il savait. Garder ses pieds au sec. Manger quand il y a à manger. Ne pas parler trop vite de ses dettes. Mais le garçon voulait ce que son père n'avait pas eu. {claude:Claude} a changé quelque chose. Désormais, au bout de vingt-cinq ans, on donne la citoyenneté pour de bon, et on la grave sur du bronze, pour qu'on ne puisse plus « perdre ton nom ».
+Bellicus n'a rien trouvé à répondre à ça.
+
+Il y a quarante mille hommes au bord de la mer du Nord, et ils ne veulent pas monter dans les bateaux.
+En face, c'est la Bretagne. Jules César y est allé, et il en est vite revenu. Pour les soldats, c'est en dehors du monde. La mer monte et descend toute seule, il y a des monstres, on tombe peut-être au bord. Alors ils restent assis. Ça dure des semaines.
+L'empereur envoie quelqu'un pour les convaincre. C'est Narcisse, son secrétaire, l'homme le plus puissant après lui. C'est aussi un ancien esclave.
+Il monte sur l'estrade du général. Il ouvre la bouche. Un silence terrible. Un esclave, qui donne des ordres à des légions !
+Et une voix crie, tout au fond :
+— *Io Saturnalia !*
+C'est le cri des Saturnales, la fête où les maîtres servent les esclaves. Quarante mille hommes éclatent de rire. Ils rient si fort qu'ils n'ont plus peur. Ils montent dans les bateaux.
+
+Dannillos raconte tout ça dans une lettre. Il écrit que la traversée a été affreuse, et que les Bretons se peignent en bleu. Ils ont des chars, comme dans les histoires de l'arrière-grand-père. Ils ne sont pas si différents de nous, dit-il.
+L'empereur est venu en personne, à la fin. Il est resté seize jours. Il a amené des éléphants. Les Bretons ont regardé les éléphants, les éléphants ont regardé les Bretons, et personne n'a vraiment su quoi faire.
+*Je monte la garde au-dessus d'un village,* écrit-il pour finir. *Cette nuit, une femme a posé un bol devant sa porte, tout plein, avec une pierre dessus. J'ai demandé pour qui. Elle a dit que ça ne me regardait pas. Dites-le à Nertomara.*
+V:Attesté : la conquête de la Bretagne en 43, le refus d'embarquer, le cri « Io Saturnalia » lancé à l'affranchi Narcisse, les seize jours de Claude sur place et ses éléphants, racontés par Dion Cassius. Les diplômes de bronze donnés aux auxiliaires libérés apparaissent bien sous Claude. Ce sont deux plaques liées ensemble. Dannillos est inventé.
+R:dannillos|Soldat à vingt-trois ans, en Bretagne. Il veut la citoyenneté que son père n'a pas eue.
+R:claude|Il a conquis le sud de la Bretagne, en y passant seize jours.
+R:bellicus|Il n'a pas osé dire à son fils pourquoi son nom avait été « perdu ».
+@41c|P|frene|frene|En l'an 44|Le dernier fromage
+En quelques années, la vallée a perdu ses vieux.
+Il y a eu Litugena, qui s'est endormie un soir en tenant la main de sa fille. Il y a eu Secunda, dans la petite maison que Cintus lui avait achetée, avec une fenêtre. Elle avait demandé une fenêtre. Il y a eu Vitalis aussi. Elle avait soixante-deux ans. Elle a donné à Taurina un paquet de soie et elle a dit : « Ça peut toujours resservir. »
+Et maintenant, c'est Vindulos.
+
+Il a soixante-deux ans, il ne pensait pas aller aussi loin. Depuis la tuilerie, il tousse rouge. Il est assis dans l'herbe, contre le frêne. Autour de lui, il y a du bruit, et ça lui plaît.
+Son fils est venu de la ville avec ses enfants. Il y a Nertus, onze ans, et Vinda, huit ans, qui pose des questions sans arrêt. Pas besoin de demander de qui elle tient.
+— Grand-père, c'est quoi, les lettres sur ton front ?
+Tout le monde se tait. Il y a longtemps qu'il ne met plus son bandeau. Il n'a jamais su lire ce qui était écrit.
+— À ton avis ? dit Vindulos.
+Elle réfléchit. Elle a appris quelques lettres avec Cassia, à l'atelier. Il y a un F, un U et un G.
+— « Fromage », dit-elle, sûre d'elle. Mais il manque la fin. Et ils ont fait une faute.
+Il rit tellement qu'il faut lui taper dans le dos.
+— C'est exactement ça, dit-il quand il peut reparler. Ils ont fait une faute.
+
+La semaine d'après, il ne se lève plus. Nertomara s'est couchée contre lui. Elle a soixante-trois ans, elle prend encore beaucoup de place.
+— Tu as peur ? demande-t-elle.
+— Non. Ça ne ferme pas à clé, là où je vais.
+Il réfléchit un moment. Il a encore quelque chose à dire, il a toujours encore quelque chose à dire.
+— Le dernier que j'ai fait, dit-il. Il est bien salé ?
+Elle l'a goûté le matin. Elle n'a pas menti une seule fois en quarante-trois ans.
+— Il est parfait, dit-elle.
+— Ah, dit Vindulos.
+Et il a l'air tellement content de lui qu'elle le reconnaît tout à fait. C'est lui, à dix-neuf ans, avec un oiseau mort sur la tête.
+Le soir, tout est fini. Elle va jusqu'au foyer. Elle prend le bol. Elle le remplit. Elle sort, et elle le boit elle-même, debout sous l'arbre, jusqu'au bout.
+V:Attesté : les trois lettres FUG, pour *fugitivus*, « fugitif », étaient l'une des marques possibles. Respirer pendant des années la poussière d'argile et de brique abîme les poumons, et on en meurt longtemps après. La famille est inventée. Nous n'avons presque aucun récit de quelqu'un qui soit revenu d'un ergastule.
+R:vindulos|Mort au Frêne, à soixante-deux ans, contre sa femme.
+R:nertomara|Elle a bu elle-même le dernier bol.
+R:litugena|Elle s'est endormie en tenant la main de sa fille.
+R:secunda|Elle a fini sa vie dans une maison à elle, avec une fenêtre.
+R:vitalis|Morte à soixante-deux ans. Elle a confié la tablette à Taurina.
+R:vinda|Huit ans, fille de Carantillos. Elle a trouvé ce que voulaient dire les lettres sur le front de son grand-père.
+R:nertus|Onze ans, fils de Carantillos.
+=48|À Rome, on discute d'une question qui rend tout le monde furieux : est-ce que des Gaulois peuvent devenir sénateurs ? L'empereur Claude a un avis. Il a aussi une très longue explication.
+@48a|M|lugdunum|atelier|En automne|Deux cents kilos de mots
+C'est la plus grosse commande que l'atelier ait jamais eue.
+L'empereur {claude:Claude} a fait un discours au Sénat. Il a demandé que les nobles gaulois puissent entrer au gouvernement de Rome. Les sénateurs ont hurlé. Il a parlé pendant des heures, et il a gagné. La Gaule est si contente qu'elle veut [claudienne:graver son discours en entier], dans le bronze, pour l'éternité, et l'accrocher à Condate.
+Lucius le Jeune a quarante-six ans. Il regarde le texte que le messager lui a donné. Il déroule. Il déroule encore.
+— Il s'arrête où ? demande-t-il.
+
+Il faut couler une plaque presque aussi grande qu'une porte double. Ils sont neuf à tenir le creuset. Son fils Aper a seize ans, des épaules de bœuf, et des cils brûlés.
+Puis il faut graver. Chaque lettre, au ciseau, en creux, bien droite. Il y en a des milliers. {lucius2:Lucius} y passe des mois. Il connaît le discours par cœur, sans l'avoir voulu. Il le récite en dormant.
+— Il parle des rois de Rome, dit-il à sa sœur Cassia. Il dit qu'ils venaient tous d'ailleurs. Et après, il parle d'un homme qu'il déteste. Et après, il se parle à lui-même. Regarde. Il a mis : « Il est temps, Claude, de montrer au Sénat où tu veux en venir. »
+— Il a écrit ça ?
+— Il l'a dit. Tout haut. Je le grave.
+Cassia a quarante-trois ans. C'est elle qui commande, tout le monde le sait, et elle s'habille en gris pour que ça ne se voie pas trop. Elle rit pour la deuxième fois de l'année.
+
+Le vieux Lucius est assis près de la forge, avec une couverture. Il a soixante-neuf ans, il ne voit presque plus rien. Il passe ses doigts sur les lettres.
+Son père avait eu le droit de voter parce qu'un ancêtre italien s'était battu quelque part. Lui a eu un procès, un jour, et des juges pour l'écouter. Il pense à Philon, qui a dû acheter tout ça avec ses pourboires. Il pense à un homme qui savait faire du fromage, et dont la parole ne comptait pas.
+— Ça parle de qui, au juste ? demande-t-il. Des Gaulois ?
+— Des riches, dit Cassia.
+— Ah.
+Il continue à lire avec ses doigts.
+— C'est un début, dit-il.
+Tout en bas, dans un coin où personne n'ira voir, Aper a frappé un petit marteau.
+V:Attesté : la Table claudienne existe. Elle a été retrouvée en 1528 dans une vigne de la Croix-Rousse, et on peut la voir au musée Lugdunum, à Lyon. Ce qui reste pèse plus de deux cents kilos. La phrase où Claude s'interrompt lui-même y est gravée. Il manque le haut. Personne ne connaît le nom de l'atelier, et il n'y a pas de petit marteau dans un coin. Enfin, pas sur les morceaux retrouvés.
+R:lucius2|Il a gravé le discours de l'empereur, lettre par lettre.
+R:cassia|Elle dirige l'atelier avec son frère. Officiellement, elle l'aide.
+R:aper|Seize ans, fils de Lucius le Jeune. Il a frappé le marteau de l'atelier dans un coin de la plaque.
+R:lucius|Presque aveugle, il a lu le discours avec ses doigts.
+@48b|R|condate|autel|Le jour où on l'accroche|Des étrangers, comme tout le monde
+Il fait beau. Toute la ville est montée à Condate. On a mis des fleurs autour de la grande plaque, et un crieur lit le discours à voix haute.
+Severus est au premier rang. Il a cinquante ans. Depuis le bain dans la Saône, il tousse, et il plaide pour des gens qui ne peuvent pas payer. Son père rêvait d'un fils sénateur. Il écoute, et son cœur bat plus vite qu'il ne voudrait.
+
+— « Les sénateurs vous disent que les Gaulois ont fait la guerre à Jules César pendant dix ans, lit le crieur. Opposez à cela cent ans de fidélité. »
+Autour de lui, des hommes en toge se poussent du coude, très émus.
+À Rome, certains avaient répondu : « Ils ont assiégé César, leurs grands-pères ont tué nos soldats. Ils sont riches, ils vont tout prendre. Il n'y aura plus de place pour nous. » Claude leur a parlé longtemps d'histoire. Il a dit que son propre ancêtre était un étranger, venu des collines voisines. Il a dit qu'Athènes et Sparte s'étaient perdues parce qu'elles avaient traité les vaincus en étrangers. Que Rome avait grandi en faisant le contraire. Et que toutes les choses qu'on croit très anciennes ont commencé un jour par être nouvelles.
+
+Le crieur arrive à la fin. Il lit le nom du peuple qui a obtenu le droit le premier. Ce sont les Éduens, ceux d'Augustodunum.
+Les autres attendront leur tour. Severus a un petit rire. Augustodunum ! La ville de {sacrovir:Sacrovir}. S'il était resté là-bas, il aurait eu la bonne adresse.
+— Tu es déçu ? demande quelqu'un derrière lui.
+C'est Cintus. Il a quarante-six ans, une toge bien coupée, de belles bagues. Il vend du vin et des chevaux, et il gagne en un mois ce que Severus gagne en un an. Il ne pourra jamais entrer au Sénat, lui. Pour un ancien esclave, c'est interdit, même s'il était l'homme le plus riche du monde. Ses petits-enfants, peut-être.
+Ils se parlent peu. Ils se saluent. Vingt-deux ans que Severus cherche le bon moment.
+
+Il regarde la plaque. *Toutes les choses qu'on croit très anciennes.* Il a passé sa vie à faire des phrases. Il n'en a pas trouvé une pour celle-là.
+— Il y a une place, à côté de moi, dit-il. Au premier rang.
+Cintus regarde le banc. C'est celui de la famille. Il est réservé.
+— Les gens vont demander à quel titre, dit-il.
+— Oui, dit Severus. Je leur répondrai.
+Cintus s'assoit. Il lisse sa toge. Les gens, en effet, regardent. Certains regardent les deux visages, l'un puis l'autre, et ils se mettent à chuchoter.
+C'est la seule chose politique que Severus ait vraiment réussie.
+V:Attesté : les arguments pour et contre sont ceux que donne Tacite, qui a récrit le discours. Sur le bronze, il est plus long et plus embrouillé. Les Éduens furent les premiers à obtenir ce droit. Un affranchi ne pouvait pas devenir sénateur ; il fallait attendre deux générations. Severus et Cintus sont inventés.
+R:claude|Il a obtenu que des Gaulois deviennent sénateurs. Son discours est gravé à Lugdunum.
+R:severus|Il a fait asseoir son demi-frère à côté de lui, devant toute la ville.
+R:cintus|Riche marchand de vin et de chevaux. Son frère lui a enfin fait une place.

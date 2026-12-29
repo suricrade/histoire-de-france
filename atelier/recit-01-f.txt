@@ -1,0 +1,503 @@
+=49-58|Les enfants des enfants se marient. Au Frêne et à l'atelier, on ne sait plus très bien à qui est quel neveu. À Rome, une mère a tout organisé pour que son fils règne. Il a seize ans, il préfère la musique.
+@49a|M|frene|frene|En juin 55|Un mariage qui ne compte pas
+C'est la même danse, sous le même arbre, et presque la même marmite.
+Aper a vingt-trois ans, des bras énormes et une chemise propre. Il est bronzier. Il est aussi le petit-fils de Lucius et de Prisca, qui ne sont plus là. Lucius est mort il y a six ans, assis près de la forge, la main sur un moule encore tiède. Prisca a tenu quatre ans de plus. Elle corrigeait encore les comptes de Cassia, dans son lit, et elle trouvait des fautes.
+La mariée, c'est Vinda. Elle a dix-neuf ans, elle est la fille du cordonnier qui a ri. Elle a des yeux gris et une question toutes les deux minutes.
+— Et si on ne s'entend pas ? a-t-elle demandé à Aper le premier jour.
+— On se disputera, a-t-il répondu. Tu as déjà commencé.
+
+Ils se connaissent depuis toujours. Il lui a appris à lire l'heure sur un cadran, elle lui a appris à siffler les oiseaux. L'hiver dernier, il s'est brûlé la main. C'est elle qui a changé le linge tous les jours. Le jour où ce n'était plus nécessaire, elle est venue quand même, et ils se sont regardés d'une autre façon.
+Tout le monde est heureux. C'est Cassia qui gâche la fête, parce que Cassia lit les lois.
+— Il est citoyen, dit-elle. Pas elle. Ils n'ont pas le [conubium:droit de mariage].
+— Ils sont en train de danser, fait remarquer Lucius le Jeune.
+— Ils ont le droit de danser. Mais pour Rome, ce n'est pas un vrai mariage. Leurs enfants suivront la mère. Ils ne seront pas citoyens.
+On se tait. Deux générations de Faber ont voté, porté la toge, eu des juges. Et ça s'arrête là, au milieu d'une danse, pour une fille aux yeux gris.
+
+Lucius le Jeune regarde son fils. Aper a tout entendu. Il sait depuis des mois.
+— Le vieux Philon a mis quatorze ans à acheter ce que j'ai eu gratuitement, dit-il. Et moi, je le donne pour rien ?
+— C'est ce que je te demande, dit son père.
+Aper réfléchit. Il n'est pas rapide, mais il va toujours jusqu'au bout.
+— Pas pour rien, dit-il.
+Et il retourne danser.
+Cassia a cinquante ans. On lui a proposé trois maris, et elle a dit non trois fois. Elle regarde les deux jeunes tourner, et elle essaie de calculer ce que ça vaut. Elle n'y arrive pas. Elle recommence. C'est la première fois qu'une addition lui résiste, et elle se surprend à taper du pied.
+
+Contre l'arbre, il y a une vieille dame immense avec une canne. Nertomara a soixante-quatorze ans. Le jour de son mariage à elle, elle avait vingt-deux ans et un bouquet de menthe.
+— Il était beau, le tien ? lui demande Vinda.
+— Il le croyait, dit Nertomara.
+Elle rit toute seule, un long moment.
+V:Attesté : un citoyen romain et une femme qui ne l'était pas pouvaient vivre ensemble, mais sans le « droit de mariage », leurs enfants prenaient le statut de la mère. Des femmes dirigeaient des commerces : on a leurs noms sur des tombes. Les familles sont inventées.
+R:aper|Bronzier et citoyen. Il a épousé Vinda en sachant que leurs enfants ne seraient pas citoyens.
+R:vinda|Mariée à Aper. Les familles du Frêne et de l'atelier n'en font plus qu'une.
+R:cassia|Cinquante ans. Elle dirige l'atelier et elle a refusé trois maris.
+R:lucius|Mort assis près de la forge, à soixante-dix ans.
+R:prisca|Elle corrigeait encore les comptes dans son lit.
+@49b|D|rome|palatin|D'octobre 54 à l'an 55|Des champignons
+{claude:Claude} adorait les champignons.
+Il avait fait tuer sa troisième femme, {messaline:Messaline}, qui s'était remariée avec un autre pendant qu'il était en voyage. Il avait juré devant ses soldats de ne plus jamais se marier. Trois mois après, il épousait sa propre nièce, {agrippine2:Agrippine}. Il avait fallu changer la loi.
+Agrippine est la fille de {germanicus:Germanicus}. C'est elle que sa mère portait dans les camps du Rhin, bébé. Son père est mort loin d'elle, sa mère de faim, ses frères en prison. Elle est la sœur de {caligula:Caligula}. À trente-huit ans, elle a tiré une leçon simple de tout ça : dans cette famille, on règne, ou on meurt.
+
+Elle a un fils d'un premier mari. Elle l'a fait adopter par Claude. Il s'appelle désormais {neron:Néron}. Il est passé devant Britannicus, le vrai fils, qui est plus jeune et qui a parfois des crises. Pour l'élever, elle a fait revenir d'exil le plus grand philosophe du temps, {seneque:Sénèque}.
+Mais Claude commence à regarder Britannicus en soupirant. Un soir, il dit que son destin est de supporter les crimes de ses femmes, puis de les punir.
+Le 12 octobre 54, on sert un très beau plat. [poison:Une dame qui s'y connaît], Locuste, a travaillé la sauce. Le plus gros champignon est pour l'empereur.
+
+Il est malade, il vomit, il va peut-être s'en sortir. Alors, dit-on, son médecin lui met une plume dans la gorge pour l'aider à vomir, et la plume est empoisonnée aussi.
+Le lendemain matin, on annonce qu'il va mieux. On fait même venir des acteurs pour le distraire. Il est déjà froid. Agrippine serre Britannicus dans ses bras en pleurant, et elle ne le lâche pas, pour qu'il ne puisse pas sortir.
+À midi, les portes s'ouvrent. C'est Néron qui paraît. Il a seize ans, des cheveux blonds, des taches de rousseur, un cou épais. Les gardes hésitent une seconde. Quelques-uns demandent où est Britannicus. Puis ils crient « Salut, empereur ! », parce qu'on leur a promis la même somme qu'à la dernière fois.
+Le soir, le chef de la garde lui demande le mot de passe.
+— « La meilleure des mères », dit Néron.
+
+Quatre mois plus tard, Britannicus boit un verre à table et tombe, tout raide. Il allait avoir quatorze ans.
+— C'est sa maladie, dit Néron sans se lever. Ça passera.
+Autour de la table, certains se sauvent. Les plus malins restent assis, et regardent l'empereur. Sa sœur Octavie, qui est aussi l'épouse de Néron, ne bouge pas un cil. Elle est très jeune, et elle a déjà appris à ne rien montrer.
+Agrippine, elle, a eu peur. On l'a vu. Elle ne savait pas. C'est ce soir-là qu'elle a compris ce qu'elle avait fabriqué.
+V:Attesté : le mariage de Claude avec sa nièce, l'adoption de Néron, la mort de Claude le 13 octobre 54, l'annonce retardée, le mot de passe. Le poison est raconté par Tacite, Suétone et Dion Cassius : c'est probable, mais certains historiens pensent à une intoxication ou à un malaise. La scène de la mort de Britannicus est chez Tacite.
+R:claude|Mort après un plat de champignons.
+R:agrippine2|Elle a mis son fils sur le trône. Elle commence à en avoir peur.
+R:neron|Empereur à seize ans.
+R:seneque|Philosophe, il élève et conseille Néron.
+@49c|P|condate|quais|Au printemps de l'an 58|La dernière traversée
+Deux hommes attendent le bac avec des bâtons, des cordes et un drôle d'instrument en bois.
+Ils sont de l'armée. Leur général, au nord, a eu une idée. Il veut creuser un canal entre la Moselle et la Saône. On pourrait aller en bateau de la mer de Marseille à la mer du Nord, sans jamais toucher terre. Les soldats n'ont pas de guerre en ce moment, autant qu'ils creusent.
+— C'est quoi, ton métier, la mère ? demande le plus jeune.
+Nertomara a soixante-dix-sept ans. Ça fait des années qu'on lui interdit de ramer. Alors elle vient très tôt, quand personne n'est levé.
+— Je fais traverser, dit-elle.
+
+Elle rame lentement. La rivière fume. Il fait ce froid doux des matins de mars.
+Le jeune homme mesure la largeur, la profondeur, la vitesse. Il jette un bout de bois dans l'eau et il compte. Il note. Il a l'air de découvrir la Saône.
+— Elle va dans quel sens ? dit-il. On ne voit pas.
+C'est vrai. C'est une rivière si calme que César lui-même s'y était trompé.
+— Il faut attendre un peu, dit Nertomara. Il faut la regarder. Et puis à un moment, on sent.
+Elle leur montre où l'eau est profonde, où elle dort, où elle est traître. Elle leur raconte la crue, la glace. Elle ne leur raconte pas un orateur tout bleu, ni un homme avec un sac sur la tête. Ils écrivent tout sur leurs tablettes, et elle trouve ça drôle. Sa rivière, dans un registre.
+— On dirait que vous la connaissez depuis toujours, dit le jeune.
+— Elle me connaît, dit-elle. Ce n'est pas pareil.
+
+Elle les dépose. Ils la saluent comme on salue un officier.
+Au retour, elle est seule. Au milieu, elle plante sa perche. C'est une habitude. La barque s'arrête.
+Elle est fatiguée, tout à coup, d'une fatigue agréable. Elle s'assoit au fond, contre le bois tiède. Elle a eu un seul homme dans sa vie, et il est parti deux fois. Elle a sorti un ennemi de l'eau. Son fils a ri au nez d'un empereur, il a dû tenir ça de quelqu'un. Elle n'a jamais appris à tisser.
+Un martin-pêcheur se pose sur la perche. Il est d'un bleu incroyable. Elle ne bouge plus.
+— Bon, lui dit-elle. Tu veux quoi ?
+
+C'est Nertus qui voit passer la barque, une heure plus tard, tout doucement, dans le sens du courant. Il croit d'abord que sa grand-mère dort.
+On l'enterre là-haut, entre Vindulos et une petite fille qu'elle n'a pas connue. Vinda, qui attend un bébé, y porte de la menthe.
+Et le canal ne se fera pas. Un gouverneur jaloux a écrit au général que l'empereur risquait de mal le prendre. Il n'y aura rien d'autre, de toute cette affaire, que quelques lignes dans un livre d'histoire. Et sur une tablette perdue, quelque part, une largeur, une profondeur, et : « La batelière dit qu'il faut attendre. »
+V:Attesté : en l'an 58, le général Lucius Antistius Vetus voulut relier la Moselle à la Saône par un canal. Aelius Gracilis, gouverneur de la Belgique, l'en dissuada par jalousie. Tacite le raconte. Le canal a été creusé dix-huit siècles plus tard. César écrit bien que la Saône coule si doucement qu'on ne voit pas dans quel sens. Nertomara est inventée.
+R:nertomara|Morte dans sa barque, au milieu de la rivière, à soixante-dix-sept ans.
+R:vinda|Elle attend un bébé. Elle a porté de la menthe sur la tombe de sa grand-mère.
+R:nertus|Il a vu passer la barque.
+=59-63|Quand il était petit, l'empereur était gentil. On l'a entendu dire, devant sa première condamnation à mort à signer : « Je voudrais ne pas savoir écrire. » Il a vingt et un ans, il sait très bien, maintenant.
+@59a|D|misene|golfe|En mars 59|Le bateau qui coule
+Comment tue-t-on sa mère, quand tout le monde vous regarde ?
+{neron:Néron} y pense depuis des mois. Le poison, elle s'en méfie, elle en a trop servi. Le couteau, ça se voit. Un ancien esclave, qui commande la flotte, a proposé quelque chose de nouveau : un bateau truqué. Le plafond tombe, la coque s'ouvre, et on accuse la mer. Qui irait soupçonner la mer ?
+Il l'invite à dîner au bord de l'eau, près de Naples. Il est tendre, il est drôle. En la raccompagnant, il l'embrasse sur les yeux et la serre longtemps. Même un homme comme ça, dit Tacite, avait peut-être le cœur serré.
+
+La nuit est claire, la mer est plate. On n'aurait pas pu choisir pire. {agrippine2:Agrippine} est couchée sur un lit, une servante à ses pieds. Tout à coup le plafond s'écroule. Il y avait du plomb dessus. Il écrase un homme, mais les montants du lit sont solides, et ils arrêtent le reste. Le bateau penche et ne coule pas. La moitié de l'équipage n'est pas au courant et se bat pour le redresser.
+Dans l'eau, une femme appelle au secours. Elle crie : « Je suis Agrippine ! Sauvez la mère de l'empereur ! » C'était la servante. On la tue à coups de rames.
+Agrippine a entendu. Elle ne crie pas. Elle est blessée à l'épaule, elle nage. Des pêcheurs la recueillent.
+
+Une fois chez elle, elle réfléchit. Elle a compris, et elle fait la seule chose possible : elle fait semblant de ne pas avoir compris. Elle envoie dire à son fils qu'elle est vivante, grâce aux dieux, qu'elle va bien, et qu'il ne vienne pas tout de suite.
+Néron devient fou de peur. Il fait réveiller {seneque:Sénèque} et {burrus:Burrus}, le chef de la garde. Les deux hommes les plus sages de Rome se taisent un très long moment. Puis Sénèque regarde Burrus, et il demande si les soldats pourraient le faire. Il ne dit pas quoi.
+— Mes soldats ne toucheront pas à une fille de {germanicus:Germanicus}, répond Burrus.
+Ils n'ont pas dit non. Ils ont dit : pas les miens.
+
+Ce sont des marins qui y vont. Dehors, la plage est noire de monde. Les gens sont venus avec des torches pour la féliciter d'être en vie. On les chasse.
+Dans la chambre, il y a une petite lampe. La dernière servante se lève et s'en va.
+— Toi aussi, tu me laisses ? dit Agrippine.
+Le premier coup est sur la tête. Quand elle voit l'épée, elle montre son ventre.
+— Frappe ici, dit-elle. C'est de là qu'il est sorti.
+Des années plus tôt, des devins lui avaient prédit que son fils régnerait, et qu'il la tuerait. Elle avait répondu : « Qu'il me tue, pourvu qu'il règne. »
+Le lendemain, Néron reste muet pendant des heures. Il sursaute. Puis des officiers viennent le féliciter d'avoir échappé à un complot de sa mère. On lui serre la main. On remercie les dieux dans toutes les villes. Il s'aperçoit que c'est permis.
+C'est Sénèque qui écrit la lettre au Sénat.
+V:Attesté : le meurtre d'Agrippine en mars 59 est l'un des récits les plus célèbres de Tacite. Le bateau, la servante tuée à sa place, le silence de Sénèque et Burrus, les derniers mots s'y trouvent. Les détails varient chez Suétone et Dion Cassius. Officiellement, elle s'était suicidée après avoir comploté.
+R:agrippine2|Assassinée sur l'ordre de son fils.
+R:neron|Il a fait tuer sa mère, et on l'a félicité.
+R:seneque|Le philosophe a écrit la lettre qui justifiait le meurtre.
+R:burrus|Chef de la garde. Il n'a pas dit non. Il est mort trois ans après, d'une maladie ou d'un poison.
+@60a|P|londinium|londres|En l'an 60|La femme au bol
+Dannillos a quarante ans, et il tient une carriole.
+Il a pris une flèche dans la cuisse. On l'a mis avec les blessés, à Londinium, une ville de marchands, toute neuve, sans murailles. Et le général vient d'arriver. Il regarde la ville, il compte ses hommes. Il décide de l'abandonner.
+— Ceux qui peuvent marcher viennent avec nous, dit l'officier.
+Il ne regarde pas la carriole. Des femmes le tirent par le manteau. Des vieux s'assoient sur leur porte.
+{boudicca:Boudicca} arrive, avec cent mille personnes.
+
+C'est une reine. Son mari est mort en laissant la moitié de tout à Rome, pour qu'on respecte l'autre moitié. Les Romains ont pris les deux. Elle a protesté. On l'a attachée et on l'a fouettée. On a violé ses filles devant elle. Dans le même temps, à Rome, des gens très riches ont réclamé tout d'un coup leurs prêts aux Bretons. On dit que le philosophe {seneque:Sénèque} en réclamait quarante millions.
+Alors elle est montée sur son char, avec ses filles, et tout un peuple a suivi. Camulodunum a brûlé. Les colons se sont enfermés dans le temple de {claude:Claude}, celui qu'on avait forcé les Bretons à payer. Ils ont tenu deux jours.
+Dannillos a vu le ciel rouge. Il pense à son père dans une forêt. Il pense à sa mère, qui l'avait emporté, lui, pendant qu'on pendait les collecteurs. Il se demande de quel côté elle serait.
+
+La carriole n'a plus de cheval. Il rampe jusqu'à une ruelle. Une femme est là, sur le pas d'une porte, avec un panier. Une Bretonne, la cinquantaine, des mains de blanchisseuse.
+Elle regarde l'uniforme. On entend déjà des cris au bout de la rue.
+— Toi, dit-elle. Tu es celui du bol.
+Il ne comprend pas tout de suite. Puis il se rappelle. C'était il y a dix-sept ans, dans un village. Il montait la garde. La nuit suivante, son camarade avait voulu donner un coup de pied dans un bol posé par terre, pour rire. Dannillos l'avait attrapé par le col.
+— Pour qui c'était ? demande-t-il.
+— Pour mon fils. Vous l'aviez emmené.
+— Il est revenu ?
+Elle ne répond pas. Elle ouvre une trappe, dans le sol. C'est une fosse à grain. Elle est vide, elle sent la poussière et la souris.
+— Ne respire pas trop, dit-elle.
+
+Il reste là-dessous deux jours. Au-dessus, il entend tout. Je ne vais pas l'écrire, Dion Cassius l'a fait. On ne prenait pas de prisonniers.
+Puis il ne reste que le bruit du feu. Aujourd'hui encore, quand on creuse à Londres, à quatre mètres sous les banques, on trouve une couche rouge. C'est cette nuit-là.
+Quand il soulève la trappe, la ruelle n'existe plus. Il cherche la femme pendant des heures. Il ne la trouve ni parmi les vivants, ni parmi les morts.
+Quelques semaines plus tard, dix mille soldats écrasent l'armée de Boudicca. Les Bretons étaient si sûrs de gagner qu'ils avaient amené leurs familles sur des chariots, en cercle derrière eux, pour regarder. Quand ils ont voulu fuir, les chariots leur ont barré la route. On n'a épargné ni les femmes, ni les bêtes. La reine a pris du poison, ou elle est morte de maladie.
+On donne une médaille à Dannillos. Il a été blessé, il a survécu, c'est très romain.
+Ce soir-là, il pose un bol devant sa tente, avec une pierre dessus. Quelqu'un lui demande pour qui.
+— Ça ne te regarde pas, dit-il.
+V:Attesté : la révolte de Boudicca en 60 ou 61, les coups, le viol de ses filles, les dettes réclamées, les trois villes brûlées et l'abandon de Londinium par le gouverneur Suetonius Paulinus. Tacite parle de soixante-dix mille morts dans ces villes, et de quatre-vingt mille Bretons tués à la bataille : ces chiffres sont sans doute gonflés. La couche rouge brûlée existe sous Londres et sous Colchester. La somme prêtée par Sénèque vient de Dion Cassius, qui ne l'aimait pas. Dannillos et la femme sont inventés.
+R:boudicca|Reine des Icènes. Fouettée par les Romains, elle a brûlé trois villes avant d'être vaincue.
+R:dannillos|Abandonné blessé à Londinium, il a été caché par une Bretonne. Elle se souvenait de lui.
+@61a|R|rome|forum|En l'an 61|Quatre cents
+Cintus est à Rome pour vendre du vin.
+Il a cinquante-neuf ans. Il a un secrétaire, trois bateaux, une fille, Secundina, et des chaussures sur mesure. Il a pris l'habitude qu'on lui dise « maître ». Lui, il n'a jamais acheté personne. On le trouve original.
+Ce matin, il ne peut pas traverser la rue. La foule est trop serrée. Les gens ont des pierres et des torches.
+— Qu'est-ce qui se passe ?
+— Ils vont tuer les quatre cents, dit une femme.
+
+Le préfet de la ville a été assassiné chez lui par un de ses esclaves. Une histoire de liberté promise, payée, puis refusée. Ou une histoire de jalousie, on ne sait pas.
+Il y a une vieille règle. Quand un maître est tué dans sa maison, tous les esclaves qui dormaient sous son toit doivent mourir, parce qu'ils auraient dû l'empêcher. Il était très riche. Ils sont quatre cents.
+Au Sénat, on a discuté. Certains trouvaient que c'était trop. Un grand juriste, Cassius, a répondu :
+— Nous avons chez nous des nations entières, avec d'autres dieux, ou pas de dieux du tout. On ne tient cette racaille que par la peur. Des innocents vont mourir, oui. Tout grand exemple a quelque chose d'injuste.
+Des voix ont protesté, tout bas. Personne ne s'est levé pour le contredire. La peur a gagné.
+
+{neron:Néron} a fait venir l'armée. Il y a un soldat tous les deux pas, sur tout le trajet.
+Ils passent. Des cuisiniers avec de la farine sur les bras. Des coiffeuses. Un vieux qu'on porte. Un garçon qui a dû être palefrenier : Cintus reconnaît la démarche. Une nourrice tient deux enfants par la main, et elle leur parle tout le temps, comme si on allait au marché.
+Quelqu'un lance une pierre. Un soldat baisse sa lance. Toute la foule pousse un grand soupir de colère, et personne ne bouge.
+Cintus s'est accroché à un poteau. Son père est mort à table, à lui, en racontant une histoire drôle. Et s'il ne s'était pas étouffé tout seul ? Si l'un d'eux avait craqué, un soir ? Il compte. Ils étaient soixante, à la villa. Sa mère avait quarante-huit ans, une pièce sans fenêtre.
+— Vous vous sentez mal, maître ? demande son secrétaire.
+— Ne m'appelle pas comme ça, dit-il.
+
+Quand il rentre, il a maigri. Il va voir Taurina à l'écurie. Elle a le même âge que lui, à cinq semaines près. Elle a recommencé son élevage, avec deux juments, puis vingt.
+— Combien d'esclaves reste-t-il au domaine ? demande-t-il.
+— Quarante et un. Ils sont à Victor, maintenant. Severus est mort il y a onze ans, son fils a tout repris.
+— Je les achète.
+— Ça coûterait tout ce que tu as.
+— Je sais compter, dit Cintus. Ça doit être de famille.
+C'est la première fois qu'il le dit tout haut. Elle pose sa brosse.
+Il n'aura pas les quarante et un. Victor lui en vend neuf, au prix fort, parce qu'il faut bien que quelqu'un fasse la moisson. Il les libère un matin de janvier. Une vieille femme lui demande ce qu'elle doit faire maintenant.
+— Je ne sais pas, dit-il. Au début, on dort mal.
+V:Attesté : le meurtre du préfet Pedanius Secundus en 61, l'exécution de ses quatre cents esclaves, enfants compris, le discours du juriste Caius Cassius, la foule en colère et l'armée le long du trajet. Tout est chez Tacite. Des affranchis possédaient très souvent eux-mêmes des esclaves : Cintus, lui, est une exception, et il est inventé.
+R:cintus|À Rome, il a vu passer quatre cents esclaves innocents qu'on menait à la mort. Il a racheté et libéré neuf personnes.
+R:taurina|Elle a recommencé son élevage. Cintus lui a dit tout haut qu'ils étaient de la même famille.
+R:victor|Fils de Severus, il dirige le domaine des Taurus.
+R:severus|Mort en l'an 50. La Saône gelée lui avait laissé une toux.
+=64-65|Deux villes brûlent. La première, c'est Rome. Lugdunum lui envoie quatre millions de sesterces pour l'aider à reconstruire. Un an plus tard, il faudra renvoyer l'argent dans l'autre sens.
+@64a|D|rome|rome|À partir du 18 juillet 64|Six jours et sept nuits
+Ça commence près du grand cirque, dans des boutiques pleines d'huile. Il fait chaud, il y a du vent.
+La fille du cordonnier a cinquante-huit ans. Elle a passé sa vie à avoir peur du feu, comme tout le monde au cinquième étage. Quand elle entend le bruit, elle sait. Ce n'est pas un crépitement. C'est un souffle, comme une très grosse bête qui respire.
+Elle prend sa boîte à outils. Elle laisse tout le reste.
+
+Dans les ruelles, on se bouscule, on se perd. Le feu va plus vite que les gens. On se retourne, il est derrière ; on court plus loin, il est déjà devant. Des hommes empêchent d'éteindre, et jettent même des torches, en criant qu'ils ont des ordres. C'est peut-être vrai. C'est peut-être seulement pour voler.
+Ça dure six jours, puis ça repart. Sur quatorze quartiers, il en reste quatre debout.
+{neron:Néron} n'est pas là. Il est à Antium, au bord de la mer. Il rentre quand son palais brûle. Il ouvre ses jardins aux gens sans toit, il fait venir du blé, il fait baisser les prix. Il fait ce qu'il faut.
+Seulement, une rumeur court. Pendant que la ville brûlait, il serait monté sur une scène privée, et il aurait chanté la chute de Troie. Et puis, sur les cendres, il se fait construire une maison couverte d'or, avec un lac, et une statue de lui haute de trente mètres. C'est {zenodore:Zénodore} qui la fait, un sculpteur qui a travaillé en Gaule.
+— Enfin, je vais être logé comme un homme, dit Néron.
+
+On dit qu'il a mis le feu. Il lui faut des coupables. Il en trouve : des gens d'une petite secte venue de Judée. On les appelle [chretiens:les chrétiens]. On ne les aime pas, on raconte des horreurs sur eux.
+La femme connaît l'une d'elles. C'est une blanchisseuse, Junia. Elle lui avait parlé, un jour, d'un homme mort sur une croix et qui était revenu. La femme avait haussé les épaules. Des croix, elle en a vu.
+Le soir, dans les jardins de Néron, on fait un spectacle. On en a cousu certains dans des peaux de bêtes, et on a lâché les chiens. On en a attaché d'autres à des poteaux, enduits de poix, et quand la nuit tombe, on les allume. Ils servent de lampes. L'empereur se promène au milieu, habillé en cocher.
+
+Les gens étaient venus pour voir des coupables punis. Au bout d'un moment, ils ne parlent plus. Quelqu'un s'en va, puis d'autres.
+— Ce n'est pas pour nous qu'on fait ça, dit un homme. C'est pour lui.
+La fille du cordonnier cherche Junia parmi les poteaux. Elle voudrait et elle ne voudrait pas la trouver. Elle ne sait pas prier leur dieu. Alors elle dit seulement son nom.
+On raconte que {pierre:Pierre}, l'ami pêcheur, est mort ces jours-là, lui aussi sur une croix, et {paul:Paul} un peu plus tard, d'un coup d'épée.
+V:Attesté : l'incendie du 18 juillet 64 et ses quatorze quartiers, dont trois détruits en entier et sept très abîmés. Attesté aussi : le supplice des chrétiens, raconté par Tacite. Néron n'était pas à Rome, et la plupart des historiens pensent que l'incendie était un accident. La mort de Pierre à Rome vient de la tradition chrétienne. La femme et Junia sont inventées.
+R:neron|On l'accuse d'avoir brûlé Rome. Il a fait accuser les chrétiens.
+R:pierre|Mort à Rome, sur une croix, d'après la tradition.
+R:zenodore|Sculpteur, il fait pour Néron une statue de trente mètres.
+@65a|M|lugdunum|lyon|Une nuit de l'an 65|Entre une grande ville et rien
+Personne n'a su où ça avait commencé.
+Aper se réveille parce qu'il fait jour. Il est minuit. Il voit la fenêtre toute rose, et il pense, bêtement, que c'est beau. Puis Vinda hurle.
+Ils ont deux enfants : Priscilla, sept ans, et Philo, trois ans. Il les attrape sous les bras comme des sacs. L'escalier brûle déjà. Vinda jette les paillasses par la fenêtre, elle jette les petits dessus, elle saute. Dans la rue, il pleut des tuiles.
+
+La forge est au rez-de-chaussée. Il y a du charbon là-dedans pour tout l'hiver.
+Lucius le Jeune a soixante-trois ans. Il a sorti sa sœur, il l'a posée de force sur une borne. Cassia tousse, elle serre contre elle le coffre des comptes.
+— La petite, crie-t-elle. L'apprentie ! Elle dort derrière !
+Personne n'y avait pensé. Elle a douze ans, elle est arrivée le mois dernier. Aper pose les enfants, mais son père est déjà parti. Il s'est mis un tablier mouillé sur la tête. Il a passé cinquante ans devant des fours, il n'a pas peur du feu, il lui parle comme à un collègue.
+On le voit ressortir. Il porte quelque chose de roulé dans le tablier. Il le lance à Aper, comme on lance un moule.
+Il lui sourit. Il est tout noir. Il dit : « Je n'ai pas fermé le… »
+Et le plafond tombe.
+
+Au matin, il n'y a plus de ville. On voit la rivière depuis des endroits d'où on ne l'avait jamais vue. Les gens marchent au milieu de la fumée en cherchant leur rue.
+Une seule nuit a suffi. Un homme de Lugdunum, qui est à Rome, l'écrira à son ami {seneque:Sénèque}. Et Sénèque répondra : « Une nuit a séparé une très grande ville de rien du tout. Il m'a fallu plus de temps pour te le raconter qu'il ne lui en a fallu pour mourir. »
+
+L'apprentie s'appelle Lalla. Elle est vivante. Elle n'a pas dit un mot depuis.
+Aper fouille à mains nues. Il a déjà les cils brûlés, alors un peu plus ou un peu moins. Il cherche son père. Quand il l'a trouvé, il reste assis à côté de lui jusqu'à ce que Vinda vienne lui prendre le bras.
+Au-dessus de la porte, il n'y a plus de porte. Dans les cendres, Priscilla ramasse un petit bonhomme noir, long comme la main. Le bronze n'a pas fondu. On reconnaît les trois mèches et l'oreille ratée.
+— C'est qui ? demande-t-elle.
+Cassia l'essuie avec sa manche. Elle a soixante ans. Elle vient de perdre son frère, sa maison et tous ses clients. Elle cherche un chiffre à dire, et il n'y en a pas.
+— C'est le premier que ton grand-père a fait tout seul, dit-elle. Il était très content. On ne lui a jamais dit, pour l'oreille.
+V:Attesté : Lyon a brûlé en une nuit. La lettre 91 de Sénèque à Lucilius en parle : la phrase est de lui, à peine raccourcie. L'homme de Lyon s'appelait Liberalis. Tacite ajoute que Néron rendit à la ville les quatre millions qu'elle lui avait envoyés. L'année est discutée : 64 ou 65. La famille est inventée.
+R:lucius2|Mort en sauvant une apprentie de l'incendie, à soixante-trois ans.
+R:aper|Il a tout perdu en une nuit, sauf sa femme et ses enfants.
+R:cassia|Elle a sauvé les comptes d'un atelier qui n'existe plus.
+R:priscilla|Sept ans, fille d'Aper et de Vinda. Elle a retrouvé un petit Auguste dans les cendres.
+R:philo|Trois ans, fils d'Aper et de Vinda.
+@65b|P|frene|frene|L'hiver de l'an 65|Trente et un à table
+Ils sont arrivés par la route du nord, en file, avec de la suie dans les rides. Carantillos devant, qui boite. Sa boutique a brûlé aussi, avec un tout petit modèle de semelle qu'il gardait dans une boîte. Aper porte Philo. Cassia porte son coffre.
+Au Frêne, Suadugena les attendait. Elle a soixante-deux ans, des cheveux roux devenus blancs, et elle a mis au monde la moitié de ceux qui montent le chemin.
+Elle les compte.
+— Trente et un, dit-elle. On va rajouter de l'eau.
+
+L'hiver est dur. On dort en rangs, tête-bêche. On ronfle dans trois langues. Ahta, la vieille Frisonne, dit que ça sent enfin comme chez elle.
+Lalla, l'apprentie, ne parle toujours pas. Elle s'assoit à côté de Nertus, qui a trente-deux ans, un petit garçon d'un an, et une façon tranquille de réparer les choses sans en faire une histoire. Un soir, elle lui tend le marteau au bon moment. Puis les clous. Puis elle dit : « Pas celui-là. » On fait semblant de n'avoir rien remarqué, et Suadugena va pleurer dans la grange.
+
+En janvier, il n'y a plus de farine.
+Un matin, une charrette monte. Elle est chargée de blé, de lard, de couvertures. C'est Taurina qui conduit. Elle a soixante-trois ans, un manteau d'homme. À côté d'elle, sur le banc, il y a un vieux monsieur très bien habillé qui a mal au cœur : Cintus n'a jamais aimé les charrettes.
+Une voiture du domaine des Taurus, dans cette cour. On n'avait jamais vu ça. Les vieux se sont levés.
+Taurina saute à terre. Elle n'a pas préparé de phrase. Elle regarde l'arbre. Elle l'a vu toute sa vie, de l'autre côté de l'eau, sans savoir ce que c'était.
+— Je suis la fille de Taurus, dit-elle. Je ne viens pas demander pardon, ça ne sert à rien. J'apporte du blé.
+Personne ne bouge. Il y a des morts dans tous les regards.
+
+C'est Carantillos qui s'avance. Il a cinquante-neuf ans, les sourcils de son père. Il prend un sac sur le dos de la charrette. Il plie un peu.
+— Combien on te doit ? demande-t-il. Avec les intérêts ?
+Il y a des enfants, autour, qui ne comprennent pas pourquoi le silence est aussi lourd.
+— Rien, dit Taurina. C'est nous qui n'avions pas fini de payer.
+Il réfléchit. Il regarde Cintus, qui est vert.
+— Vous avez mangé ? dit-il.
+On rajoute de l'eau. Ils sont trente-trois.
+À table, Cintus est assis à côté de Cassia. Ils parlent tout de suite d'argent. Il en a, elle sait quoi en faire. La ville va devoir se reconstruire, il faudra des clous, des robinets, des gonds, des milliers. Au dessert, qui est une pomme pour quatre, ils ont signé.
+Il meurt au printemps, d'un coup de froid, dans une chambre qui a trois fenêtres. Sa fille Secundina continue l'affaire. À l'atelier neuf, Priscilla a posé le petit Auguste au-dessus de la porte.
+V:Attesté : Lyon s'est relevée vite : quatre ans plus tard, c'était de nouveau une ville riche et puissante. Des affranchis enrichis prêtaient leur argent aux artisans. Pour le reste, aucun texte ne dit où sont allés les habitants après le feu. Ils avaient des cousins, comme tout le monde.
+R:taurina|Elle a apporté du blé au Frêne, l'hiver après l'incendie.
+R:carantillos|Il a invité à table la fille de l'homme qui avait enfermé son père.
+R:cintus|Son argent a relevé l'atelier. Il est mort au printemps.
+R:lalla|Apprentie sauvée du feu. Elle s'est remise à parler en tendant des clous.
+R:suadugena|Elle a nourri trente et une personnes tout l'hiver.
+R:cassia|Elle a remonté l'atelier avec l'argent de Cintus.
+=66-67|Deux ans de paix, de poutres et de plâtre. Lugdunum ressemble à un chantier, on y vit très bien. À Rome, l'empereur est parti chanter en Grèce. Il a gagné mille huit cent huit couronnes, y compris dans une course où il est tombé de son char.
+@66a|P|frene|frene|En l'an 66|Deux plaques de bronze
+Le dernier de la famille à avoir vu la mer du Nord monte le chemin en boitant.
+Dannillos a quarante-six ans. Il a fini son temps. Dans son sac, enveloppées dans une chemise, il y a [diplome:deux plaques de bronze] de la taille d'une main, attachées ensemble par un fil. Son nom est gravé dessus. Sept témoins ont mis leur sceau. À Rome, le texte original est cloué sur un mur.
+Il s'appelle maintenant Tiberius Claudius Dannillos. Il est citoyen romain. Lui, et ses enfants après lui.
+Il est venu le montrer à son père. Il sait bien que Bellicus est mort il y a cinq ans. Une lettre l'a trouvé, là-bas. Mais il avait dit qu'il viendrait.
+
+Il pose les plaques sur la tombe. Le soleil tape dessus.
+Il y a deux cuillères plantées dans la terre, à côté. L'une est usée jusqu'au trou.
+— Tu vois, dit-il. Ils ne l'ont pas perdu, celui-là.
+Derrière lui, quelqu'un fait un bruit avec sa langue. C'est Ahta. Elle a plus de soixante-dix ans, elle a perdu ses dents, elle a gardé ses yeux.
+— Ils n'avaient pas perdu le sien non plus, dit-elle.
+Il se retourne.
+— Il me l'a dit la nuit où il est mort, continue-t-elle. Pas avant. Quarante ans, qu'il a attendu. Il m'a fait promettre de ne le dire à personne. Je suis vieille, j'oublie mes promesses.
+
+Elle raconte. Un champ d'orge, près d'Augustodunum. Un garçon avec une fourche à l'envers. Un cavalier, et une liste.
+Dannillos s'est assis par terre.
+Matugenos est mort il y a quatorze ans, dans un sillon, en plein soleil. Il a dirigé cette ferme pendant plus de vingt ans. Il a fait rire son frère tous les soirs, avec la même plaisanterie : « Alors, ils l'ont retrouvé, ton nom ? » Il n'a jamais su. Bellicus riait à chaque fois.
+— Pourquoi il ne lui a pas dit ?
+— Parce que l'autre aurait passé sa vie à rembourser, dit Ahta. Dans cette famille, vous êtes tous comme ça.
+Il regarde les plaques. On les lui a données pour vingt-cinq ans de service, une blessure, et deux ou trois choses qu'il ne racontera jamais. On les avait enlevées à son père pour s'être couché sur son frère.
+Il pense qu'il y a une erreur quelque part, et qu'elle est gravée dans le bronze.
+
+Une femme est arrivée derrière eux, un panier à la main. C'est Banona, la fille de Matugenos. Elle a quarante-huit ans, les bras de son père. Elle a tout entendu. Elle ne dit rien pendant un bon moment.
+Puis elle pose son panier. Elle s'agenouille devant la tombe de son oncle, et elle arrache les mauvaises herbes. Elle le fait très soigneusement, une par une.
+— Trente et un ans, dit-elle enfin. C'est ce qu'il a vécu de plus. Et moi, j'avais trois ans.
+Le soir, Dannillos accroche les deux plaques au mur. Il les a mises face contre le bois. On voit seulement le dos, tout lisse. Là, avec un clou, il a gravé un nom, en grosses lettres maladroites. Ce n'est pas le sien.
+V:Attesté : on a retrouvé plus de mille de ces diplômes militaires. Ils portaient les noms de sept témoins, et l'original était affiché à Rome. Les hommes devenus citoyens sous Claude ou Néron s'appelaient souvent Tiberius Claudius. Les mille huit cent huit couronnes de Néron et sa chute de char sont chez Dion Cassius et Suétone. La famille est inventée.
+R:dannillos|Citoyen romain après vingt-cinq ans d'armée. Il a gravé le nom de son père au dos de son diplôme.
+R:ahta|Elle a enfin révélé pourquoi Bellicus n'avait jamais été citoyen.
+R:bellicus|Mort en l'an 61. Il n'a jamais dit à son frère ce qu'il avait perdu pour lui.
+R:matugenos|Mort en l'an 52, sans savoir.
+R:banona|Fille de Matugenos. Elle vient d'apprendre à qui elle doit d'avoir eu un père.
+=68|Un homme se lève en Gaule, et dit tout haut que l'empereur est ridicule. En trois mois, tout s'écroule. On croyait que Rome choisissait ses maîtres à Rome. On va découvrir que ça peut se faire ailleurs.
+@68a|R|vesontio|champ|De mars à mai|Une bataille par erreur
+{vindex:Vindex} est gouverneur de Lugdunum. Son père était déjà sénateur, grâce à {claude:Claude}, mais son arrière-grand-père était un roi gaulois. Il monte sur une estrade et il dit :
+— Je l'ai vu, moi, cet homme, si on peut l'appeler un homme. Je l'ai vu sur une scène, en costume, faire une femme qui accouche.
+Il ne veut pas quitter l'Empire. Il veut un autre empereur. Il a écrit à un vieux général d'Espagne, {galba:Galba}. Il a derrière lui cent mille Gaulois, dit-on, et aucun soldat de métier.
+{neron:Néron} l'apprend à Naples, pendant qu'il regarde des lutteurs. Il continue à regarder les lutteurs. Une seule chose l'a blessé dans la lettre : Vindex a écrit qu'il jouait mal de la cithare.
+
+Victor, le fils de Severus, a quarante-deux ans. Il est grand, il est bon cavalier, il s'ennuie. Son père lui a répété toute sa vie de ne jamais monter sur une table.
+— Tu te souviens de ce que faisait ton grand-père ? lui dit sa fille.
+Elle s'appelle Julia Severa, elle a vingt ans, elle lit tout ce qu'elle trouve.
+— Il attendait de voir qui gagnait.
+— Justement, dit Victor. Je voudrais savoir ce que ça fait, une fois, de ne pas attendre.
+Lugdunum a fermé ses portes à Vindex. La ville est reconnaissante à Néron, qui a payé après l'incendie. Vienna, en face, est pour Vindex. Victor traverse le Rhône la nuit, avec trente cavaliers.
+
+Au mois de mai, l'armée du Rhin descend. Elle est commandée par {verginius:Verginius Rufus}. Elle s'arrête devant Vesontio. Vindex arrive. Les deux chefs s'écrivent, puis ils se voient seuls, sous une tente. On ne sait pas ce qu'ils se sont dit. Tout le monde a pensé qu'ils s'étaient mis d'accord contre Néron.
+Vindex fait avancer ses hommes vers la ville, tranquillement, comme on va dîner.
+Les légions les voient venir. Personne ne leur a rien expliqué. Elles attaquent.
+Victor est à cheval, son casque accroché à la selle. Il faisait chaud. Il discutait avec son voisin du prix du vin. Il met plusieurs secondes à comprendre que les gens qui arrivent en courant ne viennent pas les saluer.
+Ce n'est même pas une bataille. Vingt mille Gaulois meurent dans les prés, au bord du Doubs, et beaucoup n'ont pas eu le temps de sortir leur épée.
+Vindex regarde ça. Il croit que tout est perdu. Il se tue avant le soir.
+S'il avait attendu un mois, il aurait gagné.
+
+Victor revient en juin, à pied, sans son cheval. Il ne parle plus du tout de politique. Il s'assoit dans la galerie, là où son père répétait ses discours.
+— Alors, ça fait quoi ? demande Julia Severa.
+Il regarde ses mains.
+— On parlait du prix du vin, dit-il.
+V:Attesté : la révolte de Vindex au printemps 68, sa moquerie de Néron sur scène, l'entrevue de Besançon et la bataille engagée, semble-t-il, par les soldats eux-mêmes. Plutarque parle de vingt mille morts. Ce qui s'est vraiment passé entre les deux généraux est encore discuté. Attesté aussi : Lyon resta fidèle à Néron, et Vienne soutint Vindex. Victor est inventé.
+R:vindex|Gouverneur gaulois, il a soulevé la Gaule contre Néron. Il s'est tué après une bataille que personne n'avait voulue.
+R:victor|Parti avec Vindex, il est revenu à pied.
+R:verginius|Ses légions ont écrasé Vindex. Elles ont voulu le faire empereur, et il a refusé.
+R:juliasevera|Vingt ans, fille de Victor. Elle lit tout, et elle pose les bonnes questions.
+@68b|D|rome|rome|Dans la nuit du 8 au 9 juin|Quatre serviteurs et une aiguille
+{neron:Néron} se réveille à minuit. Il n'y a plus de gardes.
+Il appelle. Personne. Il va frapper aux portes de ses amis, dans le palais, et aucune ne s'ouvre. Quand il revient, on a volé ses couvertures, et même la boîte en or où il gardait du poison.
+— Est-ce que je n'ai donc plus ni ami, ni ennemi ? demande-t-il dans le noir.
+Il a trente ans. Il règne depuis presque quatorze ans.
+
+Il s'enfuit à cheval, pieds nus, un mouchoir sur la figure, avec quatre serviteurs. Il y a des éclairs, la terre tremble un peu. En longeant le camp des gardes, il entend les soldats crier contre lui.
+Il se cache dans la maison d'un ancien esclave, à la campagne. Pour ne pas être vu, il y entre à quatre pattes, par un trou creusé dans le mur. Il a soif. Il boit dans une mare, avec sa main.
+— Voilà donc l'eau glacée de Néron, dit-il.
+C'était sa boisson préférée. Il en avait inventé la recette : on la faisait bouillir, puis refroidir dans la neige.
+On creuse un trou à sa taille. Il dit où mettre le marbre. Il pleure, il répète la même phrase.
+— Quel artiste va mourir avec moi !
+
+Un coureur apporte une lettre. Le Sénat l'a déclaré ennemi public. On va l'exécuter « à la mode des ancêtres ».
+— C'est quoi, la mode des ancêtres ? demande-t-il.
+On lui explique. On déshabille le condamné, on lui coince le cou dans une fourche, et on le bat jusqu'à ce qu'il meure.
+Il prend deux poignards. Il essaie la pointe. Il les range. Il dit que ce n'est pas encore l'heure. Il demande à un des autres de se tuer d'abord, pour lui montrer l'exemple. Personne n'y tient.
+On entend des chevaux. Alors il cite un vers d'Homère, en grec, bien prononcé. Et il s'enfonce la lame dans la gorge, avec l'aide de son secrétaire. Un officier entre en courant, il fait semblant de vouloir le sauver.
+— Trop tard, dit Néron. C'est ça, la fidélité.
+
+C'est fini. La famille d'{auguste:Auguste} s'arrête là. Elle a mis un siècle à se manger elle-même.
+Dans Rome, on se promène avec des bonnets d'esclave libéré. Pourtant, pendant des années, une main inconnue viendra poser des fleurs sur sa tombe. Et dans l'est, on verra apparaître trois faux Néron. Des gens les suivront.
+La fille du cordonnier a soixante-deux ans. Elle est au coin de la rue, avec sa boîte à outils, le seul magasin qui lui reste. Elle a vu cinq empereurs. Elle ne met pas de bonnet.
+— Tu n'es pas contente ? lui dit une voisine.
+— J'attends le suivant, dit-elle.
+V:Attesté : la fuite et la mort de Néron, le 9 juin 68, racontées presque heure par heure par Suétone. La phrase sur l'artiste est de lui. Les fleurs et les faux Néron aussi. Son affranchi s'appelait Phaon, son secrétaire Épaphrodite. C'est le même Épaphrodite qui a eu pour esclave le futur philosophe Épictète.
+R:neron|Il s'est tué à trente ans, dans une maison de campagne, avec quatre serviteurs.
+R:galba|Vieux général d'Espagne, il devient empereur.
+=69|Il y aura quatre empereurs cette année. Le premier est vieux, le deuxième est joli garçon, le troisième a faim, et le quatrième n'est pas pressé.
+@69a|M|vienna|vienna|En février|Le prix d'une ville
+Vienna et Lugdunum se détestent. Il n'y a qu'un fleuve et trente kilomètres entre les deux.
+L'an dernier, Vienna était pour {vindex:Vindex}, Lugdunum pour {neron:Néron}. On s'est battus. Il y a eu des champs brûlés, des cousins morts. Et maintenant, une armée entière passe : quarante mille hommes, qui vont en Italie mettre sur le trône leur général, {vitellius:Vitellius}. Celui qui les mène s'appelle {valens:Valens}. Il est très endetté.
+À Lugdunum, on leur a fait fête. Et entre deux verres, on leur a parlé de Vienna.
+— Ce sont des étrangers, là-bas, des ennemis de Rome, disait-on aux soldats. Et ils sont riches. Vous n'imaginez pas.
+
+Aper a trente-sept ans. Il l'a dit aussi, un soir, en remettant un gond à la porte d'un officier. Son oncle à lui est mort l'an dernier dans un de ces champs. Il l'a dit avec colère, et il a vu les yeux du soldat briller.
+Le lendemain, il voit passer une file d'hommes avec des haches, des torches et des sacs vides.
+Vinda est sur le pas de la porte.
+— Où est-ce qu'ils vont ? demande-t-elle.
+— À Vienna.
+— Pour quoi faire ?
+Il ne répond pas. Elle le regarde. Il y a quatre ans, elle a jeté ses enfants par une fenêtre. Elle sait exactement à quoi ressemble une ville qui brûle.
+— Qu'est-ce que tu leur as dit, Aper ?
+
+Il prend le cheval. Il n'est pas sûr de ce qu'il va faire. Il arrive avant eux, parce que l'armée est lente et pille en marchant.
+Il voit alors une chose qu'il n'oubliera jamais. Sur la route, devant la ville, tous les habitants de Vienna sont à genoux, par milliers. Ils ont des bandeaux blancs, des branches d'olivier. Ils tiennent leurs enfants devant eux. Quand les soldats arrivent, ils se jettent à leurs pieds, ils leur embrassent les genoux, ils s'accrochent à leurs armes.
+Les premiers rangs s'arrêtent, gênés. On ne sait pas comment on fait pour tuer quelqu'un qui vous tient la main.
+Une vieille s'est agrippée à Aper. Elle a vu son tablier de cuir, elle l'a pris pour un soldat.
+— Pitié, dit-elle.
+Il voudrait lui dire qu'il est de Lugdunum. Il n'y arrive pas. Il se met à genoux aussi.
+
+Valens finit par parler du salut de la ville. Il donne trois cents sesterces à chaque homme. Les soldats trouvent alors que Vienna est une cité très ancienne et très respectable. On livre les armes, on ouvre les greniers.
+On a toujours dit que les Viennois avaient acheté Valens lui-même, et très cher. Il avait été pauvre longtemps, et il est devenu riche tout d'un coup. Ça ne s'est pas vu qu'à ses chaussures.
+Le soir, Aper rentre à pied, en tenant le cheval. Vinda a laissé une lampe.
+— Ils n'ont pas brûlé, dit-il.
+— Grâce à toi ?
+— Non, dit-il. Malgré moi.
+V:Attesté : la haine entre Lyon et Vienne, les Lyonnais qui excitent les soldats, les Viennois suppliant sur la route, les trois cents sesterces par homme, les armes livrées et les soupçons contre Fabius Valens. Tout est chez Tacite. Le compte des hommes aussi. Aper et Vinda sont inventés.
+R:aper|Il a dit du mal de Vienna à des soldats. Puis il a couru là-bas, et il s'est mis à genoux avec les habitants.
+R:vinda|Elle a demandé à son mari ce qu'il avait dit.
+R:valens|Général de Vitellius. Il a épargné Vienna, sans doute contre beaucoup d'argent.
+@69b|P|lugdunum|lyon|En avril|Le dieu des paysans
+Nertus n'est pas un homme à histoires.
+Il a trente-six ans. Il ne parle que quand c'est utile. Il a deux enfants, Cintu, cinq ans, et Divica, trois ans, qui dit toujours exactement ce qu'elle pense. Cette année, l'armée a pris son blé, puis ses bœufs. Un deuxième détachement a pris la charrue, pour faire du feu.
+Il s'est assis dans la cour. Il n'avait plus rien à réparer.
+Et puis il a entendu parler d'un homme, au nord. Un paysan, comme lui, du peuple des Boïens. Il s'appelle {mariccus:Mariccus}. Il dit qu'il est un dieu, et qu'il est venu libérer les Gaules.
+— Tu y crois ? a demandé sa femme.
+— Non, a dit Nertus. Mais il est venu. Les autres dieux ne se sont pas dérangés.
+
+Ils sont huit mille. Ils n'ont pas d'armes. Ils ont des chansons. Pendant neuf jours, Nertus marche avec des gens qui ont tous la même figure que lui, creusée, poussiéreuse, et qui se redressent un peu plus chaque matin. Mariccus est petit, il a la voix cassée. Il touche les mains. Il dit : « Vous avez déjà tout payé. »
+Neuf jours, c'est long. Nertus n'avait jamais été aussi heureux, et il en a eu honte après.
+Ceux qui les arrêtent, ce sont des Gaulois. La ville d'Augustodunum a envoyé ses jeunes gens bien nourris, avec quelques cohortes de {vitellius:Vitellius}. Ça dure une heure. Les paysans se dispersent comme des poules.
+
+{vitellius:Vitellius} est à Lugdunum. C'est le nouvel empereur. Il est très gros, très poli, et il mange quatre fois par jour. On donne des jeux en son honneur.
+Carantillos est venu, avec sa mauvaise jambe. Il a soixante-trois ans. Il cherche son fils parmi les prisonniers, il ne le voit pas, et il respire.
+On amène Mariccus dans l'arène. On lâche les bêtes.
+Elles s'approchent. Elles tournent autour de lui. Elles le sentent. Et elles vont se coucher un peu plus loin, à l'ombre.
+Il y a un murmure immense, sur les gradins du haut, là où sont assis les pauvres. Quelqu'un dit : « C'est vrai. » Quelqu'un dit : « Il est vraiment… » Des gens se mettent debout.
+Dans la loge, on ne mange plus. Vitellius fait un signe, et des soldats entrent.
+Quand c'est fini, les gradins du haut restent debout, sans un bruit.
+
+Carantillos a vu deux dieux dans sa vie. Le premier portait une barbe en or et des sandales, et il avait ri. Celui-là avait une chemise déchirée, et il pleure.
+En rentrant, il trouve quelqu'un assis sous le frêne. Il a perdu une chaussure, il a de la boue jusqu'aux yeux.
+— Il est mort ? demande Nertus.
+— Oui.
+Nertus hoche la tête. Il reste un long moment à regarder ses pieds.
+— Il faudrait réparer la barrière, dit-il.
+Son père va chercher le marteau, et une chaussure.
+V:Attesté : Mariccus, « un homme du peuple des Boïens », se disait champion des Gaules et dieu. Tacite lui consacre quelques lignes, avec mépris. Il rassembla huit mille personnes, fut livré aux bêtes, et comme elles ne le touchaient pas, « la foule stupide le croyait invulnérable ». Il fut tué sous les yeux de Vitellius, sans doute à Lyon. Ses paroles sont inventées, Nertus aussi.
+R:nertus|Il a suivi pendant neuf jours un paysan qui se disait dieu. Il en est revenu.
+R:mariccus|Paysan révolté. Les bêtes de l'arène n'ont pas voulu de lui, les soldats l'ont tué.
+R:vitellius|Le troisième empereur de l'année. Il mange beaucoup.
+R:divica|Trois ans. Elle dit toujours ce qu'elle pense.
+@69c|D|rome|forum|De janvier à décembre|Quatre fois « Salut, empereur »
+La fille du cordonnier a posé son tabouret au bord du Forum. C'est une bonne place. On voit passer les gens, et il y a toujours une semelle qui lâche quand on court.
+En janvier, c'est {galba:Galba}. Il a soixante-douze ans, il est sévère et avare. Les gardes réclament la somme qu'on leur avait promise.
+— Je choisis mes soldats, je ne les achète pas, répond-il.
+C'est une très belle phrase. Elle le tue. Le 15 janvier, on le renverse de sa chaise en plein Forum. Un soldat lui coupe la tête, et comme il est chauve, il ne sait pas par où la prendre. Il la porte en lui mettant le pouce dans la bouche.
+Le nouvel empereur s'appelle {othon:Othon}. Il a trente-six ans. Il porte une perruque si bien faite que personne n'est au courant.
+
+Au nord, les légions du Rhin en ont choisi un autre, {vitellius:Vitellius}. Les deux armées se rencontrent en avril, en Italie. Othon perd une bataille. Il pourrait continuer. Il a encore des hommes, prêts à mourir. Il passe la soirée à les consoler.
+— C'est trop cher pour un seul homme, leur dit-il.
+Il boit un verre d'eau, il pose un poignard sous son oreiller, il dort toute la nuit. Il se tue à l'aube. Il avait vécu comme un jouet, et il est mort mieux que tous les autres.
+Vitellius entre à Rome avec soixante mille soldats. Il dépense en quelques mois neuf cents millions, surtout à table. Il a un plat si grand qu'il l'appelle « le bouclier de Minerve ». On y met des foies de poissons rares, des cervelles de paons, des langues de flamants.
+— Il a de belles chaussures, note la cordonnière. Très larges.
+
+Mais en Orient, il y en a un quatrième. {vespasien:Vespasien} assiège Jérusalem. Il a soixante ans, une tête de paysan, un accent. Son grand-père encaissait des dettes. Ses soldats le poussent, il se fait prier.
+En décembre, ses partisans arrivent. On se bat dans les rues, de maison en maison. Et le plus étrange, c'est le public. C'est la fête des Saturnales. Les gens sont aux fenêtres, et ils applaudissent un camp puis l'autre, comme au cirque. À côté, les bains sont ouverts, les tavernes aussi. Il y a des tas de morts et des tas de gens qui boivent.
+Le grand temple du Capitole brûle.
+On trouve Vitellius chez le portier, derrière un lit. On le traîne sur le Forum, les mains attachées, une épée sous le menton pour qu'il garde la tête haute. On lui jette de la boue.
+— Et pourtant, j'ai été votre empereur, dit-il.
+C'est la seule phrase de lui qu'on trouve belle.
+
+Il passe devant le tabouret. Il a perdu une chaussure. La cordonnière a soixante-trois ans, elle en est à son neuvième empereur, elle ne ressent plus grand-chose. Elle ramasse la chaussure. Elle la regarde, dessus, dessous.
+— Du bon travail, dit-elle.
+Et elle la met de côté, au cas où quelqu'un la réclamerait.
+V:Attesté : l'année des quatre empereurs, le pouce dans la bouche de Galba (Suétone), la perruque et la mort d'Othon, le « bouclier de Minerve », la foule qui applaudit comme au cirque pendant qu'on s'égorge (Tacite), et les derniers mots de Vitellius, tué le 20 décembre 69. Le tabouret et la cordonnière sont inventés.
+R:galba|Assassiné en janvier, parce qu'il n'avait pas payé les gardes.
+R:othon|Il s'est tué pour arrêter la guerre, après trois mois de règne.
+R:vitellius|Tué en décembre, sur le Forum.
+R:valens|Exécuté lui aussi, avant la fin de l'année.
+R:vespasien|Le quatrième. Il a une tête de paysan et il vient d'Orient.
+=70|Rome vient de brûler son propre temple. Au nord, des Gaulois et des Germains se disent que l'Empire est fini, et qu'il faut choisir vite. On va se réunir pour voter.
+@70a|R|andematunnum|langres|Au printemps|L'homme qui se disait César
+Cette année-là, Victor est reparti. On n'y croyait plus.
+{sabinus:Julius Sabinus} était passé le voir. C'est un noble du nord, beau parleur. Il raconte partout que son arrière-grand-mère a plu à Jules César pendant la guerre, et qu'il descend donc de lui. Ça ne fait pas honneur à la dame, mais ça lui a servi à monter une armée. Avec {classicus:Classicus} et d'autres chefs, il a proclamé l'Empire des Gaules. Les légions romaines du Rhin elles-mêmes ont prêté serment. On n'avait jamais vu une chose pareille.
+— J'ai fait la dernière bataille sans mon casque, a dit Victor à sa fille. Celle-là, je la fais avec.
+Il a embrassé Julia Severa sur le front.
+
+Sabinus se fait saluer du nom de César. Et tout de suite, avec une foule mal rangée, il attaque ses voisins, les Séquanes, qui sont restés fidèles à Rome. Ça dure un après-midi. Il a été le premier à commencer, il est le premier à s'enfuir.
+On rapporte Victor à la villa sur une planche. Il avait son casque.
+À Durocortorum, les peuples de Gaule se réunissent pour décider : la liberté, ou la paix ? Un homme du nord fait un discours magnifique pour la guerre. Un autre se lève et demande simplement : si on gagne, qui commandera ? Et où sera la capitale ? Tout le monde se regarde. On vote la paix.
+Ils auraient bien voulu être libres ensemble. Mais ça voulait dire obéir à un voisin.
+
+Sabinus, lui, a disparu. On a retrouvé sa maison de campagne en cendres. Il s'est tué, dit-on, et il a mis le feu, comme {sacrovir:Sacrovir}.
+Sa femme s'appelle {eponine:Éponine}. Julia Severa la connaît, elles ont presque le même âge. Elles s'écrivaient, elles se prêtaient des livres. Elle fait trois jours de route pour aller la voir.
+Elle trouve une femme couchée par terre, qui ne mange plus depuis trois jours et trois nuits. Elle crie quand on la touche.
+Julia Severa s'allonge à côté d'elle. Elle vient d'enterrer son père. Elle n'a rien d'intelligent à dire. Elle reste là.
+
+Le quatrième jour, un vieux serviteur entre. Il s'appelle Martialis. Il dit quelque chose à l'oreille d'Éponine.
+Julia Severa voit une chose impossible. Elle voit le visage de son amie s'allumer, comme une pièce où l'on apporte une lampe. Et tout de suite, elle voit Éponine l'éteindre. Elle remet ses cheveux devant sa figure. Elle recommence à gémir, exactement comme avant.
+Exactement. C'est même un peu trop bien fait.
+Leurs regards se croisent.
+Dans la famille de Julia Severa, on a beaucoup entendu, beaucoup deviné, et on n'a jamais rien dit au bon moment. Son arrière-grand-mère avait écouté derrière une porte. Elle connaît toute l'histoire. Taurina la lui a racontée avant de mourir, cet hiver, en lui remettant un vieux paquet de soie. « Se taire, c'est comme un couteau, avait-elle dit. Il faut regarder de quel côté ça coupe. »
+Julia Severa se lève. Elle va jusqu'à la porte, et elle dit aux voisins, très fort :
+— Elle n'en a plus pour longtemps. Laissez-la tranquille.
+V:Attesté : la fausse mort de Sabinus, son ancêtre prétendue, l'Empire des Gaules, sa défaite contre les Séquanes, l'assemblée de Reims et le discours sur la capitale, chez Tacite. Le deuil de trois jours d'Éponine et l'affranchi Martialis viennent de Plutarque, qui a rencontré un de leurs fils. Victor et Julia Severa sont inventés.
+R:sabinus|Il s'est proclamé César, il a perdu en un après-midi, et il a fait croire à sa mort.
+R:eponine|La femme de Sabinus. Elle vient d'apprendre qu'il est vivant, et elle continue à pleurer.
+R:juliasevera|Elle a deviné, et elle s'est tue. Cette fois, c'était pour sauver quelqu'un.
+R:victor|Mort dans la bataille de Sabinus. Il avait son casque.
+R:taurina|Morte pendant l'hiver, à soixante-huit ans. Elle a tout raconté à Julia Severa.
+@70b|D|jerusalem|jerusalem|En août|Une torche par une fenêtre
+Autour de Jérusalem, il n'y a plus d'arbres. On les a tous coupés pour faire des croix. {flavius:Flavius Josèphe} est là, du côté des Romains. Il est juif, il a combattu contre eux, il s'est rendu. Il raconte qu'à la fin, on manquait de place pour les croix, et de croix pour les corps.
+{titus:Titus}, le fils de {vespasien:Vespasien}, assiège la ville depuis le printemps. Elle était pleine, c'était la Pâque. Ceux qui sont entrés pour la fête n'ont pas pu ressortir.
+Dans les murs, il y a trois armées juives, et elles se battent entre elles. Elles ont brûlé leurs propres réserves de blé.
+
+~Salomé a dix-sept ans. Elle vient de Galilée. Son père est potier, comme son grand-père. Dans la famille, on ne prononce plus le nom d'un grand-oncle parti un matin avec {judasgal:un certain Judas}, il y a soixante-quatre ans, et qui n'est pas revenu.
+Elle a mangé du foin. Elle a mangé le cuir de sa ceinture. Sa mère est morte en lui disant qu'elle n'avait pas faim.
+On échange un bijou contre une poignée d'orge. On raconte qu'une femme riche, devenue folle, a fait une chose à son bébé que je ne répéterai pas. Josèphe l'a répétée. Quand Titus l'a appris, il a levé les mains au ciel, et il a dit que ce n'était pas sa faute.
+
+Le dixième jour du mois d'août, un soldat ramasse un morceau de bois en feu. Il monte sur l'épaule d'un camarade, et il le jette par une petite fenêtre dorée.
+C'est la fenêtre du [temple:Temple].
+Titus crie d'éteindre. Josèphe le dit. D'autres disent que Titus avait donné l'ordre lui-même. Dans le bruit, personne n'entend rien. L'or fond et coule entre les pierres. Les prêtres sautent du toit. Il y avait un grand rideau, brodé de toutes les étoiles du ciel, pour cacher la pièce où il n'y a rien, où n'entre personne, parce que Dieu y est.
+~Salomé voit la fumée d'en bas. Autour d'elle, des gens à moitié morts de faim trouvent encore la force de crier.
+Elle, elle met deux doigts dans sa bouche. Elle siffle. C'est ce qu'on fait chez elle quand on a perdu quelqu'un dans la foule. Tous les enfants de son village savent faire ça, elle ne sait pas depuis quand.
+Personne ne répond.
+
+La ville tombe un mois plus tard. Les survivants sont triés dans la cour. Les vieux, on les tue. Les plus beaux, on les garde pour le défilé à Rome. Les plus de dix-sept ans vont aux mines, ou aux gladiateurs. Les plus jeunes, on les vend. Il y en a tellement que les prix s'effondrent.
+Un scribe lui demande son âge.
+Elle vient d'avoir dix-sept ans. Elle hésite. Elle se fait toute petite.
+— Quinze, dit-elle.
+On lui passe une corde autour du cou. Dans une autre ville, il y a longtemps, un garçon de quinze ans avait marché sur un quai avec la même. Mais ça, elle ne le sait pas.
+V:Attesté : le siège et la destruction de Jérusalem en 70, la famine, les crucifixions, l'incendie du Temple, le tri des prisonniers. Notre source est Flavius Josèphe, témoin direct, mais ami de Titus. Il compte quatre-vingt-dix-sept mille captifs et plus d'un million de morts : le deuxième chiffre est jugé impossible. Le Temple n'a jamais été reconstruit. ~Salomé est inventée.
+R:titus|Il a pris Jérusalem. Le Temple a brûlé.
+R:flavius|Ancien chef juif passé du côté romain. C'est grâce à lui qu'on sait tout ça.

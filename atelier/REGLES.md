@@ -94,3 +94,12 @@ Le niveau à tenir est celui de l'an 1. L'auteur du projet veut un travail intel
 - Le texte parle de cette chose, dans cet endroit. Jamais une fiche générale réutilisée : elle va en « Pour aller plus loin ».
 - Comparer avec le récit : couleurs des murs, objets, âges, nombre de poissons. Si l'image et l'histoire ne disent pas pareil, corriger l'un des deux.
 - `ou.txt` dit de quel endroit parle chaque fiche. `batir.py` refuse de construire l'appli si une fiche s'ouvre au mauvais endroit, si un point est collé à un autre, si un texte est trop court ou si une fiche n'est ouverte par rien.
+
+## Format des passages (depuis l'an 11)
+- `=12-13|intro` raconte plusieurs années. Chaque moment y dit son année dans `quand` (« En l'an 26 »). L'identifiant commence par une année du passage (`60a`).
+- Une seule version par moment après l'an 10 (300 à 700 mots). Pas de `courts.txt`.
+- Quiz : 6 questions au moins par entrée, la bonne réponse n'est pas toujours la plus longue.
+- `~Nom` : ce nom ne s'ouvre pas (autre personne du même nom, ou lien qui raconterait la suite).
+- `gens-01.txt` : `père@moment` cache le lien jusqu'à ce moment. `5.7-10.4` : disparu, puis revenu.
+- Une mort s'affiche quand on a lu le dernier moment de l'entrée où un `R:` parle de la personne. Toute mort d'un personnage inventé doit donc avoir son `R:`.
+- Les personnages passent les uns aux autres des phrases et des objets (la rivière, la moitié de pièce, la tablette, le sifflement). Relire l'an 100 avant d'écrire l'an 101.

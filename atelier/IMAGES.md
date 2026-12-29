@@ -37,6 +37,18 @@ Chacune commence par la phrase de début habituelle. Une image réussie : retire
 - `l-tuilerie-nuit` : A Roman tile works in a forest clearing at night after a storm, an almost full moon coming out of the clouds. Wet red clay pit with a collapsed side, a fallen oak with its roots in the air, long rows of flat red roof tiles drying under a low wooden shed, a brick kiln glowing orange, one torch stuck in the ground, three thin workers in ragged tunics seen from behind.
 - `l-forum` : A crowded paved square of an ancient imperial capital in summer, year 9 AD, all buildings intact and new. White marble temples with painted pediments and wide steps, a long two-storey arcaded basilica, bronze statues on plinths, a speaker's platform. Two groups of men in white togas stand apart, one small and one large. Hot light, dust. (Ne pas écrire « Roman Forum ».)
 
+### Lieux des ans 11 à 100, encore sans image (après ceux du dessus, dans cet ordre)
+- `l-champ` : A wide barley field in Roman Gaul in summer after an ancient battle, trampled ears, broken hunting spears and wooden pitchforks on the ground, a round wicker basket, a dark line of trees and a low hill behind, thin smoke far away. Nobody in sight.
+- `l-palatin` : A long corridor in the palace of the Roman emperors, tall marble columns, painted red and black walls, mosaic floor, a heavy curtain across a balcony moving in the wind, an oil lamp on a bronze stand. Nobody in sight.
+- `l-pompei` : A narrow paved street of Pompeii in the first century, all buildings intact and lived in, raised stepping stones, painted shop fronts with a masonry food counter, red painted letters avoided, people in short tunics seen from behind, a tall green mountain covered with vines behind the roofs.
+- `l-cachette` : A small underground room dug in earth and stone, a ladder coming down from a trapdoor, one oil lamp, a low bed with wool blankets, a few papyrus rolls, a small wooden toy. Nobody in sight.
+- `l-golfe` : A calm bay near Naples on a clear starry night in the first century, a small elegant Roman galley with oars, a villa with columns on the shore, torches on the beach. Clear sky.
+- `l-londres` : A small brand-new Roman trading town of wood and clay houses on the bank of a wide grey river, straight muddy street, boats, barrels, stormy light. No walls around the town.
+- `l-autun` : A rich Roman city in Gaul, a wide paved street with colonnades, a school portico with students in tunics seen from behind, a stone gate with two arches, green hills.
+- `l-nola` : A simple bedroom in a Roman country villa in Campania, a low bed, a bronze mirror on a small table, shutters half open on fig trees in August light. Nobody in sight.
+- `l-langres` : A high windy plateau in eastern Gaul, a burnt country villa with blackened walls and fallen tiles, grey sky, bare trees.
+Chaque nouvelle image demande ses 8 points dans `decors.txt`, et la version nuit seulement si un moment se passe la nuit.
+
 ## Personnages (an 1 ; vieillir d'année en année), à recopier mot pour mot
 - Cintugnatos : lean tall Gaulish farmer aged 31, long drooping straw-coloured moustache, shaved chin, shoulder-length straw hair, gaunt weathered face, brown and ochre checked wool tunic, grey wool trousers
 - Litugena : Gaulish woman aged 28, dark auburn hair in two long braids, freckles, tired grey eyes, moss green wool dress pinned at the shoulders

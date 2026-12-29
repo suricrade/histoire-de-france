@@ -45,14 +45,17 @@ ev=[dict(a=int(a),t=t) for a,t in L('frise.txt')];assert [e['a'] for e in ev]==s
 fi=[dict(id=a,th=b,t=c,x=d) for a,b,c,d in L('fiches.txt')];dump('fiches.json',fi);fids={f['id'] for f in fi}
 # récit
 G=[]
-for i,n,f,b,d,ro,pe,me,co,dis,pa in L('gens-01.txt'):
+for i,n,f,b,d,ro,pe,me,co,dis,pa in L('gens-01.txt'): # père@moment : lien caché jusqu'à ce moment ; disparition-retour
     B=num(b)[0];P=path(f'{B}:'+pa)
     for _,l in P: assert l in lieux,l
+    (dis,ret),(pe,cache)=(dis+'-').split('-')[:2],(pe+'@').split('@')[:2]
     G.append(dict(id=i,n=n,fam=f,b=B,d=num(d)[0],dis=num(dis)[0],role=ro,pere=pe,mere=me,co=co,p=P))
+    if ret: G[-1]['ret']=float(ret)
+    if cache: G[-1]['ps']=cache
 gids={g['id'] for g in G};AN=[];cur=None;vu=set()
-for l in ''.join(open('recit-01-%s.txt'%c).read() for c in 'abc').split('\n'):
+for l in ''.join(open('recit-01-%s.txt'%c).read() for c in 'abcdefg').split('\n'):
     if not l.strip(): continue
-    if l[0]=='=': a,t=l[1:].split('|');AN.append(dict(a=int(a),x=t,s=[]))
+    if l[0]=='=': a,t=l[1:].split('|');a,b=(a.split('-')*2)[:2];AN.append(dict(a=int(a),b=int(b),x=t,s=[]))
     elif l[0]=='@':
         i,v,li,de,q,ti=l[1:].split('|');assert li in lieux,li;assert i not in vu;vu.add(i)
         cur=dict(id=i,v=v,l=li,d=de,q=q,t=ti,x=[],vrai='',r=[]);AN[-1]['s'].append(cur)
@@ -61,7 +64,7 @@ for l in ''.join(open('recit-01-%s.txt'%c).read() for c in 'abc').split('\n'):
         p,t=l[2:].split('|');assert p in gids or p in figs,p;cur['r'].append([p,t])
     else: cur['x'].append(l)
 # les pages : on coupe là où le texte source avait une ligne vide
-brut=''.join(open('recit-01-%s.txt'%c).read() for c in 'abc');k=0
+brut=''.join(open('recit-01-%s.txt'%c).read() for c in 'abcdefg');k=0
 S=[s for a in AN for s in a['s']]
 for bloc in re.split(r'^@',brut,flags=re.M)[1:]:
     b=bloc.split('\n=')[0];corps=b.split('\n',1)[1];corps=re.split(r'^V:',corps,flags=re.M)[0]
@@ -70,8 +73,13 @@ for bloc in re.split(r'^@',brut,flags=re.M)[1:]:
 KO={}
 for bloc in re.split(r'^@',open('courts.txt').read(),flags=re.M)[1:]:
     i,c=bloc.split('\n',1);KO[i]=[p.strip().split('\n') for p in re.split(r'\n\s*\n',c) if p.strip()]
-assert set(KO)=={s['id'] for a in AN if a['a']>1 for s in a['s']},'versions courtes : il en manque ou il y en a en trop'
+assert set(KO)=={s['id'] for a in AN if 1<a['a']<=10 for s in a['s']},'versions courtes : il en manque ou il y en a en trop'
 for i,c in KO.items(): n=len(' '.join(p for g in c for p in g).split());assert 130<=n<=260,(i,n)
+assert all(y['a']==x['b']+1 for x,y in zip(AN,AN[1:])),'il manque des années'
+for a in AN:
+    for s in a['s']: # dans un passage, chaque moment dit lui-même son année
+        assert int(re.match(r'\d+',s['id'])[0])==a['a'] or a['b']>a['a'],s['id']
+        assert a['b']==a['a'] or re.search(r'\b\d\d\b',s['q']),('année absente',s['id'],s['q'])
 mots=0
 # vraies personnes : chaque fois qu'on les nomme, le nom devient {id:nom} et prend la couleur or, argent ou bronze
 CI=[];formes={'Auguste':'auguste','Livie':'livie','Tibère':'tibere','Varus':'varus','Yeshoua':'jesus','Jésus':'jesus','Maryam':'marie','Germanicus':'germanicus','Wang Mang':'wangmang','Arminius':'arminius','Archélaos':'archelaus','Ovide':'ovide','Licinus':'licinus'};ici={'3e':{'Antipas':'antipas'},'10b':{'Agrippine':'agrippine1'},'9a':{'Agrippine':'agrippine1'}}
@@ -80,24 +88,37 @@ for i,n,lv,da,ro,t,fs in L('cites-01.txt')[1:]:
     for f in fs.split(';'):
         if ':' in f: m,f=f.split(':');ici.setdefault(m,{})[f]=i
         else: formes[f]=i
-cids={c['id'] for c in CI};PAS={'6d':{'César'}} # là, « César » veut dire l'empereur
+cids={c['id'] for c in CI};ANM={s['id']:a for a in AN for s in a['s']}
+# après l'an 10 : les noms des figures nouvelles (avant, les mêmes mots désignaient d'autres gens)
+APRES={'Ponce Pilate':'pilate','Pilate':'pilate','Marie Madeleine':'madeleine','Séjan':'sejan','Julius Sacrovir':'sacrovir','Sacrovir':'sacrovir','Julius Florus':'florus','Caligula':'caligula','Claude':'claude','Messaline':'messaline','Sénèque':'seneque','Burrus':'burrus','Néron':'neron','Boudicca':'boudicca','Zénodore':'zenodore','Vindex':'vindex','Verginius Rufus':'verginius','Galba':'galba','Othon':'othon','Vitellius':'vitellius','Fabius Valens':'valens','Valens':'valens','Mariccus':'mariccus','Julius Classicus':'classicus','Classicus':'classicus','Julius Sabinus':'sabinus','Sabinus':'sabinus','Éponine':'eponine','Vespasien':'vespasien','Titus':'titus','Domitien':'domitien','Agricola':'agricola','Nerva':'nerva','Trajan':'trajan','Plutarque':'plutarque','Martial':'martial','Juvénal':'juvenal','Pline le Jeune':'plinejeune','Épictète':'epictete'}
+for m in ('14c','15b','22a','31a'): ici.setdefault(m,{})['Agrippine']='agrippine1'
+for m in ('49b','59a'): ici.setdefault(m,{})['Agrippine']='agrippine2'
+ici.setdefault('14a',{})['Caius']='caligula';ici.setdefault('14b',{}).update({'Julia':'julie'});ici.setdefault('21c',{})['Florus']='florus'
+ici.setdefault('64a',{}).update({'Pierre':'pierre','Paul':'paul'})
+PAS={'6d':{'César'},'79a':{'César'},'96a':{'César'},'92a':{'César','Auguste'}} # là, « César » veut dire l'empereur
 def nomme(t,m=''):
-    d={**formes,**ici.get(m,{})}
+    d={**formes,**(APRES if m in ANM and ANM[m]['a']>10 else {}),**ici.get(m,{})}
     for x in PAS.get(m,()): d.pop(x)
     return re.sub(r'(\[[^\]]*\]|\{[^}]*\})|(?<!\w)('+'|'.join(sorted(map(re.escape,d),key=len,reverse=True))+r')(?!\w)',lambda k:k[1] or '{%s:%s}'%(d[k[2]],k[2]),t)
 # personnages inventés : leur nom prend la couleur de leur famille et ouvre leur fiche
-FAMN={'Lucius Cassius Philo':'philon','Lucius Cassius Faber':'lucius','petit Lucius':'lucius2','Julia Vitalis':'vitalis','Julia Taurina':'taurina','Caius Julius Taurus':'taurus','Caius Julius Severus':'severus'}
-FAMN.update({n.capitalize():n for n in gids if n!='lucius2'})
-RF=re.compile(r'(\[[^\]]*\]|\{[^}]*\})|(?<!\w)('+'|'.join(sorted(FAMN,key=len,reverse=True))+r')(?!\w)')
-def famille(t):
+FAMN={'Lucius Cassius Philo':'philon','Lucius Cassius Faber':'lucius','petit Lucius':'lucius2','Julia Vitalis':'vitalis','Julia Taurina':'taurina','Caius Julius Taurus':'taurus','Caius Julius Severus':'severus','Lucius le Jeune':'lucius2','Caius Julius Cintus':'cintus','Caius Julius Cintullus':'cintullus','Tiberius Claudius Dannillos':'dannillos','Julia Severa':'juliasevera','Salomé':'salome'}
+FAMN.update({n.capitalize():n for n in gids if n not in ('lucius2','lucius3','juliasevera')})
+NAIS={g['id']:g['b'] for g in G};AUTRE={'39b':{'Lucius':'lucius2'},'65a':{'Lucius':'lucius2'},'100a':{'Lucius':'lucius3'}} # un même prénom, une autre personne
+RF=re.compile(r'(\[[^\]]*\]|\{[^}]*\})|(?<![\w~])('+'|'.join(sorted(FAMN,key=len,reverse=True))+r')(?!\w)')
+def famille(t,m=''): # ~Nom : ce n'est pas la personne de l'arbre, ou il ne faut pas encore le dire
+    fin=ANM[m]['b'] if m in ANM else 10;au=AUTRE.get(m,{})
     t=re.sub(r"(s'appellera|s'appelle) Lucius(?=, (?:dit-il|comme son père))",r'\1 {lucius2:Lucius}',t).replace("Lucius Cassius, c'est le nom","{lucius:Lucius Cassius}, c'est le nom")
     t=re.sub(r'\[(\w+):('+'|'.join(sorted(FAMN,key=len,reverse=True))+r') ',r'\2 [\1:',t) # un nom en tête d'une fiche passe devant
-    return RF.sub(lambda k:k[1] or ('petit {lucius2:Lucius}' if k[2]=='petit Lucius' else '{%s:%s}'%(FAMN[k[2]],k[2])),t)
+    def g(k):
+        if k[1]: return k[1]
+        if k[2]=='petit Lucius': return 'petit {lucius2:Lucius}'
+        i=au.get(k[2],FAMN[k[2]]);return k[2] if NAIS[i]>fin+1 else '{%s:%s}'%(i,k[2])
+    return RF.sub(g,t).replace('~','')
 dejanom=set()
 for s in S:
     s['x']=[[nomme(p,s['id']) for p in pg] for pg in s['x']];s['vrai']=nomme(s['vrai'],s['id'])
-    s['x']=[[famille(p) for p in pg] for pg in s['x']];s['vrai']=famille(s['vrai'])
-    if s['id'] in KO: s['k']=[[famille(nomme(p,s['id'])) for p in pg] for pg in KO[s['id']]]
+    s['x']=[[famille(p,s['id']) for p in pg] for pg in s['x']];s['vrai']=famille(s['vrai'],s['id'])
+    if s['id'] in KO: s['k']=[[famille(nomme(p,s['id']),s['id']) for p in pg] for pg in KO[s['id']]]
     c=[i for i in dict.fromkeys(re.findall(r'\{(\w+):',' '.join(p for pg in s['x'] for p in pg))) if i not in gids]
     s['c']=c;s['n']=[i for i in c if i in cids and i not in dejanom];dejanom|=set(c)
     s['c']+=[i for i in dict.fromkeys(re.findall(r'\{(\w+):',s['vrai'])) if i not in gids and i not in c]
@@ -166,8 +187,8 @@ QA=[];an=0;num={};ids={s['id'] for a in AN for s in a['s']}
 for l in open('quiz-ans.txt'):
     l=l.rstrip('\n')
     if not l or l[0]=='#': continue
-    if l[0]=='=': an=int(l[1:]);continue
-    c=l.split('|');m,t=c[:2];assert m in ids and int(re.match(r'\d+',m)[0])==an,l
+    if l[0]=='=': an=int(l[1:].split('-')[0]);continue
+    c=l.split('|');m,t=c[:2];assert m in ids and ANM[m]['a']==an,l
     n=num[an]=num.get(an,0)+1;q=dict(i='%d-%d'%(an,n),a=an,m=m,t=t)
     if t=='Q': _,_,q['q'],*q['r'],q['e']=c;assert len(q['r'])==4 and len(set(q['r']))==4,l
     elif t=='P': _,_,q['p'],*q['r'],q['e']=c;q['q']='Qui est-ce ?';assert len(q['r'])==4 and os.path.exists('../portraits/%s.webp'%q['p']),l
@@ -177,10 +198,10 @@ for l in open('quiz-ans.txt'):
     elif t=='C': _,_,q['q'],o,x,q['e']=c;q['r']=o.split(';')+[x];assert len(set(q['r']))==6,l
     else: raise Exception(l)
     QA.append(q)
-assert set(num)==set(a['a'] for a in AN) and min(num.values())>=10,num
+assert set(num)==set(a['a'] for a in AN) and all(v>=(10 if a<=10 else 6) for a,v in num.items()),num
 dump('recit-01.json',dict(gens=G,ans=AN,quiz=quiz,quizans=QA,persos=PE,cites=CI))
 # chaque fiche doit parler de l'endroit où on l'ouvre (ou.txt)
-REG={d:r for r,l in dict(gaule='frene maison lyon atelier bains villa autel quais vienna massilia tuilerie',rome='rome palais forum',judee='nazareth jerusalem',chine='changan',rhin='camp foret').items() for d in l.split()}
+REG={d:r for r,l in dict(gaule='frene maison lyon atelier bains villa autel quais vienna massilia tuilerie champ autun langres cachette',rome='rome palais palatin forum',judee='nazareth jerusalem',pompei='pompei',nola='nola',ailleurs='golfe londres',chine='changan',rhin='camp foret').items() for d in l.split()}
 OU={l[0]:(l[1],(l[2] if len(l)>2 else '').split()) for l in L('ou.txt') if l[0][0]!='#'}
 assert set(OU)<=fids,set(OU)-fids
 NOM=dict(gaule=r'Gaule|gaulois|Lugdunum|Lyon',rome=r'\bRome\b',judee='Nazareth|Jérusalem')

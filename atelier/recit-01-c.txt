@@ -1040,3 +1040,51 @@ V:Attesté : les cachots souterrains, avec des fenêtres étroites et trop haute
 R:vindulos|Vivant. Enchaîné depuis presque cinq ans dans la tuilerie des Taurus, à une heure de marche de chez lui. Il vient de reconnaître son arbre.
 R:nertomara|Une nuit d'orage, un inconnu est monté jusqu'au Frêne et lui a montré une broche avec une feuille et une vague.
 R:philon|Il a marché dans la nuit jusqu'au Frêne, et il a montré la broche à Nertomara.
+@10e|P|condate|quais|À l'aube|Au milieu de l'eau
+Philon a expliqué deux fois, en gaulois, puis avec les mains. Vindulos est vivant. Il est en face. Nertomara avait déjà ramassé sa rame.
+— Non, a dit Philon. Si on y va cette nuit, on trouvera une cave vide. Il faut un juge. Il faut être à Lugdunum quand il ouvre sa porte.
+Alors elle a attendu le jour assise dans la barque, les mains serrées sur le bois. Cintugnatos descendra par la route, avec sa mère, pour témoigner. Eux deux iront par l'eau. La rivière coule vers la ville.
+
+Le ciel devient gris. L'orage a couché des arbres partout. Au moment où elle détache la corde, on siffle sur l'autre rive.
+Une charrette attend le bac. Il y a deux hommes debout, et un troisième assis, avec un sac sur la tête.
+— Hé, la barque ! Les routes sont coupées. On passe de ton côté.
+C'est un homme mince, aux cheveux roux. Il sourit.
+Philon a mis sa capuche. Il parle sans bouger les lèvres.
+— C'est lui. C'est le régisseur. Il l'emmène.
+Quand on a entendu crier un esclave dans la nuit, là-bas, et qu'on a compris ce qu'il regardait, on a eu peur. Un homme qui sait où il est, c'est un homme qu'il faut vendre très loin, et tout de suite.
+Nertomara ne dit rien. Elle traverse. Elle n'a jamais ramé aussi droit.
+
+Ils montent. L'homme au sac trébuche, on le pousse, il tombe sur les planches. Il a une chaîne aux pieds. Il est si maigre qu'elle pense : non, ce n'est pas lui.
+Elle repart. Un coup, deux coups, trois coups. Au milieu de la rivière, elle plante sa perche au fond, et la barque s'arrête.
+On n'entend plus que l'eau.
+— Pourquoi tu t'arrêtes ? dit Hilarus.
+Elle ne le regarde pas. Elle regarde le sac. Sa voix sort toute petite.
+— Bon, dit-elle. Tu veux quoi ?
+L'homme ne bouge plus du tout. Sous la toile, on voit sa respiration, vite, vite. Il a déjà entendu cette phrase. C'était ici, au même endroit, il y a huit ans.
+Il met longtemps à répondre.
+— J'ai mis moins de sel, dit le sac.
+
+Hilarus comprend avant de savoir quoi. Il sort un couteau. Il fait un pas, et le bateau penche. Il ne sait pas nager. Ça se voit à ses pieds.
+— Assieds-toi, dit Nertomara. J'ai déjà jeté deux hommes à l'eau. C'était pour moins que ça.
+Il s'assoit.
+Philon a enlevé sa capuche. Il pose la main sur l'épaule de l'homme enchaîné. Il a attendu trente ans que quelqu'un fasse ce geste pour lui, et sa main tremble.
+— Moi, Lucius Cassius Philo, citoyen romain, je dis que cet homme est libre. Je le dirai au juge ce matin. Vous êtes témoins tous les deux.
+— C'est la propriété de Caius Julius Taurus, dit Hilarus.
+— Alors il viendra le dire lui-même. Toi, tu es comme j'étais. Tu n'as pas le droit de parler là-bas.
+Pour la première fois, l'homme aux clés ne sourit plus.
+
+Elle s'est mise à genoux. Elle enlève le sac.
+Elle voit le crâne rasé, les dents cassées, les trois lettres sur le front. Elle voit les sourcils. Ce sont les mêmes que ceux d'un petit garçon de quatre ans qui dort là-haut.
+Lui, il regarde une femme de vingt-neuf ans, avec des rides qu'il ne connaît pas, une tresse, une dent un peu cassée. Il lève une main pleine de terre rouge. Il n'ose pas la poser.
+— Je suis sale, dit-il.
+Elle prend cette main et elle la met sur sa joue.
+Ils ne se parlent pas. Ils ne savent plus comment on fait. Au bout d'un moment, elle retire la perche, et elle laisse le courant les prendre.
+— On va où ? demande-t-il.
+— On descend, dit-elle. Il y a toujours des gens au bord.
+Sur les marches du tribunal, il y a déjà quelqu'un. C'est Lucius. Il a mis sa toge de citoyen. Il est là depuis la nuit, tout blanc, et il a vomi deux fois.
+V:Attesté : pour réclamer la liberté d'un homme, un citoyen posait la main sur lui et l'affirmait devant un magistrat. Un esclave, lui, ne pouvait pas plaider. Et tant que le procès n'était pas jugé, l'homme réclamé était traité comme libre. Attesté aussi : on vendait loin ceux dont l'histoire pouvait gêner. La barque et ses passagers sont inventés.
+R:vindulos|Le régisseur l'emmenait pour le vendre très loin. La barque qu'il a prise était celle de Nertomara. Il est libre jusqu'au jugement.
+R:nertomara|Elle a arrêté sa barque au milieu de l'eau, et elle a retrouvé son mari.
+R:philon|Il a posé la main sur l'épaule de Vindulos, et il l'a déclaré libre devant témoins.
+R:lucius|Il attendait sur les marches du tribunal. Il a tenu parole.
+R:hilarus|Il a essayé de faire disparaître un homme qui en savait trop.
