@@ -194,3 +194,5 @@ dialog::backdrop{background:#000a}#fermer{position:sticky;top:12px;float:right;m
 .clair{background:var(--fond2);color:var(--ink);border-radius:4px;padding:0 20px}#fin-annee .large{margin-bottom:10px}.lien{color:var(--gris);text-decoration:underline;text-underline-offset:4px;padding:0}
 #son{position:absolute;right:64px;top:calc(var(--sat) + 12px)}
 .uni{white-space:nowrap}
+.nom.fam{font-weight:600}.nom.fP{color:var(--P)}.nom.fM{color:var(--M)}.nom.fR{color:var(--R)}
+.parente{display:flex;gap:14px;align-items:center;border-top:1px solid var(--ligne)}.parente b{flex:none}.parente:has(+p){border-bottom:1px solid var(--ligne);margin-bottom:14px}

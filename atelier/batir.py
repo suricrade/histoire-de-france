@@ -79,9 +79,18 @@ def nomme(t,m=''):
     d={**formes,**ici.get(m,{})}
     for x in PAS.get(m,()): d.pop(x)
     return re.sub(r'(\[[^\]]*\]|\{[^}]*\})|(?<!\w)('+'|'.join(sorted(map(re.escape,d),key=len,reverse=True))+r')(?!\w)',lambda k:k[1] or '{%s:%s}'%(d[k[2]],k[2]),t)
+# personnages inventés : leur nom prend la couleur de leur famille et ouvre leur fiche
+FAMN={'Lucius Cassius Philo':'philon','Lucius Cassius Faber':'lucius','petit Lucius':'lucius2','Julia Vitalis':'vitalis','Julia Taurina':'taurina','Caius Julius Taurus':'taurus','Caius Julius Severus':'severus'}
+FAMN.update({n.capitalize():n for n in gids if n!='lucius2'})
+RF=re.compile(r'(\[[^\]]*\]|\{[^}]*\})|(?<!\w)('+'|'.join(sorted(FAMN,key=len,reverse=True))+r')(?!\w)')
+def famille(t):
+    t=re.sub(r"(s'appellera|s'appelle) Lucius(?=, (?:dit-il|comme son père))",r'\1 {lucius2:Lucius}',t).replace("Lucius Cassius, c'est le nom","{lucius:Lucius Cassius}, c'est le nom")
+    t=re.sub(r'\[(\w+):('+'|'.join(sorted(FAMN,key=len,reverse=True))+r') ',r'\2 [\1:',t) # un nom en tête d'une fiche passe devant
+    return RF.sub(lambda k:k[1] or ('petit {lucius2:Lucius}' if k[2]=='petit Lucius' else '{%s:%s}'%(FAMN[k[2]],k[2])),t)
 dejanom=set()
 for s in S:
     s['x']=[[nomme(p,s['id']) for p in pg] for pg in s['x']];s['vrai']=nomme(s['vrai'],s['id'])
+    s['x']=[[famille(p) for p in pg] for pg in s['x']];s['vrai']=famille(s['vrai'])
     c=[i for i in dict.fromkeys(re.findall(r'\{(\w+):',' '.join(p for pg in s['x'] for p in pg))) if i not in gids]
     s['c']=c;s['n']=[i for i in c if i in cids and i not in dejanom];dejanom|=set(c)
     s['c']+=[i for i in dict.fromkeys(re.findall(r'\{(\w+):',s['vrai'])) if i not in gids and i not in c]
@@ -139,6 +148,6 @@ for l in open('quiz-ans.txt'):
     elif t=='O': _,_,q['q'],o,q['e']=c;q['r']=o.split(';');assert len(q['r'])==4,l
     else: raise Exception(l)
     QA.append(q)
-assert set(num)==set(a['a'] for a in AN),'année sans quiz'
+assert set(num)==set(a['a'] for a in AN) and min(num.values())>=10,num
 dump('recit-01.json',dict(gens=G,ans=AN,quiz=quiz,quizans=QA,persos=PE,cites=CI))
 print(len(S),'moments,',mots,'mots,',len(fi),'fiches,',len(F),'figures,',len(quiz),'+',len(QA),'questions')

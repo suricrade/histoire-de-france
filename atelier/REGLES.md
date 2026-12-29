@@ -49,7 +49,7 @@
 - Environ mille mots par moment, comme l'an 1. Les scènes de politique ou de monde peuvent être un peu plus courtes.
 
 ## Quiz (quiz-ans.txt et quiz-01.txt)
-- Au moins 6 questions par année, sur ce qui a été lu, jamais sur la suite.
+- Au moins 10 questions par année, sur ce qui a été lu, jamais sur la suite.
 - Une bonne question demande pourquoi, ce que ça change, ou comment on le sait. Éviter « quel jour », « combien », « quel nom ».
 - Quatre réponses crédibles. La bonne ne doit pas être la plus longue plus d'une fois sur trois.
 - L'explication apprend quelque chose de plus que la réponse.
