@@ -163,12 +163,12 @@ const portraitEcrit = (p, an) => { const q = qui(p, an), e = +ELLES.includes(p.i
 function ouvre(h) { $('fiche-corps').innerHTML = h; const d = $('fiche'); if (!d.open) d.showModal(); d.scrollTop = 0; }
 function ficheVecue(p) {
   const an = M && !libre ? M.an : anN(), r = vuR(p.id, an), li = (n, l) => (l = l.filter(x => x && vuR(x.id, an).length)).length ? `<div><b>${n}</b><div class="liens">${l.map(x => `<button data-p="${x.id}">${esc(x.n)}</button>`).join('')}</div></div>` : '', loc = !finDe(p, an) && p.p ? p.p.filter(s => s[0] <= tempsCarte()).pop() : null;
-  ouvre(`<div class="haut">${tete(p)}<span>${p.fam ? 'Personnage inventé. ' + FAM[p.fam][0] : `Personnage en ${METAL[p.niv]}. A vraiment existé`}</span></div><h2>${esc(NOM[p.id] || p.n)}</h2>${!libre && PORT[p.id]?.m ? "" : tableau(p)}<p class="etat">${etat(p, an)}</p>${p.fam ? portraitEcrit(p, an) : ''}<p>${p.fam ? '' : esc(ROLE[p.id] || 'Tu n’as pas encore croisé cette personne dans l’histoire.')}${loc ? `${p.fam ? '' : '. '}${p.fam ? 'Vit' : 'Se trouve'} à cet endroit : ${esc(Carte.lieu(loc[1]).n)}` : ''}${p.fam && !loc ? '' : '.'}</p>`
+  ouvre(`<div class="haut">${tete(p)}<span>${p.fam ? 'Personnage inventé. ' + FAM[p.fam][0] : `Personnage en ${METAL[p.niv]}. A vraiment existé`}</span></div><h2>${esc(NOM[p.id] || p.n)}</h2>${!libre && PORT[p.id]?.m ? "" : tableau(p) || (p.fam ? "" : '<p class="petit">Pas de portrait fiable pour cette personne.</p>')}<p class="etat">${etat(p, an)}</p>${p.fam ? portraitEcrit(p, an) : ''}<p>${p.fam ? '' : esc(ROLE[p.id] || 'Tu n’as pas encore croisé cette personne dans l’histoire.')}${loc ? `${p.fam ? '' : '. '}${p.fam ? 'Vit' : 'Se trouve'} à cet endroit : ${esc(Carte.lieu(loc[1]).n)}` : ''}${p.fam && !loc ? '' : '.'}</p>`
     + (r.length ? `<h3>Son histoire jusqu’ici</h3><ul class="resume">${r.map(([a, t]) => `<li><time>An ${a}</time><span>${esc(t)}</span></li>`).join('')}</ul>` : '') + (p.fam ? li('Parents', [par[p.pere], par[p.mere]]) + li('En couple avec', (p.id === 'vindulos' || p.id === 'nertomara') && !vuR('nertomara', an).some(r => /^Mariée/.test(r[1])) ? [] : [par[p.co]]) + li('Enfants', G.filter(e => e.pere === p.id || e.mere === p.id)) : ''));
 }
 const METAL = {O:'or',A:'argent',B:'bronze'}, RANGS = {O:['Or','Presque tout le monde les connaît encore aujourd’hui.'],A:['Argent','Connus de ceux qui aiment l’histoire.'],B:['Bronze','Presque oubliés, mais bien réels.']};
 // Une vraie personne nommée en passant, sans rien dire de la suite
-function ficheCite(c) { ouvre(`<div class="haut">${tete(c)}<span>Personnage en ${METAL[c.niv]}. A vraiment existé</span></div><h2>${esc(c.n)}</h2><p class="etat">${esc(c.da)}</p><p><b>${esc(c.ro)}.</b></p><p class="long">${esc(c.t)}</p>`); }
+function ficheCite(c) { ouvre(`<div class="haut">${tete(c)}<span>Personnage en ${METAL[c.niv]}. A vraiment existé</span></div><h2>${esc(c.n)}</h2>${(libre || !PORT[c.id]?.m) && tableau(c) || '<p class="petit">Pas de portrait fiable pour cette personne.</p>'}<p class="etat">${esc(c.da)}</p><p><b>${esc(c.ro)}.</b></p><p class="long">${esc(c.t)}</p>`); }
 function ficheMenu(p) {
   ouvre(`<div class="haut">${medaille(p.niv)}<span>Figure ${NIV[p.niv].toLowerCase()}${p.fr ? ', liée à la France' : ', reste du monde'}</span></div><h2>${esc(p.n)}</h2>${tableau(p)}<p class="etat">${deA(p)}</p><p>${esc(p.role)}.</p>${p.vie ? `<p>${esc(p.vie)}</p>` : '<p class="petit">Sa fiche complète s’écrira avec son siècle.</p>'}${p.mort ? `<p><b>Fin de vie :</b> ${esc(p.mort)}.</p>` : ''}`
     + (p.p ? `<h3>Son parcours</h3><ul class="resume">${p.p.map(s => { const l = L.find(l => l.id === s[1]); return `<li><time>${anA(s[0])}</time><span>${esc(l.n)}${l.auj !== l.n ? ` <small>(${esc(l.auj)})</small>` : ''}</span></li>`; }).join('')}</ul>` : ''));
@@ -329,8 +329,10 @@ function clics(e) {
     'r-zero': () => confirme(b, 'Tu es sûr ? Touche encore pour tout effacer.', () => { E = Object.assign(VIDE(), {taille: E.taille}); sauve(); if (carteAn) carteAn.pour = 0; aller('menu'); })
   }[i] || (() => {}))();
 }
-// Plein écran sur iPhone : la page doit couvrir toute la hauteur, sinon une bande vide reste en bas
-const haut = () => document.documentElement.style.setProperty('--h', (navigator.standalone && innerWidth < innerHeight ? Math.max(innerHeight, screen.height) : innerHeight) + 'px'); haut(); addEventListener('resize', haut);
+// Sur iPhone, l'appli installée ne peut pas toujours dessiner jusqu'en bas de l'écran : on s'arrête à la partie visible,
+// et la bande qui reste dessous (de la couleur de la barre) remplace la marge de sécurité.
+const haut = () => { const st = document.documentElement.style, vide = navigator.standalone && innerWidth < innerHeight ? screen.height - innerHeight : 0; st.setProperty('--h', innerHeight + 'px'); vide > 20 ? st.setProperty('--sb', '0px') : st.removeProperty('--sb'); if (navigator.standalone) st.setProperty('--sat', 'calc(env(safe-area-inset-top,0px) + 8px)'); };
+haut(); addEventListener('resize', haut); addEventListener('pageshow', haut); document.addEventListener('visibilitychange', () => setTimeout(haut, 300));
 addEventListener('pagehide', sauve);
 addEventListener('keydown', e => { if (e.key === 'Enter' && e.target.matches?.('[role=button]')) e.target.click(); });
 demarre().catch(e => { console.error(e); $('ou').textContent = 'Le chargement a échoué. Vérifie ta connexion et relance l’appli.'; });

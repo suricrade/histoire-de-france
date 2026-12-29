@@ -1,0 +1,22 @@
+# id|légende|i (imaginé après la mort) ou m (montre la suite : menu seulement). Image : portraits/id.webp
+cesar|Buste de Tusculum, sans doute fait de son vivant. Musée de Turin. Photo : Ángel M. Felicísimo. Wikimedia Commons, CC BY 2.0.
+strabon|Gravure d'André Thevet, 1584. Wikimedia Commons, domaine public.|i
+dioncassius|Gravure, 17ᵉ siècle. Wikimedia Commons, domaine public.|i
+diodore|Fresque, 19ᵉ siècle. Wikimedia Commons, domaine public.|i
+suetone|Gravure d'Achille Réveil, 19ᵉ siècle. Wikimedia Commons, domaine public.|i
+caiuscesar|Buste romain de l'époque, British Museum. Photo : Marie-Lan Nguyen. Wikimedia Commons, CC BY 2.5.
+luciuscesar|Tête présentée au musée de l'Ara Pacis, Rome. Photo : Giovanni Dall'Orto. Wikimedia Commons, libre avec mention de l'auteur.
+joseph|Peinture de Guido Reni, 17ᵉ siècle. Wikimedia Commons, domaine public.|i
+herode|Gravure ancienne, auteur inconnu. Wikimedia Commons, domaine public.|i
+julie|Buste romain de l'époque, musée Saint-Raymond, Toulouse. Photo : Didier Descouens. Wikimedia Commons, CC BY-SA 4.0.
+julie2|Buste romain. On pense que c'est elle, sans en être sûr. Photo : 184393744@N06 (Flickr). Wikimedia Commons, CC BY-SA 2.0.
+agrippa|Buste romain de l'époque, musée du Louvre. Photo : Marie-Lan Nguyen. Wikimedia Commons, CC BY 2.5.
+postumus|Buste romain de l'époque, musée Saint-Raymond, Toulouse. Photo : Didier Descouens. Wikimedia Commons, CC BY-SA 4.0.
+hannibal|Buste de Capoue. On dit que c'est lui, sans en être sûr. Photo : Fratelli Alinari, vers 1900. Wikimedia Commons, domaine public.
+posidonios|Buste romain copié d'un original grec, musée de Naples. Photo : Sailko. Wikimedia Commons, CC BY 3.0.
+drusus1|Buste romain, musées du Capitole, Rome. Photo : Siren-Com. Wikimedia Commons, CC BY-SA 3.0.
+caelius|Sa pierre tombale, avec ses médailles. Photo : Agnete. Wikimedia Commons, domaine public.
+virgile|Mosaïque romaine, 3ᵉ siècle, musée du Bardo, Tunis. Photo : Boyd Dwyer. Wikimedia Commons, CC BY-SA 2.0.|i
+appien|Manuscrit enluminé, vers 1490, Florence. Wikimedia Commons, domaine public.|i
+frontin|Gravure, 1788. Wikimedia Commons, domaine public.|i
+ping|Dessin chinois, date inconnue. Wikimedia Commons, domaine public.|i

@@ -39,5 +39,11 @@ for i,(fich,lic,aut,dat,url) in S.items():
     elif y and y<=2030 and not photo and y>mort+30: r['i']=1
     r['s']=r['s'].replace('Etching by G. Mochetti after drawing by ','').replace(' siècle','\u00a0siècle')
     o[i]=r
+# Personnes seulement nommées (cites-01.txt) : id|légende|i ou m, une ligne par portrait, image toujours gardée ici
+for l in open('portraits-cites.txt'):
+    if l[0]=='#': continue
+    i,s,*c=l.rstrip('\n').split('|');assert os.path.exists('../portraits/%s.webp'%i),i
+    o[i]=dict(f='portraits/%s.webp'%i,s=s,**{x:1 for x in c if x})
+o['auguste']['f']+='?v=2' # recadré : l'adresse change pour que les téléphones prennent la nouvelle
 json.dump(o,open('../data/portraits.json','w'),ensure_ascii=False,separators=(',',':'))
 print(len(o),'portraits,',sum('i' in v for v in o.values()),'imaginés plus tard')
