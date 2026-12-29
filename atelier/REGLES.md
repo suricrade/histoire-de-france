@@ -1,4 +1,31 @@
 # Règles d'écriture (demandes de l'auteur du projet)
+## À relire en premier avant d'écrire une suite (demande du 29 décembre)
+Le niveau à tenir est celui de l'an 1. L'auteur du projet veut un travail intelligent, bien renseigné, une belle narration, et être surpris.
+
+**Époques denses**
+- Quand il se passe mille choses, on ralentit et on raconte en détail, par les familles, pas par des résumés. Repères : fin de Rome et premiers rois francs (vers 400-511), peste noire et guerre de Cent Ans (1337-1453), guerres de Religion (1562-1598), Louis XIV, Révolution et Napoléon (1789-1815), 1914-1945.
+- « Un siècle = une semaine » est une moyenne : les siècles calmes prêtent leur place aux siècles pleins. Dans ces époques, on peut avancer mois par mois.
+- Un grand événement se vit depuis au moins deux familles qui n'en voient pas la même chose (celle qui en profite, celle qui le paie). La grande date arrive comme elle arrivait aux gens : en retard, déformée, ou en plein visage.
+
+**Surprendre, en restant réel**
+- Ce qui arrivait vraiment aux gens de l'époque arrive aux familles : procès, dette, enlèvement, vocation, exil, héritage, métier perdu, fortune, conversion, amour interdit, erreur judiciaire. Partir d'un cas réel documenté, et dire dans « Ce qui est vrai » de quoi on s'est inspiré.
+- Une surprise se prépare : au moins deux détails posés avant, qu'on ne remarque pas sur le moment et qui deviennent évidents après. Jamais un hasard qui arrange l'auteur.
+- Varier : une surprise peut être heureuse, drôle ou minuscule. La fréquence des malheurs reste celle de l'époque.
+- Un objet, une phrase ou un secret peut traverser les siècles et changer de sens d'une famille à l'autre.
+
+**Croiser de vraies personnes**
+- Les familles ont de vrais liens avec des gens réels, comme le grand-père de Taurus avec César : servir, soigner, vendre, héberger, plaider, se battre à côté, devoir de l'argent, être trahi.
+- Contrôle pour chaque lien : la personne réelle était-elle là, à cette date ? Son rang permet-il cette rencontre ? Ce qu'elle dit et fait est-il compatible avec ce qu'on sait d'elle ? Le lien ne change jamais l'histoire connue : les familles n'inventent rien de célèbre et ne sauvent personne de célèbre.
+- Peu de grands liens, mais qui durent et ont des conséquences sur plusieurs générations. Préférer souvent un personnage d'argent ou de bronze à une star. « Ce qui est vrai » dit toujours que le lien est inventé.
+
+**Avant d'écrire chaque période**
+1. Se documenter : sources de l'époque, travaux d'historiens, cas de gens ordinaires. Noter ce qui est sûr, discuté, inconnu.
+2. Contexte : prix, droit, religion, langue, météo, guerre, maladies, ce que chaque famille peut savoir ou non.
+3. Plan des trois familles : ce que chacun veut, ce qu'il risque, qui il croise de réel, la surprise et ses indices, où en sont les fils laissés ouverts.
+4. Chercher la première idée évidente, et se demander s'il y en a une meilleure.
+5. Écrire, puis faire la relecture obligatoire plus bas.
+
+## Règles générales
 - **Objectif de lecture : un siècle = une semaine, tout jusqu'à 2027 en une vingtaine de semaines, en lisant beaucoup chaque jour.** Lecteur mesuré : 9 600 mots (l'an 1) en 5 heures, fiches comprises, soit environ 2 000 mots par heure. Un siècle doit donc tenir en 30 000 à 40 000 mots, version courte comprise. Les années importantes sont racontées en détail, les autres en passages plus courts, mais aucune famille ne disparaît entre deux.
 - Chaque moment (sauf l'an 1) a une version courte dans `courts.txt` : même histoire, 130 à 260 mots, affichée par défaut. Si le récit entier change, la version courte change aussi, et inversement.
 - Le quiz de chaque année finit par une « finale » du niveau des jeux télé : des « Qui suis-je ? » à quatre indices (I) et un intrus à éviter (C). Tout doit pouvoir se savoir grâce à l'appli.
