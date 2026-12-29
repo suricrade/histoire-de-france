@@ -58,3 +58,9 @@
 
 ## Sons
 - Boucles faites par sons.py. Aucun bruit moderne, aucune langue reconnaissable. Une ambiance par lieu dans son.js, avec des exceptions par moment.
+
+## Décors
+- `decors.txt` : un point = une chose qu'on VOIT à cet endroit de l'image. Regarder l'image avec les points dessinés dessus avant de livrer.
+- Le texte parle de cette chose, dans cet endroit. Jamais une fiche générale réutilisée : elle va en « Pour aller plus loin ».
+- Comparer avec le récit : couleurs des murs, objets, âges, nombre de poissons. Si l'image et l'histoire ne disent pas pareil, corriger l'un des deux.
+- `ou.txt` dit de quel endroit parle chaque fiche. `batir.py` refuse de construire l'appli si une fiche s'ouvre au mauvais endroit, si un point est collé à un autre, si un texte est trop court ou si une fiche n'est ouverte par rien.

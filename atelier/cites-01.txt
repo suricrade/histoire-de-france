@@ -36,3 +36,4 @@ catulle|Catulle|A|Vers 84 à 54 av. J.-C.|Un poète romain, amoureux et moqueur|
 appien|Appien|B|Vers 95 à 165|Il a raconté les guerres civiles de Rome|Un historien d'Alexandrie, en Égypte. Il écrit en grec.|Appien
 florus|Florus|B|Vers 70 à 140|Il a résumé toutes les guerres de Rome|Son livre est court, vivant et plein d'exagérations. À lire avec prudence.|Florus
 frontin|Frontin|B|Vers 35 à 103|Il a collectionné les ruses de guerre|Un général et ingénieur romain. Il a aussi dirigé les aqueducs de Rome.|Frontin
+crassus|Crassus|A|Vers 115 à 53 av. J.-C.|L'homme le plus riche de Rome|Un des trois hommes qui se partageaient Rome avant la guerre civile, avec César et Pompée. Il a fait fortune en rachetant pour presque rien les maisons brûlées et les biens des condamnés à mort. C'est Plutarque qui le raconte. Il est mort en attaquant les Parthes, à l'autre bout du monde connu.|Crassus

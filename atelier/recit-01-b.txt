@@ -57,7 +57,7 @@ R:lucius2|Né en janvier. Il a reçu son nom le neuvième jour. Il hurle très f
 R:philon|La nuit de la naissance, il a rassuré Lucius comme on rassure un frère.
 @2b|R|taureau|villa|En mars|Le lait de Secunda
 De l'autre côté de la Saône, face à la colline du Frêne, il y a une grande maison blanche au toit rouge. C'est [villa:la villa] des Taurus.
-C'est à la fois un petit palais et une énorme ferme. Devant, la partie des maîtres : une cour avec des colonnes, un bassin où nagent trois poissons, des murs peints en rouge et en jaune. Derrière, un mur, une porte, et tout le reste : les étables, le pressoir, les greniers, et une longue rangée de petites pièces sans fenêtre où dorment les esclaves. Ils sont quarante. Trois personnes habitent devant. Bientôt quatre.
+C'est à la fois un petit palais et une énorme ferme. Devant, la partie des maîtres : une cour avec des colonnes, un bassin où nagent trois poissons, des murs peints en rouge et en blanc. Derrière, un mur, une porte, et tout le reste : les étables, le pressoir, les greniers, et une longue rangée de petites pièces sans fenêtre où dorment les esclaves. Ils sont quarante. Trois personnes habitent devant. Bientôt quatre.
 Dans la chambre du fond, Julia Vitalis vient d'accoucher. Elle a eu un médecin grec, une sage-femme, quatre servantes, et un [chauffage:sol tiède] sous les pieds : on fait passer de l'air chaud par-dessous.
 C'est une fille.
 

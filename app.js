@@ -39,7 +39,7 @@ const j = async n => { const r = await fetch('data/' + n + '.json'); if (!r.ok) 
 const anN = () => libre ? E.anL : E.an, annee = () => A[anN() - 1], DER = () => A.length;
 
 async function demarre() {
-  let rec, ims; [F, L, CH, ROIS, DRAP, CRED, FR, FI, rec, ims, PORT, MOTS] = await Promise.all(['figures','lieux','chapitres','dirigeants','drapeaux','credits','frise','fiches','recit-01','images','portraits','mots'].map(j)); Images.charge(ims);
+  let rec, ims, dec; [F, L, CH, ROIS, DRAP, CRED, FR, FI, rec, ims, PORT, MOTS, dec] = await Promise.all(['figures','lieux','chapitres','dirigeants','drapeaux','credits','frise','fiches','recit-01','images','portraits','mots','decors'].map(j)); Images.charge(ims, dec);
   setTimeout(async () => { for (const u of Images.toutes()) await fetch(u).catch(() => {}); }, 4000); // gardées pour la lecture hors ligne
   G = rec.gens; A = rec.ans; CI = Object.fromEntries(rec.cites.map(c => [c.id, c])); QZ = rec.quiz; QA = rec.quizans; PE = rec.persos;
   for (const p of [...F, ...G]) par[p.id] = p; for (const f of FI) fic[f.id] = f;
@@ -130,8 +130,8 @@ function ferme() { Son.stop(); $('lecture').hidden = true; M = null; if (vue ===
 
 // Un lieu à explorer
 function visite(k) {
-  if (!Images.visitable(k)) return; const P = Images.points[k]; Son.lieu(k, M && nuit(M));
-  $('lieu').hidden = false; $('lieu-nom').textContent = Images.noms[k]; const d = $('lieu-dessin'); d.innerHTML = `<div>${Images.lieu(k, false, true)}${P.map(([x, y, t, f]) => `<button data-f="${f}" style="left:${x}%;top:${y}%"><i></i><b>${esc(t)}</b></button>`).join('')}</div>`; $('lieu-liste').innerHTML = [...new Set(P.map(p => p[3]))].map(f => `<button data-f="${f}">${esc(fic[f].t)}</button>`).join('');
+  if (!Images.visitable(k)) return; const P = Images.point(k); Son.lieu(k, M && nuit(M));
+  $('lieu').hidden = false; $('lieu-nom').textContent = Images.noms[k]; const d = $('lieu-dessin'); d.innerHTML = `<div>${Images.lieu(k, false, true)}${P.map(([x, y, t], i) => `<button data-ob="${k}-${i}" style="left:${x}%;top:${y}%"><i></i><b>${esc(t)}</b></button>`).join('')}</div>`; $('lieu-liste').innerHTML = P.map((p, i) => `<button data-ob="${k}-${i}">${esc(p[2])}</button>`).join('');
   requestAnimationFrame(() => { d.scrollLeft = (d.scrollWidth - d.clientWidth) / 2; });
 }
 
@@ -160,7 +160,7 @@ const LIGNES = [['nom', 'Son nom'], ['allure', 'À quoi il ressemble', 'À quoi 
 const ELLES = ['divixta','litugena','nertomara','suadugena','prisca','cassia','vitalis','taurina','secunda'];
 const qui = (p, an) => Object.assign({}, ...(PE[p.id] || []).filter(e => !e.m || mom[e.m].an < an || mom[e.m].an === an && (libre || E.lus[e.m])));
 const portraitEcrit = (p, an) => { const q = qui(p, an), e = +ELLES.includes(p.id); return `<p><b>Métier :</b> ${esc(q.metier)}.</p><dl class="perso">${LIGNES.filter(l => q[l[0]]).map(l => `<dt>${l[1 + (e && l[2] ? 1 : 0)]}</dt><dd>${esc(q[l[0]])}.</dd>`).join('')}</dl><div class="vrai"><strong>À l’époque</strong>${esc(q.epoque)}.</div>`; };
-function ouvre(h) { $('fiche-corps').innerHTML = h; const d = $('fiche'); if (!d.open) d.showModal(); d.scrollTop = 0; }
+function ouvre(h) { $('fiche-corps').innerHTML = h; const d = $('fiche'); if (!d.open) { d.showModal(); d.focus({preventScroll: true}); } d.scrollTop = 0; }
 function ficheVecue(p) {
   const an = M && !libre ? M.an : anN(), r = vuR(p.id, an), li = (n, l, tot = pg + 1) => (l = l.filter(x => x && (vuR(x.id, an).length || M && M.x.slice(0, tot).some(g => g.some(t => t.includes(`{${x.id}:`)))))).length ? `<div class="parente"><b>${n}</b><div class="liens">${l.map(x => `<button data-p="${x.id}">${esc(x.n)}</button>`).join('')}</div></div>` : '', loc = !finDe(p, an) && p.p ? p.p.filter(s => s[0] <= tempsCarte()).pop() : null;
   ouvre(`<div class="haut">${tete(p)}<span>${p.fam ? 'Personnage inventé. ' + FAM[p.fam][0] : `Personnage en ${METAL[p.niv]}. A vraiment existé`}</span></div><h2>${esc(NOM[p.id] || p.n)}</h2>${!libre && PORT[p.id]?.m ? "" : tableau(p) || (p.fam ? "" : '<p class="petit">Pas de portrait fiable pour cette personne.</p>')}<p class="etat">${etat(p, an)}</p>${p.fam ? li('Parents', [par[p.pere], par[p.mere]], 99) + li('En couple avec', (p.id === 'vindulos' || p.id === 'nertomara') && !vuR('nertomara', an).some(r => /^Mariée/.test(r[1])) ? [] : [par[p.co]], 99) + li('Enfants', G.filter(e => e.pere === p.id || e.mere === p.id)) + portraitEcrit(p, an) : ''}<p>${p.fam ? '' : esc(ROLE[p.id] || 'Tu n’as pas encore croisé cette personne dans l’histoire.')}${loc ? `${p.fam ? '' : '. '}${p.fam ? 'Vit' : 'Se trouve'} à cet endroit : ${esc(Carte.lieu(loc[1]).n)}` : ''}${p.fam && !loc ? '' : '.'}</p>`
@@ -174,6 +174,8 @@ function ficheMenu(p) {
     + (p.p ? `<h3>Son parcours</h3><ul class="resume">${p.p.map(s => { const l = L.find(l => l.id === s[1]); return `<li><time>${anA(s[0])}</time><span>${esc(l.n)}${l.auj !== l.n ? ` <small>(${esc(l.auj)})</small>` : ''}</span></li>`; }).join('')}</ul>` : ''));
 }
 function ficheMot(i) { const m = MOTS[i]; (E.mots ||= {})[i] = 1; sauve(); ouvre(`<div class="haut"><span class="theme">Un mot à connaître</span></div><h2>${esc(m[0])}</h2><p class="long">${esc(m[1])}</p>`); }
+// Une chose vue dans un décor : son texte à elle, puis la fiche plus générale si elle existe
+function ficheObjet(o) { const [k, i] = o.split('-'), p = Images.point(k)[+i]; ouvre(`<div class="haut"><span class="theme">${esc(Images.noms[k])}</span></div><h2>${esc(p[2])}</h2><p class="long">${riche(p[3])}</p>${p[4] ? `<button class="loin" data-f="${p[4]}">Pour aller plus loin : ${esc(fic[p[4]].t)}</button>` : ''}`); }
 function ficheVie(id) { const f = fic[id]; if (!f) return; E.vues[id] = 1; sauve(); ouvre(`<div class="haut"><span class="theme">${esc(f.th)}</span></div><h2>${esc(f.t)}</h2><p class="long">${riche(f.x)}</p>`); }
 
 // Lexique : tous les mots difficiles des moments déjà vécus, rangés tout seuls. Dans le menu, tous les mots.
@@ -307,7 +309,7 @@ const confirme = (b, t, f) => { if (b.dataset.sur) return f(); b.dataset.sur = 1
 
 function clics(e) {
   const b = e.target.closest('button,[role=button]'); if (b && b.dataset.jr) return reponds(+b.dataset.jr); if (b && b.dataset.s && !$('jeu').hidden) { $('jeu').hidden = true; J = null; } if (!b) { if (e.target === $('fiche')) $('fiche').close(); if (e.target.closest('#decor') && Images.visitable(M.d)) visite(M.d); return; } const d = b.dataset, i = b.id;
-  if (d.v) return aller(d.v); if (d.img) return ouvre(`<img class="grand" src="${d.img}" alt="">`); if (d.s) return lire(d.s); if (d.g) { reels = d.g === 'reels'; return gens(); } if (d.x) return ficheMot(d.x); if (d.f) return ficheVie(d.f); if (d.p) return fiche(d.p); if (d.pm) return ficheMenu(par[d.pm]); if (d.lieu) return visite(d.lieu);
+  if (d.v) return aller(d.v); if (d.img) return ouvre(`<img class="grand" src="${d.img}" alt="">`); if (d.s) return lire(d.s); if (d.g) { reels = d.g === 'reels'; return gens(); } if (d.x) return ficheMot(d.x); if (d.ob) return ficheObjet(d.ob); if (d.f) return ficheVie(d.f); if (d.p) return fiche(d.p); if (d.pm) return ficheMenu(par[d.pm]); if (d.lieu) return visite(d.lieu);
   if (d.z) return cadre(d.z); if (d.th) { th = th === d.th ? '' : d.th; return carnet(); } if (d.cv) { cv = d.cv; return carnet(); } if (d.qa) return quizAn(+d.qa);
   if (d.mp) { if (b.classList.contains('ferme')) return ouvre('<h2>Pas encore</h2><p>Le quiz s’ouvre quand tu as vécu tous les moments de l’an 10.</p>'); mp = d.mp; return aller('page'); }
   if (d.ty) { types.has(d.ty) ? types.delete(d.ty) : types.add(d.ty); return pages(); } if (d.sa) return $('si-' + d.sa).scrollIntoView({block: 'start'});

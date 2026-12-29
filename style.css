@@ -196,3 +196,5 @@ dialog::backdrop{background:#000a}#fermer{position:sticky;top:12px;float:right;m
 .uni{white-space:nowrap}
 .nom.fam{font-weight:600}.nom.fP{color:var(--P)}.nom.fM{color:var(--M)}.nom.fR{color:var(--R)}
 .parente{display:flex;gap:14px;align-items:center;border-top:1px solid var(--ligne)}.parente b{flex:none}.parente:has(+p){border-bottom:1px solid var(--ligne);margin-bottom:14px}
+#fiche:focus{outline:none}
+.loin{display:block;width:100%;text-align:left;border-top:1px solid var(--ligne);margin-top:18px;padding:14px 0;text-decoration:underline;text-underline-offset:3px}

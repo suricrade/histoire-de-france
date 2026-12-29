@@ -119,6 +119,19 @@ for s in S:
 # les fiches de vie quotidienne aussi, sauf le mot dont elles parlent
 for f in fi: f['x']=explique(f['x'],set(),(f['t'],))
 dump('fiches.json',fi)
+# les décors : un point = une chose visible, et un texte qui parle de cette chose
+DEC={};NOMS=dict(re.findall(r"(\w+): '([^']*)'",re.search(r"noms = \{(.*?)\};",open('../lieux.js').read())[1]))
+for l in L('decors.txt'):
+    if l[0][0]=='#': continue
+    k,x,y,n,t=l[:5];p=l[5] if len(l)>5 else '';x,y=float(x),float(y)
+    assert k in NOMS and (os.path.exists('../images/l-%s.webp'%k) or os.path.exists('../images/l-%s-nuit.webp'%k)),k
+    assert 3<x<97 and 3<y<97 and len(t.split())>=45,('point trop au bord ou texte trop court',k,n,len(t.split()))
+    assert not p or p in fids,p
+    for q in DEC.get(k,[]): assert q[2]!=n and (abs(q[0]-x)>7 or abs(q[1]-y)>6),('points collés',k,n,q[2])
+    DEC.setdefault(k,[]).append([x,y,n,explique(famille(t),set()),p])
+sans={f[2:-5] for f in os.listdir('../images') if f.startswith('l-') and not f.endswith('-nuit.webp')}-set(DEC)
+if sans: print('ATTENTION, décors sans points, donc pas visitables :',sans)
+dump('decors.json',DEC)
 print('mots jamais utilisés :',[m[1] for n,m in enumerate(MOTS) if n not in utiles])
 # fiches des personnages inventés : la dernière dont le moment est vécu
 CH=['metier','allure','habits','caractere','aime','craint','journee','epoque'];PE={};ids=[s['id'] for s in S]
@@ -150,4 +163,19 @@ for l in open('quiz-ans.txt'):
     QA.append(q)
 assert set(num)==set(a['a'] for a in AN) and min(num.values())>=10,num
 dump('recit-01.json',dict(gens=G,ans=AN,quiz=quiz,quizans=QA,persos=PE,cites=CI))
+# chaque fiche doit parler de l'endroit où on l'ouvre (ou.txt)
+REG={d:r for r,l in dict(gaule='frene maison lyon atelier bains villa autel quais vienna massilia tuilerie',rome='rome palais forum',judee='nazareth jerusalem',chine='changan',rhin='camp foret').items() for d in l.split()}
+OU={l[0]:(l[1],(l[2] if len(l)>2 else '').split()) for l in L('ou.txt') if l[0][0]!='#'}
+assert set(OU)<=fids,set(OU)-fids
+NOM=dict(gaule=r'Gaule|gaulois|Lugdunum|Lyon',rome=r'\bRome\b',judee='Nazareth|Jérusalem')
+for f in fi:
+    for r,m in NOM.items(): assert not re.search(m,f['t']) or f['id'] in OU and OU[f['id']][0]==r,('titre qui nomme un lieu, à mettre dans ou.txt',f['id'])
+ouv=[(k,q[4],'décor %s, « %s »'%(k,q[2])) for k,v in DEC.items() for q in v if q[4]]
+for s_ in S:
+    for f in re.findall(r'\[(\w+):',' '.join(t for g_ in s_['x'] for t in g_)):
+        if f in fids and s_['id'] not in OU.get(f,('',[]))[1]: ouv.append((s_['d'],f,'moment '+s_['id']))
+perdues=fids-{f for _,f,_ in ouv}-{f for s_ in S for f in re.findall(r'\[(\w+):',s_['vrai']+str(s_['x']))}
+assert not perdues,('fiches que rien n\'ouvre',perdues)
+faux=['%s ouvre %s, qui parle de : %s'%(q,f,OU[f][0]) for d,f,q in ouv if f not in fids or f in OU and OU[f][0]!=REG[d]]
+assert not faux,'\n'.join(faux)
 print(len(S),'moments,',mots,'mots,',len(fi),'fiches,',len(F),'figures,',len(quiz),'+',len(QA),'questions')

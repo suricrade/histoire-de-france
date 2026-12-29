@@ -1,0 +1,34 @@
+# De quel endroit parle chaque fiche. Une fiche absente d'ici est vraie partout.
+# fiche|région|moments d'ailleurs où elle est permise, parce que la phrase dit elle-même qu'on parle d'ailleurs
+incendie|rome
+rome|rome
+beaute2|rome|3c
+auguste|rome
+auguste2|rome
+agrippine|rome
+impot2|rome
+maison|gaule
+manger|gaule
+porc|gaule
+table|gaule
+druide|gaule
+source|gaule
+cheveux|gaule
+beaute|gaule
+hygiene|gaule
+mariage|gaule
+theatre|gaule
+autel|gaule
+danse|gaule
+villa|gaule
+fontaine|gaule
+dormir|gaule
+chien|gaule
+nazareth|judee
+nazareth2|judee
+temple|judee
+juifs|judee
+tekton|judee
+chine|chine
+wang|chine
+autels|rhin
