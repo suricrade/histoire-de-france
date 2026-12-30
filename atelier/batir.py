@@ -53,9 +53,9 @@ for i,n,f,b,d,ro,pe,me,co,dis,pa in L('gens-01.txt'): # père@moment : lien cach
     if ret: G[-1]['ret']=float(ret)
     if cache: G[-1]['ps']=cache
 gids={g['id'] for g in G};AN=[];cur=None;vu=set()
-for l in ''.join(open('recit-01-%s.txt'%c).read() for c in 'abcdefg').split('\n'):
+for l in ''.join(open('recit-01-%s.txt'%c).read() for c in '0abcdefg').split('\n'):
     if not l.strip(): continue
-    if l[0]=='=': a,t=l[1:].split('|');a,b=(a.split('-')*2)[:2];AN.append(dict(a=int(a),b=int(b),x=t,s=[]))
+    if l[0]=='=': a,t=l[1:].split('|');a,b=(re.findall(r'^-\d+|\d+',a)*2)[:2];AN.append(dict(a=int(a),b=int(b),x=t,s=[]))
     elif l[0]=='@':
         i,v,li,de,q,ti=l[1:].split('|');assert li in lieux,li;assert i not in vu;vu.add(i)
         cur=dict(id=i,v=v,l=li,d=de,q=q,t=ti,x=[],vrai='',r=[]);AN[-1]['s'].append(cur)
@@ -64,7 +64,7 @@ for l in ''.join(open('recit-01-%s.txt'%c).read() for c in 'abcdefg').split('\n'
         p,t=l[2:].split('|');assert p in gids or p in figs,p;cur['r'].append([p,t])
     else: cur['x'].append(l)
 # les pages : on coupe là où le texte source avait une ligne vide
-brut=''.join(open('recit-01-%s.txt'%c).read() for c in 'abcdefg');k=0
+brut=''.join(open('recit-01-%s.txt'%c).read() for c in '0abcdefg');k=0
 S=[s for a in AN for s in a['s']]
 for bloc in re.split(r'^@',brut,flags=re.M)[1:]:
     b=bloc.split('\n=')[0];corps=b.split('\n',1)[1];corps=re.split(r'^V:',corps,flags=re.M)[0]
@@ -75,10 +75,10 @@ for bloc in re.split(r'^@',open('courts.txt').read(),flags=re.M)[1:]:
     i,c=bloc.split('\n',1);KO[i]=[p.strip().split('\n') for p in re.split(r'\n\s*\n',c) if p.strip()]
 assert set(KO)=={s['id'] for a in AN if 1<a['a']<=10 for s in a['s']},'versions courtes : il en manque ou il y en a en trop'
 for i,c in KO.items(): n=len(' '.join(p for g in c for p in g).split());assert 130<=n<=260,(i,n)
-assert all(y['a']==x['b']+1 for x,y in zip(AN,AN[1:])),'il manque des années'
+assert all(x['a']<0 or y['a']==x['b']+1 for x,y in zip(AN,AN[1:])),'il manque des années'
 for a in AN:
     for s in a['s']: # dans un passage, chaque moment dit lui-même son année
-        assert int(re.match(r'\d+',s['id'])[0])==a['a'] or a['b']>a['a'],s['id']
+        assert int(re.match(r'\d+',s['id'])[0])==max(0,a['a']) or a['b']>a['a'],s['id']
         assert a['b']==a['a'] or re.search(r'\b\d\d\b',s['q']),('année absente',s['id'],s['q'])
 # la date de chaque moment (t0, t1), pour que la carte montre les gens là où le récit vient de les laisser
 MOIS={m:i for i,m in enumerate('janvier février mars avril mai juin juillet août septembre octobre novembre décembre'.split())}
@@ -205,12 +205,19 @@ for l in L('decors.txt'):
 sans={f[2:-5] for f in os.listdir('../images') if f.startswith('l-') and not f.endswith('-nuit.webp')}-set(DEC)
 if sans: print('ATTENTION, décors sans points, donc pas visitables :',sans)
 dump('decors.json',DEC)
+# Avant Jésus : les longs textes facultatifs (avant.txt). @id|période|titre|accroche, ou @id|famille|période|titre|accroche
+AV=[]
+for bloc in re.split(r'^@',open('avant.txt').read(),flags=re.M)[1:]:
+    h,c=bloc.split('\n',1);h=h.split('|');f=h.pop(1) if h[1] in('P','M','R') else '';c,v=re.split(r'^V:',c.strip(),flags=re.M);dj={forme['Bretagne'],forme['province']} # ici, la Bretagne est la nôtre
+    p=[l if l[:3]=='## ' else explique(famille(nomme(l)),dj) for l in c.split('\n') if l.strip()]
+    AV.append(dict(id=h[0],q=h[1],t=h[2],a=h[3],f=f,x=p,vrai=explique(famille(nomme(v.strip())),dj),m=max(1,round(len(c.split())/200))))
+dump('avant.json',AV)
 print('mots jamais utilisés :',[m[1] for n,m in enumerate(MOTS) if n not in utiles])
 # fiches des personnages inventés : la dernière dont le moment est vécu
 CH=['metier','allure','habits','caractere','aime','craint','journee','epoque'];PE={};ids=[s['id'] for s in S]
 for l in open('persos-01.txt'):
     if l[0]=='#': continue
-    x=l.rstrip('\n').split('|');assert len(x)==10,(len(x),x[:2]);assert x[0] in gids and (not x[1] or x[1] in ids),x[:2]
+    x=l.rstrip('\n').split('|');assert len(x)==10,(len(x),x[:2]);assert x[0] in gids and (x[1] in ('','avant') or x[1] in ids),x[:2] # avant : seulement dans le prologue
     PE.setdefault(x[0],[]).append(dict(m=x[1],**{c:v for c,v in zip(CH,x[2:]) if v}))
 assert set(PE)==gids,gids-set(PE)
 quiz=[dict(q=a,r=[b,c,d,e],e=f) for a,b,c,d,e,f in L('quiz-01.txt')] if os.path.exists('quiz-01.txt') else []
@@ -225,7 +232,7 @@ QA=[];an=0;num={};ids={s['id'] for a in AN for s in a['s']}
 for l in open('quiz-ans.txt'):
     l=l.rstrip('\n')
     if not l or l[0]=='#': continue
-    if l[0]=='=': an=int(l[1:].split('-')[0]);continue
+    if l[0]=='=': an=int(re.match(r'-?\d+',l[1:])[0]);continue
     c=l.split('|');m,t=c[:2];assert m in ids and ANM[m]['a']==an,l
     n=num[an]=num.get(an,0)+1;q=dict(i='%d-%d'%(an,n),a=an,m=m,t=t)
     if t=='Q': _,_,q['q'],*q['r'],q['e']=c;assert len(q['r'])==4 and len(set(q['r']))==4,l
@@ -239,7 +246,7 @@ for l in open('quiz-ans.txt'):
 assert set(num)==set(a['a'] for a in AN) and all(v>=(10 if a<=10 else 6) for a,v in num.items()),num
 dump('recit-01.json',dict(gens=G,ans=AN,quiz=quiz,quizans=QA,persos=PE,cites=CI))
 # chaque fiche doit parler de l'endroit où on l'ouvre (ou.txt)
-REG={d:r for r,l in dict(gaule='frene maison lyon atelier bains villa autel quais vienna massilia tuilerie champ autun langres cachette potiers',rome='rome palais palatin forum jardins',judee='nazareth jerusalem',pompei='pompei',nola='nola',ailleurs='golfe londres ephese mer',chine='changan',rhin='camp foret').items() for d in l.split()}
+REG={d:r for r,l in dict(gaule='frene maison lyon atelier bains villa autel quais vienna massilia tuilerie champ autun langres cachette potiers',rome='rome palais palatin forum jardins',judee='nazareth jerusalem bethleem',pompei='pompei',nola='nola',ailleurs='golfe londres ephese mer',chine='changan',rhin='camp foret').items() for d in l.split()}
 OU={l[0]:(l[1],(l[2] if len(l)>2 else '').split()) for l in L('ou.txt') if l[0][0]!='#'}
 assert set(OU)<=fids,set(OU)-fids
 NOM=dict(gaule=r'Gaule|gaulois|Lugdunum|Lyon',rome=r'\bRome\b',judee='Nazareth|Jérusalem')

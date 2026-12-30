@@ -385,7 +385,7 @@ R:tibere|Grand général. Il est parti vivre à Rhodes quand il a compris qu'il 
 Cette nuit, il a plu. Ici, c'est rare et c'est une fête. L'eau a rempli les citernes, et la ruelle n'est plus qu'une grande flaque de boue.
 Pour un garçon de cinq ans, c'est le plus beau jour de l'année.
 
-Il s'appelle {jesus:Yeshoua}. Il est accroupi au bord de la flaque, les bras gris jusqu'aux coudes. Il a trouvé un endroit où la boue est fine, bien collante, et il fabrique des moineaux.
+Il s'appelle {jesus:Yeshoua}. C'est l'enfant de la mangeoire, celui que nous appelons Jésus. Il est accroupi au bord de la flaque, les bras gris jusqu'aux coudes. Il a trouvé un endroit où la boue est fine, bien collante, et il fabrique des moineaux.
 Il prend une boule dans sa paume. Il pince un côté pour le bec, il tire l'autre pour la queue. Avec une brindille, il fait deux trous pour les yeux. Les trous sont un peu trop grands, et ça donne à tous ses oiseaux un air inquiet. Il les aligne sur une pierre, au soleil.
 Il en est au douzième quand une ombre tombe sur la pierre.
 
@@ -394,7 +394,7 @@ Il faut dire quel jour on est. C'est sabbat, le septième jour. Dieu a créé le
 Le voisin regarde les moineaux. Pétrir de la terre pour en faire quelque chose, c'est un métier. C'est celui du potier. Donc c'est du travail.
 Il s'en va chercher le père.
 
-Le père, c'est Yosef. Il arrive en s'essuyant les mains, par habitude, alors qu'elles n'ont rien fait aujourd'hui. Elles sont blanches quand même. La poussière de pierre ne part plus. Il est [tekton:charpentier], et maçon, et tout ce qu'on lui demande : ici, celui qui sait se servir d'un outil s'en sert pour tout.
+Le père, c'est Yosef, Joseph en français. Il arrive en s'essuyant les mains, par habitude, alors qu'elles n'ont rien fait aujourd'hui. Elles sont blanches quand même. La poussière de pierre ne part plus. Il est [tekton:charpentier], et maçon, et tout ce qu'on lui demande : ici, celui qui sait se servir d'un outil s'en sert pour tout.
 C'est un homme qui parle peu. Quand il doit gronder, il cherche d'abord la phrase juste, et souvent, le temps qu'il la trouve, il n'est plus fâché.
 Il regarde les douze oiseaux en ligne. Ils sont plutôt réussis.
 — Pourquoi tu fais ça aujourd'hui ? demande-t-il enfin.
@@ -404,7 +404,7 @@ On raconte que les douze moineaux ont secoué leurs ailes, et qu'ils se sont env
 On raconte aussi que le voisin est rentré chez lui sans dire un mot, qu'il s'est servi un grand bol d'eau, et qu'il l'a bu debout, en regardant le mur.
 Yosef, lui, est resté un moment devant la pierre vide. Puis il a pris son fils par la main, sa main pleine de boue, et ils sont rentrés.
 
-Le soir, le sabbat est fini, et {marie:Maryam} casse des noix pour le repas. C'est la mère de Yeshoua. Elle a une vingtaine d'années et des bras solides, parce que deux fois par jour elle remonte l'eau de la source, dans une jarre calée sur sa hanche.
+Le soir, le sabbat est fini, et {marie:Maryam} casse des noix pour le repas. C'est Marie, la mère de Yeshoua. Elle a une vingtaine d'années et des bras solides, parce que deux fois par jour elle remonte l'eau de la source, dans une jarre calée sur sa hanche.
 On lui a déjà tout raconté. Dans un village de cette taille, une histoire fait le tour avant que le héros soit rentré chez lui. Yosef a l'air d'attendre qu'elle dise quelque chose.
 Elle sort sur le pas de la porte. Au bord du toit, il y a une rangée de petits oiseaux. Elle n'en a jamais vu de pareils par ici. Ils ont l'air un peu inquiets.
 
@@ -415,6 +415,6 @@ Yeshoua est venu se coller contre elle.
 Il montre le toit du doigt.
 — Eux, oui.
 Maryam regarde son fils. Elle regarde les oiseaux. Puis elle prend le pain du soir, elle en casse un morceau, et elle l'émiette sur le seuil.
-V:Légende : l'histoire des oiseaux d'argile vient de l'Évangile de l'enfance selon Thomas, un texte du 2ᵉ siècle que l'Église n'a pas retenu. Elle est reprise dans le Coran. Attesté : un village juif à Nazareth à cette époque, petit et pauvre, et le repos du sabbat. Jésus est né vers 6 à 4 av. J.-C. : le calendrier s'est trompé.
+V:Yeshoua, c'est Jésus. Yosef et Maryam sont Joseph et Marie, dans leur langue. Légende : l'histoire des oiseaux d'argile vient de l'Évangile de l'enfance selon Thomas, un texte du 2ᵉ siècle que l'Église n'a pas retenu. Elle est reprise dans le Coran. Attesté : un village juif à Nazareth à cette époque, petit et pauvre, et le repos du sabbat. Jésus est né vers 6 à 4 av. J.-C. : le calendrier s'est trompé.
 R:jesus|Cinq ans, à Nazareth. On raconte qu'il a fait s'envoler des oiseaux d'argile.
 R:marie|Elle garde pour elle des choses dont elle ne parle à personne.

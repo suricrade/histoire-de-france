@@ -262,3 +262,13 @@ Parthes,Parthe|Parthes|Le peuple qui gouverne l'Iran et l'Irak d'aujourd'hui. C'
 Batave,Bataves|Bataves|Un peuple installé à l'embouchure du Rhin, aux Pays-Bas d'aujourd'hui. Rome les paie en soldats, pas en impôts.
 fournée,fournées|Fournée|Tout ce qu'on cuit en une seule fois dans un four.
 grenier,greniers|Grenier|La pièce juste sous le toit. À la campagne, l'endroit où l'on garde le grain.
+myrrhe|Myrrhe|Une résine d'arbre très parfumée et très amère. On s'en servait comme parfum, comme médicament, et pour préparer les morts.
+mages|Mages|Des prêtres savants de Perse ou de Babylone, qui étudiaient les étoiles et les rêves.
+dynastie|Dynastie|Une famille qui règne de père en fils, parfois pendant des siècles.
+prophétie,prophéties|Prophétie|Une phrase ancienne qui annonce l'avenir, au nom d'un dieu.
+steppe,steppes|Steppe|Une immense plaine d'herbe, froide et sèche, presque sans arbres.
+stalagmites,stalagmite|Stalagmite|Une colonne de pierre qui pousse du sol d'une grotte, goutte après goutte, pendant des milliers d'années.
+menhirs,menhir|Menhir|Une grande pierre plantée debout par les hommes de la préhistoire.
+ADN|ADN|Un très long message caché dans nos cellules, transmis par nos parents. Il reste lisible dans de vieux os.
+oppida|Oppidum|Une ville gauloise entourée d'un rempart, souvent sur une colline. On dit un oppidum, des oppida.
+ivoire|Ivoire|La matière dure et blanche des défenses d'éléphant ou de mammouth.

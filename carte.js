@@ -104,7 +104,7 @@ const Carte = (() => {
       const besoin = Math.log2(k * dpr * 16) - .35, vu = niv.filter(n => touche(boite(n))), cible = Math.min(...vu.map(n => n[0]).filter(z => z >= besoin), 99), exclus = [];
       for (const n of vu) { const [z, x0, y0, x1, y1] = n; if (k < 1.1 || (z > cible && cible < 99) || z > besoin + 3.2) continue; if (z > 11 || (z === 11 && x0 > 600)) exclus.push(boite(n));
         const u = 8192 / 2 ** z, e = .35 / k; for (let y = Math.max(y0, Math.floor(vy / u)); y < Math.min(y1, (vy + vh) / u); y++) for (let x = Math.max(x0, Math.floor(vx / u)); x < Math.min(x1, (vx + vw) / u); x++) { const i = tuile(z, x, y); if (i.complete && i.naturalWidth) c.drawImage(i, x * u, y * u, u + e, u + e); } }
-      const eur = k > 1.1 && dans(E), fond = src.rome && [...src.monde].reverse().find(m => m.an <= this.t), m = fond && {l: [...src.rome.filter(e => e.de <= this.t && this.t < e.fin), ...fond.l]};
+      const eur = k > 1.1 && dans(E), fond = src.rome && [...src.monde].reverse().find(m => m.an <= Math.max(1, this.t)), m = fond && {l: [...src.rome.filter(e => e.de <= Math.max(1, this.t) && Math.max(1, this.t) < e.fin), ...fond.l]};
       if (m && this.o.empires !== false) for (const e of m.l) { if (!e.e) continue;
         const f = Math.max(0, Math.min(1, (3.2 - k) / 2)); if (f) { c.globalAlpha = .3 * f; c.fillStyle = e.e[1]; c.fill(e.path); }
         c.globalAlpha = .85; c.strokeStyle = e.e[1]; c.lineWidth = 1.6 / k; if (k < 3.2) c.stroke(e.path); c.globalAlpha = 1; }

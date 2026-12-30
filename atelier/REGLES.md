@@ -25,6 +25,17 @@ Le niveau à tenir est celui de l'an 1. L'auteur du projet veut un travail intel
 4. Chercher la première idée évidente, et se demander s'il y en a une meilleure.
 5. Écrire, puis faire la relecture obligatoire plus bas.
 
+## Pas de flashback (demande du 30 décembre)
+- Tout se raconte au présent, dans l'ordre. Jamais une scène du passé vécue comme si on y était : ça perd le lecteur.
+- Le contexte, les rappels en une ou deux phrases et les vieux qui reparlent d'autrefois (César, la guerre) sont au contraire très appréciés, tant qu'on reste avec eux aujourd'hui.
+- Un événement important oublié s'ajoute à sa place, à sa date. On peut revenir à une année passée dans l'appli.
+- Quand quelqu'un de célèbre porte un nom d'époque (Yeshoua, Maryam), dire tout de suite et clairement qui c'est.
+
+## Prologue et « Avant Jésus »
+- `recit-01-0.txt` : le prologue, entrée `=-5`, identifiants `0a` à `0h`. Il se lit avant l'an 1.
+- `avant.txt` : longs textes facultatifs, hors de l'histoire (`@id|période|titre|accroche`, ou `@id|P, M ou R|période|titre|accroche` pour une famille ; `## ` pour un intertitre). Rien n'y dévoile la suite.
+- Dans `persos-01.txt` et `corps-01.txt`, le moment `avant` décrit quelqu'un pendant le prologue seulement.
+
 ## Règles générales
 - **Objectif de lecture : un siècle = une semaine, tout jusqu'à 2027 en une vingtaine de semaines, en lisant beaucoup chaque jour.** Lecteur mesuré : 9 600 mots (l'an 1) en 5 heures, fiches comprises, soit environ 2 000 mots par heure. Un siècle doit donc tenir en 30 000 à 40 000 mots, version courte comprise. Les années importantes sont racontées en détail, les autres en passages plus courts, mais aucune famille ne disparaît entre deux.
 - Chaque moment (sauf l'an 1) a une version courte dans `courts.txt` : même histoire, 130 à 260 mots, affichée par défaut. Si le récit entier change, la version courte change aussi, et inversement.

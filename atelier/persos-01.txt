@@ -106,3 +106,14 @@ philo|71b|Il grandit à l'atelier|Des boucles, un grand sourire|Un petit tablier
 philo|97a|Bronzier à l'atelier|Rond et bouclé, un peu dégarni|Un tablier de cuir|||Rester seul|Il fond, il livre, il fait rire les clients|
 lalla|71b|Bronzière. Elle range tout ce que les autres laissent traîner|Mince, les yeux immenses|Un tablier à sa taille|Elle parle peu, et juste||||
 secundus|97a|Il dirige le domaine des Taurus|Brun, grand, l'air sage|Une tunique de lin, un manteau de cavalier|Réservé, attentif à sa mère|La vigne, les pommes de pin qu'il garde sur une étagère|Les gens qui partent sans dire où|Il inspecte les champs et il parle aux ouvriers|Au premier siècle, beaucoup de domaines ont grandi en rachetant les fermes voisines
+carantos|avant||Une énorme moustache qui devient blanche, une jambe raide||||||
+cintugnatos|avant||Grand et maigre, moustache couleur de paille||||||
+divixta|avant||Des cheveux qui grisonnent, nez fort, mains solides||||||
+vindulos|avant|Il aide son frère à la ferme|Très blond, encore un gamin, une cicatrice au menton|Une tunique devenue trop courte|Rêveur, bavard|Grimper dans le frêne|Rester toujours le petit|Il garde les bêtes et disparaît quand il y a du travail|Un garçon de quatorze ans travaillait déjà comme un homme
+bellicus|avant|Trop petit pour travailler|Des cheveux de paille en bataille||Il veut tout voir et tout savoir|Les histoires de son grand-père||Il suit les chèvres et pose des questions|Un enfant sur deux environ n'arrivait pas à dix ans
+lucius|avant|Apprenti bronzier, dans l'atelier de son père|Cheveux noirs, les oreilles rouges|||Le métal qui coule, apprendre avec Philon|Décevoir son père|Il moule, il rate, il recommence|Un fils apprenait en général le métier de la maison. Ici, c'est un esclave qui l'enseigne
+philon|avant|Bronzier. Il est l'esclave du père de Lucius|Cheveux noirs bouclés, barbe courte||||||
+taurus|avant|Grand propriétaire||||||Il surveille ses travaux, reçoit et fait visiter|
+vitalis|avant|Fille d'un riche propriétaire. Elle va être mariée|Pâle, cheveux châtains, le menton pointu|Une robe verte qui la gratte|Intelligente, silencieuse|Les chiffres justes|Une vie où elle ne décide de rien|Elle apprend à tenir une maison qu'elle n'a pas choisie|
+secunda|avant|Esclave de la maison|Des bras minces, un visage doux|||La cour, tôt le matin, quand personne ne l'appelle|Être vendue ailleurs|Elle porte l'eau, balaie, nourrit les poissons du bassin|
+hilarus|avant|Esclave, acheté cette semaine|Mince, cheveux roux coupés très court||||||
