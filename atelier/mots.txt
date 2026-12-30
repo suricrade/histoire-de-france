@@ -254,3 +254,11 @@ Séquanes|Séquanes|Un peuple gaulois de la région de Besançon.
 Boïens|Boïens|Un petit peuple gaulois installé dans le Bourbonnais actuel.
 Allobroges|Allobroges|Le peuple gaulois de Vienne, de Grenoble et de Genève.
 Bretagne|Bretagne|À cette époque, c'est la Grande-Bretagne d'aujourd'hui. La Bretagne française ne s'appelle pas encore comme ça.
+orfèvre,orfèvres|Orfèvre|Un artisan qui travaille l'or et l'argent.
+bûcher,bûchers|Bûcher|Un grand tas de bois où l'on brûle le corps d'un mort. À Rome, on met ensuite les cendres dans un vase.
+prophétesse|Prophétesse|Une femme qui annonce l'avenir, ou la volonté des dieux.
+complot,complots|Complot|Un plan secret, à plusieurs, pour renverser ou tuer quelqu'un.
+Parthes,Parthe|Parthes|Le peuple qui gouverne l'Iran et l'Irak d'aujourd'hui. C'est le grand empire rival de Rome.
+Batave,Bataves|Bataves|Un peuple installé à l'embouchure du Rhin, aux Pays-Bas d'aujourd'hui. Rome les paie en soldats, pas en impôts.
+fournée,fournées|Fournée|Tout ce qu'on cuit en une seule fois dans un four.
+grenier,greniers|Grenier|La pièce juste sous le toit. À la campagne, l'endroit où l'on garde le grain.

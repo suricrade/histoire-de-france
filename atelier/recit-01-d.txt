@@ -107,6 +107,9 @@ La foule est énorme. Le cordonnier se met sur la pointe des pieds. Il ne compre
 — Et il s'en fiche ?
 — Il montre qu'il s'en fiche. Ce n'est pas pareil.
 
+Il faut dire qu'il y a de quoi se poser la question. {auguste:Auguste} gouverne depuis plus de quarante ans. Il a enterré son gendre, son neveu, deux petits-fils. Il a envoyé sur une île sa fille, sa petite-fille et le dernier de ses petits-fils. Il ne lui reste que {tibere:Tibère}, le fils de sa femme, qu'il a adopté sans l'aimer. Et personne n'a jamais vu comment on change de maître. Il n'y a pas de règle. L'Empire n'a même pas de nom : officiellement, Rome est toujours une République, et lui, c'est juste le premier des citoyens.
+Alors les gens regardent les étoiles, faute de mieux. Ceux qui ont connu les guerres d'avant ont peur qu'elles recommencent. Ceux qui ne les ont pas connues sont un peu curieux.
+
 Un voisin qui s'y connaît un peu a emprunté une craie. Il fait des ronds et des traits sur le trottoir. Il fronce les sourcils. Il recommence.
 — Alors ? demande quelqu'un.
 L'homme regarde autour de lui. Il y a beaucoup de monde, et deux ou trois personnes qu'il ne connaît pas. Il efface tout avec sa sandale.
@@ -143,13 +146,18 @@ Il est debout sur un char, le visage peint en rouge comme une statue de dieu. Av
 Dans le cortège, on cherche Bato, le chef des révoltés des Balkans. D'habitude, à la fin de la fête, on étrangle le chef vaincu. Lui, il marche sans chaîne. Un jour, il avait laissé Tibère sortir vivant d'un piège. Tibère s'en souvient. Il lui donne une maison à Ravenne, au bord de la mer, et de quoi vivre.
 — Pour une fois, dit la femme du cordonnier.
 
-La même année, on allume aussi des feux, mais pas pour la fête. On brûle des livres. Des auteurs ont écrit du mal de gens importants, alors on fouille les maisons et on jette leurs rouleaux dans les flammes.
+La même année, on allume aussi des feux, mais pas pour la fête. On brûle des livres. Des auteurs ont écrit du mal de gens importants, alors on fouille les maisons et on jette leurs rouleaux dans les flammes. C'est nouveau. Avant, on pouvait dire presque tout.
+Il y a Titus Labienus, un historien si méchant qu'on l'appelait « l'enragé ». Quand il lisait en public, il sautait des passages et il disait : « Ceux-là, on les lira après ma mort. » Le Sénat a fait brûler toute son œuvre. Il n'a pas voulu vivre sans elle. Il s'est fait porter dans le tombeau de sa famille, et il a demandé qu'on referme derrière lui.
+Un avocat, Cassius Severus, a écouté la sentence jusqu'au bout. Puis il a dit :
+— Il faut me brûler aussi, alors. Ces livres, je les sais par cœur.
+On l'a envoyé en exil, en Crète. Il a continué à parler.
+
 À Lugdunum, quand la nouvelle arrive, Prisca monte voir si son Ovide est toujours sous la paillasse. Il y est. Elle le met sous une autre.
 
 Et le 31 août, à Antium, au bord de la mer, un garçon est né. C'est le fils de {germanicus:Germanicus} et de sa femme Agrippine. On l'a appelé Caius, comme deux de ses frères morts tout petits. C'est un beau bébé, il crie fort.
 Germanicus est l'homme le plus aimé de l'Empire. Dès l'année suivante, on lui confie toute la Gaule et les huit légions du Rhin. Sa femme ira le rejoindre, et le bébé suivra quand il sera plus solide.
 À Rome, on vient voir l'enfant. On lui trouve de l'allure. Une vieille dame dit qu'avec un père pareil, il fera forcément un homme merveilleux.
-V:Attesté : le triomphe de Tibère le 23 octobre 12, son geste devant Auguste, le cadeau fait à Bato, les livres brûlés et leurs auteurs exilés. Attesté aussi : la naissance de Caius le 31 août 12 à Antium. Suétone a vérifié le lieu dans les archives, parce que déjà, à son époque, on n'était pas d'accord. La vieille dame est inventée.
+V:Attesté : le triomphe de Tibère le 23 octobre 12, son geste devant Auguste, le cadeau fait à Bato, les livres brûlés, le suicide de Labienus et la réplique de Cassius Severus (Sénèque le Père). Attesté aussi : la naissance de Caius le 31 août 12 à Antium. Suétone a vérifié le lieu dans les archives, parce que déjà, à son époque, on n'était pas d'accord. La vieille dame est inventée.
 R:tibere|Il a fêté sa victoire, et il a laissé la vie au chef qu'il avait vaincu.
 R:germanicus|Il commande la Gaule et les huit légions du Rhin. Son fils Caius est né le 31 août 12.
 =14|Cette année, on compte tout le monde. À Rome, le recensement donne quatre millions neuf cent trente-sept mille citoyens. En Gaule, c'est Germanicus en personne qui dirige les comptes. Au Frêne, on a déjà caché deux paillasses.
@@ -189,7 +197,10 @@ Il a toujours espéré une mort rapide et sans douleur. Il l'a eue. Presque pers
 Mais on raconte déjà autre chose. Livie a fait garder la maison et les rues. Pendant un temps, elle a donné de bonnes nouvelles, jusqu'à l'arrivée de {tibere:Tibère}. On parle de figues, qu'elle aurait empoisonnées sur l'arbre, parce qu'il aimait les cueillir lui-même. Rien ne le prouve. Quand une femme a du pouvoir et qu'un homme meurt, il y a toujours quelqu'un pour parler de poison.
 
 La première chose qui arrive ensuite, c'est un meurtre. Sur son île, Agrippa Postumus, le dernier petit-fils, n'a pas d'arme. Un centurion a du mal à le tuer. Quand l'officier vient dire à Tibère que l'ordre est exécuté, Tibère répond qu'il n'a donné aucun ordre. On ne saura jamais qui l'a donné. Quelques mois après, Julia, la fille, meurt aussi en exil, de faim ou presque.
-Le corps voyage la nuit, à cause de la chaleur. À Rome, on le brûle devant une foule immense. Un sénateur jure qu'il a vu son âme monter au ciel. Livie lui donne un million de sesterces. Désormais, [apotheose:Auguste est un dieu], et c'est officiel.
+Avant de mourir, il avait tout écrit. On lit son testament au Sénat. Il laisse de l'argent à chaque citoyen de Rome et à chaque soldat. Il demande que sa fille ne soit jamais enterrée avec lui. Il a aussi rédigé la liste de tout ce qu'il a fait, pour qu'on la grave dans le bronze : les guerres, les ponts, les temples, les spectacles, et trois mille cinq cents bêtes africaines tuées dans l'arène. Il y a des chiffres partout. On n'y trouve pas un mot sur les gens de sa famille qu'il a exilés, ni sur les trois légions.
+Et il laisse un conseil à celui qui vient après : ne plus agrandir l'Empire. Il est assez grand.
+
+Le corps voyage la nuit, à cause de la chaleur. À Rome, on le brûle devant une foule immense. Un sénateur jure qu'il a vu son âme monter au ciel. Livie lui donne un million de sesterces. Elle reste cinq jours près du bûcher, pieds nus, avant de ramasser les os elle-même. Elle a soixante-douze ans. Désormais, [apotheose:Auguste est un dieu], et c'est officiel.
 Dans la rue, le cordonnier regarde la fumée. Il a quarante-cinq ans. De toute sa vie d'adulte, il n'a connu qu'un seul maître.
 — Et maintenant ? demande-t-il.
 Personne autour de lui ne se rappelle comment on faisait avant.
@@ -209,7 +220,7 @@ Voilà ce qu'on raconte. À Vetera, ça finit autrement.
 Germanicus a écrit qu'il arrivait, et que si les coupables n'étaient pas punis, il punirait tout le monde. Alors les officiers ont choisi des hommes sûrs. Ils leur ont montré quelles tentes.
 
 Bellicus n'est pas légionnaire. On l'a mis de garde, dehors. À minuit, il entend un signal, puis des cris.
-Des hommes qui ont mangé ensemble le soir se tuent dans leur lit. Certains ne savent même pas pourquoi. Huit par tente. Il reconnaît ce bruit-là. Il serre la cuillère dans sa poche, et il compte les étoiles jusqu'au matin.
+Des hommes qui ont mangé ensemble le soir se tuent dans leur lit. Certains ne savent même pas pourquoi. Huit par tente. Il reconnaît ce bruit-là. Il serre dans sa poche la cuillère en bois de sa grand-mère, celle qu'il a promis de ramener, et il compte les étoiles jusqu'au matin.
 Au lever du jour, Germanicus entre dans le camp. Il voit. Il se met à pleurer, et cette fois, personne ne pense que c'est du théâtre.
 — Ce n'est pas un remède, dit-il. C'est un désastre.
 Dans sa suite, il y a un garçon de seize ans en tunique très blanche. Il fait trois pas entre les tentes, et il vomit sur ses chaussures.
@@ -267,7 +278,8 @@ Elle est là. Devant, dans les fougères, il y a un petit tas, avec un bouton de
 
 Il s'accroupit. Il reste longtemps.
 Puis il prend sa bourse. Il compte à voix haute, sans se presser, en posant chaque pièce sur la pierre. À quarante et un, il s'arrête.
-— C'est toi qui me devais, dit-il à Dannos. Mais je n'aurais pas été très bon payeur non plus.
+Dannos, c'était son copain de tente, celui qui jouait tout aux dés et qui lui empruntait de l'argent chaque semaine. Le jour de la forêt, il s'est jeté devant lui. Il est mort en lui devant quarante et une pièces.
+— C'est toi qui me devais, lui dit Bellicus. Mais je n'aurais pas été très bon payeur non plus.
 Il garde un des dés. Il laisse l'autre.
 Germanicus pose la première motte de terre sur la grande tombe. À Rome, on le lui reprochera : un chef ne doit pas montrer ça à ses hommes avant de les envoyer se battre. Quelques semaines plus tard, l'armée tombe dans un marais, et beaucoup croient voir {varus:Varus} sortir de la boue, tout sanglant, en tendant la main.
 
@@ -306,3 +318,26 @@ R:carantillos|À onze ans, il a récité de mémoire les noms de tous les morts 
 R:suadugena|Elle a reçu le couteau de sa grand-mère. Elle apprend à mettre les enfants au monde.
 R:matugenos|Marié à la fille du meunier. Ils ont une petite fille.
 R:vindulos|Il redort dans la maison, sans porte.
+@19a|M|condate|autel|En l'an 19, au mois d'août|Le nom sur la pierre
+On n'avait jamais rien construit d'aussi grand ici. C'est un immense ovale de pierre et de bois, posé contre la colline, juste à côté de l'autel. On s'assoit tout autour, et on regarde en bas, dans le sable. Ça s'appelle un amphithéâtre.
+Lucius a fait les gonds des portes. Il a quarante ans, et il a eu droit à deux places. Il est venu avec Cassia, parce qu'elle sait compter et qu'elle voulait savoir combien de gens ça contient.
+— Mille huit cents, dit-elle au bout d'un moment. Et il reste de la place debout.
+Elle a quatorze ans. Elle a une robe grise et un panier de noix.
+
+Celui qui a payé tout ça est assis au milieu, en blanc. Il s'appelle {rufus:Caius Julius Rufus}. Il vient de loin, de Mediolanum, chez les Santons, presque au bord de l'océan. Cette année, c'est lui le prêtre de l'autel. Son arrière-grand-père s'appelait Épotsorovidos et portait une grande moustache. Lui, il a offert un amphithéâtre ici, un arc de triomphe chez lui, et il a fait graver son nom sur les deux. Sur l'arc, on lit toute la famille, en remontant. L'ancêtre a un nom tout gaulois. Les deux suivants ont un nom mélangé. Le dernier, Rufus, est romain de la tête aux pieds. Quatre générations, une ligne de pierre.
+— C'est beaucoup d'argent, pour être aimé, dit Cassia.
+Trois rangs plus bas, Taurus applaudit. Il a un sourire parfait et les mâchoires serrées. Lui aussi, il a été prêtre. Il avait offert un banquet et des gladiateurs, et les gens en avaient parlé pendant un mois. On parlera de ces pierres-là pendant des siècles. Cassia le voit se pencher vers son voisin et poser une question. Elle lit sur ses lèvres : à qui est-ce qu'on emprunte, à Rome ?
+
+La fête commence par une procession, des flûtes, un taureau. Puis on lâche des ours contre des chiens. Les gens crient. Lucius trouve que ses gonds tournent bien.
+À midi, il fait chaud, les notables vont déjeuner. C'est l'heure où l'on montre les condamnés. Il y en a deux. Un voleur de grand chemin, et un esclave qui s'est enfui trop souvent. On les pousse par la petite porte. Ils n'ont pas d'arme, ce n'est pas un combat. C'est une punition, avec du public.
+Lucius se lève pour partir. Il connaît quelqu'un qui porte trois lettres sur le front.
+— Attends, dit Cassia.
+Elle ne regarde pas le sable. Elle regarde la petite porte.
+— Il y a deux portes, dit-elle. Tu as fait des gonds différents. Ceux-là s'ouvrent seulement dans un sens.
+— On me l'a demandé comme ça, dit Lucius.
+Il n'avait pas pensé à demander pourquoi. Sur le chemin du retour, il s'arrête deux fois pour s'asseoir.
+Le soir, elle écrit la commande dans le livre de comptes : douze gonds, payés. Elle a douze noix d'avance, et elle les donne toutes à Philon, sans dire ce que c'est.
+V:Attesté : l'amphithéâtre des Trois Gaules a été offert vers l'an 19 par Caius Julius Rufus, prêtre venu de Saintes. On a retrouvé une partie de l'inscription, et les ruines se visitent à la Croix-Rousse. L'arc qu'il fit construire dans sa ville est toujours debout, avec les noms gaulois de ses ancêtres. Le premier bâtiment était plus petit que celui dont on voit les restes, et on estime qu'il contenait autour de mille huit cents personnes. Montrer les condamnés à midi était l'usage à Rome. Les gonds et Cassia sont inventés.
+R:lucius|Il a fabriqué les gonds de l'amphithéâtre, et il a compris trop tard à quoi servait la petite porte.
+R:cassia|Quatorze ans. Elle a compté les spectateurs, et elle a remarqué une porte qui ne s'ouvre que dans un sens.
+R:taurus|Il a été dépassé par un prêtre plus riche que lui. Il veut emprunter à Rome.

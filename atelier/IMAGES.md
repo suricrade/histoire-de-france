@@ -44,6 +44,10 @@ Chacune commence par la phrase de début habituelle. Une image réussie : retire
 - `l-cachette` : A small underground room dug in earth and stone, a ladder coming down from a trapdoor, one oil lamp, a low bed with wool blankets, a few papyrus rolls, a small wooden toy. Nobody in sight.
 - `l-golfe` : A calm bay near Naples on a clear starry night in the first century, a small elegant Roman galley with oars, a villa with columns on the shore, torches on the beach. Clear sky.
 - `l-londres` : A small brand-new Roman trading town of wood and clay houses on the bank of a wide grey river, straight muddy street, boats, barrels, stormy light. No walls around the town.
+- `l-jardins` : A magnificent terraced garden on a hill in first-century Rome, plane trees in rows, marble statues, long water basins, autumn light, the city roofs far below.
+- `l-ephese` : A street of silversmith workshops in the Greek city of Ephesus in the first century, colonnade, small silver temple models on stalls, a huge open-air theatre on the hillside behind.
+- `l-potiers` : A first-century potters' village by a river in a green valley of southern Gaul, a very large brick kiln with smoke, wooden racks full of shiny red bowls, people with clay on their hands.
+- `l-mer` : A wide empty beach with dunes seen from above, calm sea, a few wooden Roman boats pulled up on the sand, pale morning light. No modern objects, no people in front.
 - `l-autun` : A rich Roman city in Gaul, a wide paved street with colonnades, a school portico with students in tunics seen from behind, a stone gate with two arches, green hills.
 - `l-nola` : A simple bedroom in a Roman country villa in Campania, a low bed, a bronze mirror on a small table, shutters half open on fig trees in August light. Nobody in sight.
 - `l-langres` : A high windy plateau in eastern Gaul, a burnt country villa with blackened walls and fallen tiles, grey sky, bare trees.

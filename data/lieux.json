@@ -21,7 +21,7 @@
 {"id":"durocortorum","n":"Durocortorum","auj":"Reims","lon":4.032,"lat":49.254,"r":1},
 {"id":"treveri","n":"Augusta Treverorum","auj":"Trèves","lon":6.641,"lat":49.756,"r":1},
 {"id":"gesoriacum","n":"Gesoriacum","auj":"Boulogne-sur-Mer","lon":1.614,"lat":50.726,"r":1},
-{"id":"colonia","n":"Ara Ubiorum","auj":"Cologne","lon":6.957,"lat":50.938,"r":1},
+{"id":"colonia","n":"Colonia Agrippina","auj":"Cologne","lon":6.957,"lat":50.938,"r":1},
 {"id":"mogontiacum","n":"Mogontiacum","auj":"Mayence","lon":8.271,"lat":50.0,"r":1},
 {"id":"vetera","n":"Vetera","auj":"Xanten","lon":6.45,"lat":51.66,"r":2},
 {"id":"andematunnum","n":"Andematunnum","auj":"Langres","lon":5.334,"lat":47.862,"r":2},
@@ -65,5 +65,7 @@
 {"id":"hierapolis","n":"Hiérapolis","auj":"Pamukkale, Turquie","lon":29.127,"lat":37.925,"r":2},
 {"id":"gamala","n":"Judée","auj":"Judée","lon":35.0,"lat":31.6,"r":3},
 {"id":"rhodes","n":"Rhodes","auj":"Rhodes","lon":28.217,"lat":36.434,"r":2},
-{"id":"cesmau","n":"Césarée de Maurétanie","auj":"Cherchell, Algérie","lon":2.19,"lat":36.607,"r":1}
+{"id":"cesmau","n":"Césarée de Maurétanie","auj":"Cherchell, Algérie","lon":2.19,"lat":36.607,"r":1},
+{"id":"surrentum","n":"Surrentum","auj":"Sorrente","lon":14.376,"lat":40.626,"r":3},
+{"id":"charax","n":"Charax","auj":"golfe Persique, Irak","lon":47.9,"lat":30.9,"r":3}
 ]

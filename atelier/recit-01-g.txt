@@ -62,7 +62,7 @@ Cinq ans plus tard, Cassia fait venir tout le monde dans sa chambre. Elle a soix
 Ce n'est pas celle d'origine. Celle-là est partie pour Éphèse, il y a longtemps. On ne l'a jamais remplacée, on a changé la serrure. Mais Cassia a fait faire une clé quand même, exactement la même, de mémoire.
 — Elle n'ouvre rien, dit-elle. C'est pour savoir qu'on peut partir. Celui qui m'a appris à lire disait que c'était le plus important.
 Salomé la prend. Elle ne part pas.
-La nuit où Cassia meurt, on trouve ses comptes sur le lit, tirés au cordeau. La dernière ligne est de l'an 73. À côté du prix du cuivre, elle avait barré le mot « achat ». Elle avait hésité longtemps, ça se voit aux taches. Puis elle avait écrit : « réponse ».
+La nuit où Cassia meurt, on trouve ses comptes sur le lit, tirés au cordeau. Il y en a pour cinquante ans. Sur la page de l'an 73, à côté du prix du cuivre, elle avait barré le mot « achat ». Elle avait hésité longtemps, ça se voit aux taches. Puis elle avait écrit : « réponse ».
 V:Attesté : des milliers de prisonniers juifs furent vendus dans tout l'Empire après 70. Les vendeurs devaient accrocher une pancarte avec les défauts et les qualités. Libérer un esclave juste après l'avoir acheté était possible, et rare. Les Juifs qui gardaient le sabbat étonnaient beaucoup les Romains. L'impôt sur l'urine et la réplique de {vespasien:Vespasien} sont chez Suétone. L'atelier est inventé.
 R:cassia|Morte à soixante-treize ans, ses comptes en ordre. Elle avait racheté Salomé pour la libérer.
 R:salome|Libre, elle fait les moules de l'atelier. Elle sifflait au cas où quelqu'un répondrait.
@@ -98,6 +98,45 @@ V:Attesté : César dit que les druides apprenaient par cœur pendant vingt ans,
 R:carantillos|Mort à soixante-cinq ans en finissant une couture. Il était le dernier à connaître les six mille noms.
 R:divica|Cinq ans. Elle a trouvé une autre façon de dire les noms.
 R:cintu|Sept ans. Il regardait passer une oie.
+@77a|M|condatomagos|potiers|En l'an 77|Trente mille bols
+Salomé n'avait jamais vu autant de vaisselle.
+Elle est venue de Lugdunum avec Philo, qui a quinze ans. Dix jours de route, dont trois de montagne. L'atelier a besoin d'une argile très fine pour ses moules, et on dit que la meilleure est ici, à Condatomagos, au bord du Tarn, au milieu de nulle part.
+Seulement, nulle part est noir de monde. Il y a des centaines d'ateliers. Des femmes portent des planches couvertes de bols. Des enfants écrasent la terre avec leurs pieds. Tout le monde a les mains rouges.
+[sigillee:La vaisselle est rouge aussi], brillante comme si elle était mouillée, avec des lapins, des feuilles et des gladiateurs en relief. On mange dedans d'un bout à l'autre de l'Empire.
+
+Le potier s'appelle {mommo:Mommo}. Il est petit, large, il met son nom au fond de chaque pièce. Il leur montre le grand four. C'est un bâtiment. On y entre debout.
+— On y met combien de pots ? demande Philo.
+— Trente mille.
+— Par an ?
+— Par fournée.
+Aucun potier n'est assez riche pour remplir ça tout seul. Alors ils cuisent ensemble. Pour ne pas se disputer, on grave une liste sur une assiette : un nom, le nombre de plats, le nombre de bols. À la fin, on additionne. C'est moitié en latin, moitié en gaulois. « Premier four », « deuxième four », c'est du gaulois. Les chiffres sont romains.
+Philo n'en revient pas. À la maison, on lui a toujours dit que ça ne s'écrivait pas, le gaulois.
+— Qui a dit ça ? demande Mommo.
+— Les druides.
+— Ils n'avaient pas trente mille pots à compter.
+
+On ouvre la porte du four. Il a fallu quatre jours pour qu'il refroidisse. C'est le moment où personne ne parle. Une fournée, c'est six mois de travail pour vingt familles. Si le feu a été trop fort, tout est gris, ou collé ensemble. À côté, il y a une fosse où l'on a jeté dix mille assiettes, un jour.
+Mommo entre, il ressort avec un bol. Il le tape avec l'ongle.
+Ça sonne clair. Quarante personnes recommencent à respirer.
+Salomé prend le bol dans ses mains. Elle ferme les yeux. Elle passe le pouce à l'intérieur, là où la terre s'est arrêtée de tourner.
+— Mon père faisait ça, dit-elle. Après chaque fournée. Il disait qu'on entend si le potier était en colère.
+— Et alors, j'étais en colère ?
+— Non, dit-elle. Vous aviez faim.
+Il éclate de rire. C'était vrai.
+
+Le soir, il lui propose de rester. Il a besoin de quelqu'un qui sache tourner, il la paierait bien, elle aurait son four. Elle reprendrait le métier de son père. Philo la regarde, et il a peur.
+Elle pense à son village, à son père, à la roue qui tournait. Elle pense aussi à une vieille dame, à Lugdunum, qui l'a emmenée chez le magistrat dès le lendemain, et qui n'a jamais voulu qu'elle dise merci.
+— Il me faudrait un jour sur sept, dit-elle.
+— Le four n'attend pas.
+— Je sais, dit Salomé. Alors c'est non.
+Elle dort bien, cette nuit-là. C'est la première fois qu'on lui pose une question dont elle avait la réponse toute prête.
+
+Le matin, on charge les caisses sur des mules. Mommo calle ses bols avec de la paille. Celle-ci part pour Narbo, et après, par la mer, pour l'Italie.
+— Où ça, en Italie ? demande Philo.
+— Une ville au pied d'une montagne. Ils cassent tout, là-bas. Ils m'en redemandent chaque année.
+V:Attesté : La Graufesenque, près de Millau, a inondé l'Empire de ses bols rouges au premier siècle. On a retrouvé des dizaines de listes de fournées, moitié en gaulois et moitié en latin : ce sont de précieux restes de la langue. Les plus grosses dépassent trente mille pièces. Il y avait bien une fosse pleine de vaisselle ratée. Mommo a existé, son nom est au fond de nombreux vases. À Pompéi, on a découvert une caisse de quatre-vingt-dix bols de La Graufesenque. Certains portaient sa marque. Salomé et Philo sont inventés.
+R:salome|Un potier lui a proposé un four à elle. Elle a dit non, à cause du septième jour.
+R:philo|Quinze ans. Il a découvert que le gaulois pouvait s'écrire, sur des assiettes.
 =79|C'est l'année où l'on ouvre une cachette, et l'année où une montagne s'ouvre aussi. Près de Naples, les puits sont à sec, et les chiens aboient. On dit que c'est la chaleur.
 @79a|R|rome|palatin|Au printemps|Pour pouvoir te supplier
 On ne sait pas qui a parlé.
@@ -130,7 +169,7 @@ R:vespasien|Il a pleuré, et il a dit non. Il est mort trois mois plus tard.
 R:juliasevera|Elle a suivi son amie jusqu'à Rome. Elle a tout vu depuis le fond de la salle.
 @79b|M|pompei|pompei|Un jour d'automne|Il y a toujours des gens au bord
 Priscilla a vingt et un ans, un mari, une petite boutique de lampes en bronze, et une vue magnifique sur une montagne.
-Le mari s'appelle Crispus. Il rit tout le temps. Il l'a rencontrée à Lugdunum, en livrant du vin, et il l'a convaincue en deux semaines. Ils vivent à [pompei:Pompéi] depuis un an. C'est une ville riche, un peu cabossée par un vieux tremblement de terre. Les murs sont couverts de graffitis. Des promesses électorales, des mots d'amour, le nom d'une fille, et le tarif de l'autre. Il y a une auberge à chaque coin de rue, et des phallus sculptés partout, pour la chance.
+Le mari s'appelle Crispus. Il rit tout le temps. Il l'a rencontrée à Lugdunum, en livrant du vin, et il l'a convaincue en deux semaines. Ils vivent à [pompei:Pompéi] depuis un an. C'est une ville riche, un peu cabossée par un vieux tremblement de terre. Le voisin d'en face vient de recevoir une caisse de bols rouges, qui arrive tout droit de Condatomagos. Il n'a pas encore eu le temps de l'ouvrir. Les murs sont couverts de graffitis. Des promesses électorales, des mots d'amour, le nom d'une fille, et le tarif de l'autre. Il y a une auberge à chaque coin de rue, et des phallus sculptés partout, pour la chance.
 Ce matin, elle a eu la nausée. Elle ne le lui a pas encore dit. Elle attend ce soir.
 
 Vers une heure de l'après-midi, il y a un bruit. Elle croit qu'une charrette a versé. Puis elle voit que tous les gens de la rue regardent en l'air.
@@ -159,7 +198,7 @@ V:Attesté : l'éruption du Vésuve en 79, la pluie de pierres ponces, le nuage 
 R:priscilla|Elle a survécu à Pompéi en allant vers l'eau. Elle attend un enfant.
 R:crispus|Le mari de Priscilla. Il est retourné chercher la caisse.
 R:plineancien|Savant et amiral, mort pendant l'éruption en venant au secours des gens.
-=80-91|Onze ans d'un coup, ça paraît long. Pour ceux qui les ont vécus, ça a été un bébé qui apprend à marcher, des vignes qui poussent et un empereur qui n'aime pas qu'on le regarde. Personne n'a brûlé la ferme. C'est ce qu'on appelle de bonnes années.
+=80-91|Onze ans d'un coup, ça paraît long. Pour ceux qui les ont vécus, ça a été un bébé qui apprend à marcher, des vignes qui poussent et un empereur qui n'aime pas qu'on le regarde. Au sud, Nemausus et Arelate se construisent des arènes de pierre pour vingt mille personnes. Personne n'a brûlé la ferme. C'est ce qu'on appelle de bonnes années.
 @80a|P|frene|frene|De l'an 80 à l'an 88|Le champ long change de couleur
 Priscilla est rentrée par la rivière, un matin d'avril, avec un ventre énorme. Elle avait marché depuis Massilia.
 Elle n'est pas allée à l'atelier. Elle est montée tout droit jusqu'au frêne. Sa mère était là, chez Nertus, pour les semailles. Vinda l'a vue de loin, et pour une fois, elle n'a posé aucune question.
@@ -193,7 +232,7 @@ R:dannillos|Mort un mois avant la première vendange.
 R:secundina|La fille de Cintus achète tout le vin du Frêne.
 @80b|D|rome|forum|De l'an 80 à l'an 90|Le dîner noir
 La cordonnière est morte. C'est son neveu qui tient le tabouret. Il est placé juste devant le plus grand chantier du monde.
-On a vidé le lac de {neron:Néron}, et à la place, on a construit [colisee:un amphithéâtre de cinquante mille places]. L'or du Temple de Jérusalem a servi à le payer. En l'an 80, {titus:Titus} l'inaugure. Il y a cent jours de fête. Cinq mille bêtes tuées en une seule journée, des femmes qui combattent, une bataille de bateaux. Un éléphant s'agenouille devant l'empereur, tout seul, et on croit qu'il l'a reconnu.
+On a vidé le lac de {neron:Néron}, et à la place, on a construit [colisee:un amphithéâtre de cinquante mille places]. L'or du Temple de Jérusalem a servi à le payer. En l'an 80, {titus:Titus}, qui est empereur depuis un an, l'inaugure. Il y a cent jours de fête. Cinq mille bêtes tuées en une seule journée, des femmes qui combattent, une bataille de bateaux. Un éléphant s'agenouille devant l'empereur, tout seul, et on croit qu'il l'a reconnu.
 Le dernier jour, Titus se met à pleurer devant tout le monde. On n'a pas su pourquoi. Il pense à une ville, peut-être. Il meurt l'année d'après, de fièvre. Il avait dit un soir, parce qu'il n'avait rendu service à personne depuis le matin : « Mes amis, j'ai perdu ma journée. »
 
 Son petit frère prend la suite. {domitien:Domitien} a trente ans, il est grand, il rougit facilement. On a passé sa vie à lui dire d'attendre son tour.
@@ -218,7 +257,7 @@ R:agricola|Il est allé jusqu'en Écosse. Il gagnait trop bien, on l'a rappelé.
 =92|À Rome, le blé manque et le vin déborde. L'empereur a une idée : que les provinces arrachent la moitié de leurs vignes, et qu'on n'en plante plus en Italie. C'est écrit, c'est signé. Il ne reste plus qu'à aller le dire aux gens.
 @92a|P|frene|frene|En mars|Combien de pieds ?
 C'est le chien qui a prévenu. Au bas du chemin, il y a cinq hommes et un mulet. Trois soldats, un scribe, et un homme fatigué qui porte une table pliante sous le bras.
-Nertus a cinquante-neuf ans. Il pose son outil.
+Nertus a cinquante-huit ans. Il pose son outil.
 Il ne sait pas pourquoi ça lui serre l'estomac à ce point. Il n'a jamais vu cet homme. Mais il a l'impression de connaître la table.
 
 L'homme fatigué l'ouvre au milieu de la cour. Il s'assoit. Il a mal au dos.
@@ -230,7 +269,7 @@ Il réfléchit. Il est honnête, il parle peu.
 Il y a un petit silence. Une poule traverse.
 — Quatre mille ? demande l'homme.
 — Quatre.
-Le scribe a levé son stylet. L'homme fatigué se tourne doucement vers le champ long. Il se tourne vers la famille, alignée devant la maison. Tout au bout, il y a une jeune femme de vingt-six ans. Elle est devenue écarlate. Elle fixe ses pieds, elle a gonflé les joues comme si elle allait exploser.
+Le scribe a levé son stylet. L'homme fatigué se tourne doucement vers le champ long. Il se tourne vers la famille, alignée devant la maison. Tout au bout, il y a une jeune femme de vingt-cinq ans. Elle est devenue écarlate. Elle fixe ses pieds, elle a gonflé les joues comme si elle allait exploser.
 C'est Divica. Elle ne sait pas mentir. On le savait, on aurait dû l'envoyer chez le meunier.
 — Et vous, mademoiselle ? dit l'homme. Vous diriez combien ?
 Divica se met à tousser. Elle tousse, elle tousse, elle en pleure, elle s'accroche au bras de sa tante. Vinda lui tape dans le dos avec beaucoup d'énergie.
@@ -325,6 +364,31 @@ V:Attesté : les prêtres de l'autel des Trois Gaules étaient élus chaque ann�
 R:cintullus|Petit-fils de Cintus, riche marchand, prêtre de l'autel. Il a lu la tablette, et il a libéré onze personnes sur trente.
 R:juliasevera|Elle a donné la vieille tablette à Cintullus, et elle a attendu.
 R:secundina|Morte avant d'avoir vu son fils en blanc.
+@97b|W|charax|mer|En l'an 97|L'homme qui s'est arrêté au bord
+Il a marché plus loin vers l'ouest qu'aucun Chinois avant lui. Il s'appelle {ganying:Gan Ying}, il a un manteau usé, un carnet de lattes et une mission.
+Son général l'a envoyé trouver le Da Qin. C'est le nom d'un grand pays, tout au bout du monde. On en parle dans les caravanes. On dit que ses rois ne sont pas les fils des rois, qu'on y choisit un homme de valeur, et qu'on le remplace si les catastrophes arrivent. On dit que les murs y sont en cristal. On dit surtout que ces gens-là achètent de la soie à n'importe quel prix.
+Le Da Qin, c'est Rome.
+
+Il a traversé les déserts, les montagnes où l'on a mal à la tête, le royaume des Parthes. Il est arrivé au bord d'une mer très chaude et très plate. Il n'y a plus qu'à la traverser.
+Il va voir les marins. Ce sont des sujets des Parthes. Il leur demande combien de temps ça prend.
+Ils se regardent.
+Il faut savoir une chose. [soie:La soie part de Chine], elle passe par chez eux, et elle arrive à Rome. Entre les deux, le prix est multiplié par on ne sait combien. Les Chinois ignorent à combien on la revend. Les Romains ne savent même pas d'où elle vient. Ils croient qu'elle pousse sur les arbres.
+Si ces deux-là se rencontrent un jour, c'est fini.
+— La mer est immense, dit le plus vieux des marins. Avec un bon vent, trois mois. Avec un mauvais, deux ans. Tous ceux qui partent emportent des provisions pour trois ans.
+— Trois ans, répète Gan Ying.
+— Et puis il y a autre chose, dit un autre. C'est cette mer. Elle donne le mal du pays. On se met à penser à chez soi, et on ne peut plus s'arrêter. Il y en a qui en meurent.
+
+Gan Ying regarde l'eau. Il n'a pas vu sa maison depuis des années. Il pense à une porte rouge, à quelqu'un qui balaie.
+Il ne saura jamais si c'était un mensonge. C'en était un, pour les trois ans. Pour le reste, il n'avait même pas besoin de monter sur le bateau.
+Il note tout ce qu'on lui raconte sur le pays d'en face. Que les gens y sont grands et honnêtes. Qu'il y a des relais sur les routes. Qu'on y aime les acrobates.
+Puis il fait demi-tour.
+
+À la même heure, sur le Forum, une femme essaie un voile de soie. Il est transparent. Il coûte le prix d'une maison.
+— Ça vient d'où ? demande-t-elle.
+— De très loin, dit le marchand.
+Il n'en sait pas plus.
+V:Attesté : en 97, le général Ban Chao envoya Gan Ying vers Rome. Il s'arrêta au bord d'une mer, sans doute le golfe Persique, découragé par les marins. Leur réponse sur le mal du pays est dans le Livre des Han postérieurs, comme la description de Rome. Les historiens pensent que les Parthes protégeaient leur commerce. Pline l'Ancien croyait que la soie était un duvet qu'on peignait sur les feuilles des arbres. La femme et le marchand sont inventés.
+R:ganying|Envoyé par la Chine pour trouver Rome, il s'est arrêté au bord de la mer.
 =100|Cent ans qu'un percepteur a ouvert sa table dans la boue. Personne ne le sait. Au Frêne, on ne compte pas les années à partir de cette naissance-là, en Judée. On les compte depuis la dernière grêle.
 @100a|P|frene|frene|Le jour des morts, fin octobre|Avec des lettres
 Il y a du monde, ce soir. On a mis des tables jusqu'à la barrière.

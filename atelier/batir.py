@@ -80,6 +80,43 @@ for a in AN:
     for s in a['s']: # dans un passage, chaque moment dit lui-même son année
         assert int(re.match(r'\d+',s['id'])[0])==a['a'] or a['b']>a['a'],s['id']
         assert a['b']==a['a'] or re.search(r'\b\d\d\b',s['q']),('année absente',s['id'],s['q'])
+# la date de chaque moment (t0, t1), pour que la carte montre les gens là où le récit vient de les laisser
+MOIS={m:i for i,m in enumerate('janvier février mars avril mai juin juillet août septembre octobre novembre décembre'.split())}
+SAIS={'printemps':.33,'foins':.45,"l'été|en été|moisson":.55,'automne|vendange':.8,'hiver':.1}
+def dates(a,q,av):
+    q=q.lower();y=[int(x) for x in re.findall(r"\b(\d\d)\b(?! (?:au|%s))"%'|'.join(MOIS),q)] if a['b']>a['a'] else []
+    y=[x for x in y if a['a']<=x<=a['b']] or [a['a']]
+    m=[(v+.5)/12 for k,v in MOIS.items() if re.search(r'\b%s\b'%k,q)]+[.975 if k=='hiver' and 'cœur' in q else v for k,v in SAIS.items() if re.search(k,q)]
+    if m: return y[0]+min(m),y[-1]+max(m)
+    if a['b']==a['a']: return (a['a']+.03,a['a']+.97) if re.search("fil de l'ann|même année",q) else (min(av+.04,a['a']+.96),min(av+.045,a['a']+.965)) # « Trois jours après »
+    return (y[0]+.03,y[-1]+.97) if y[0]!=y[-1] else (y[0]+.45,y[0]+.55)
+VIS={};PG={g['id']:g for g in G}|figs;ABS={l[0]:[x.split(',') for x in l[1:]] for l in L('absents.txt') if l[0][0]!='#'};notes=[]
+def ou(p,t):
+    r=p[0][1]
+    for x,l in p:
+        if x<=t: r=l
+    return r
+for a in AN:
+    av=a['a']+.03
+    for s in a['s']:
+        t0,t1=dates(a,s['q'],av);av=max(av,t1) if a['a']==a['b'] else av;s['j']=round(t1,3)
+        hors,la=ABS.get(s['id'],([],[]))
+        for i in dict.fromkeys([r[0] for r in s['r']]+la):
+            if not i or i in hors: continue
+            g=PG[i];p=g['p']
+            if g['b']>t1: notes.append(s['id']+' : '+i+' pas encore né');continue
+            if g['d'] is not None and g['d']<t0-.06: notes.append(s['id']+' : '+i+' déjà mort');continue
+            if s['l'] in {ou(p,t0+(t1-t0)*k/200) for k in range(201)} and ou(p,t1)!=s['l']: continue
+            d0=max([t0]+[x[4]+.01 for x in VIS.get(i,[])[-1:] if x[4]<t1]) # un moment ne recouvre pas celui qu'on vient de lire
+            VIS.setdefault(i,[]).append((d0,max(t1,t0+.06)+.03,s['l'],s['id'],t1))
+for i,v in VIS.items(): # un aller, puis un retour là où le trajet général le place
+    p=PG[i]['p'];T=sorted({x for x,_ in p}|{round(x,3) for a,b,*_ in v for x in(a,b)});n=[]
+    for x in T:
+        l=next((l for a,b,l,*_ in reversed(v) if round(a,3)<=x<round(b,3)),ou(p,x))
+        if not n or n[-1][1]!=l: n.append([x,l])
+    PG[i]['p']=n
+print('étapes ajoutées aux trajets :',sum(map(len,VIS.values())));print('à vérifier :',notes)
+dump('figures.json',F)
 mots=0
 # vraies personnes : chaque fois qu'on les nomme, le nom devient {id:nom} et prend la couleur or, argent ou bronze
 CI=[];formes={'Auguste':'auguste','Livie':'livie','Tibère':'tibere','Varus':'varus','Yeshoua':'jesus','Jésus':'jesus','Maryam':'marie','Germanicus':'germanicus','Wang Mang':'wangmang','Arminius':'arminius','Archélaos':'archelaus','Ovide':'ovide','Licinus':'licinus'};ici={'3e':{'Antipas':'antipas'},'10b':{'Agrippine':'agrippine1'},'9a':{'Agrippine':'agrippine1'}}
@@ -90,10 +127,11 @@ for i,n,lv,da,ro,t,fs in L('cites-01.txt')[1:]:
         else: formes[f]=i
 cids={c['id'] for c in CI};ANM={s['id']:a for a in AN for s in a['s']}
 # après l'an 10 : les noms des figures nouvelles (avant, les mêmes mots désignaient d'autres gens)
-APRES={'Ponce Pilate':'pilate','Pilate':'pilate','Marie Madeleine':'madeleine','Séjan':'sejan','Julius Sacrovir':'sacrovir','Sacrovir':'sacrovir','Julius Florus':'florus','Caligula':'caligula','Claude':'claude','Messaline':'messaline','Sénèque':'seneque','Burrus':'burrus','Néron':'neron','Boudicca':'boudicca','Zénodore':'zenodore','Vindex':'vindex','Verginius Rufus':'verginius','Galba':'galba','Othon':'othon','Vitellius':'vitellius','Fabius Valens':'valens','Valens':'valens','Mariccus':'mariccus','Julius Classicus':'classicus','Classicus':'classicus','Julius Sabinus':'sabinus','Sabinus':'sabinus','Éponine':'eponine','Vespasien':'vespasien','Titus':'titus','Domitien':'domitien','Agricola':'agricola','Nerva':'nerva','Trajan':'trajan','Plutarque':'plutarque','Martial':'martial','Juvénal':'juvenal','Pline le Jeune':'plinejeune','Épictète':'epictete'}
+APRES={'Ponce Pilate':'pilate','Pilate':'pilate','Marie Madeleine':'madeleine','Séjan':'sejan','Julius Sacrovir':'sacrovir','Sacrovir':'sacrovir','Julius Florus':'florus','Caligula':'caligula','Claude':'claude','Messaline':'messaline','Sénèque':'seneque','Burrus':'burrus','Néron':'neron','Boudicca':'boudicca','Zénodore':'zenodore','Vindex':'vindex','Verginius Rufus':'verginius','Galba':'galba','Othon':'othon','Vitellius':'vitellius','Fabius Valens':'valens','Valens':'valens','Mariccus':'mariccus','Julius Classicus':'classicus','Classicus':'classicus','Julius Sabinus':'sabinus','Sabinus':'sabinus','Éponine':'eponine','Vespasien':'vespasien','Titus':'titus','Domitien':'domitien','Agricola':'agricola','Nerva':'nerva','Trajan':'trajan','Plutarque':'plutarque','Martial':'martial','Juvénal':'juvenal','Pline le Jeune':'plinejeune','Épictète':'epictete','Valerius Asiaticus':'asiaticus','Asiaticus':'asiaticus','Civilis':'civilis','Gan Ying':'ganying','Hérode Antipas':'antipas','Caius Julius Rufus':'rufus'}
 for m in ('14c','15b','22a','31a'): ici.setdefault(m,{})['Agrippine']='agrippine1'
 for m in ('49b','59a'): ici.setdefault(m,{})['Agrippine']='agrippine2'
 ici.setdefault('14a',{})['Caius']='caligula';ici.setdefault('14b',{}).update({'Julia':'julie'});ici.setdefault('21c',{})['Florus']='florus'
+ici.setdefault('56a',{})['Paul']='paul'
 ici.setdefault('64a',{}).update({'Pierre':'pierre','Paul':'paul'})
 PAS={'6d':{'César'},'79a':{'César'},'96a':{'César'},'92a':{'César','Auguste'}} # là, « César » veut dire l'empereur
 def nomme(t,m=''):
@@ -201,7 +239,7 @@ for l in open('quiz-ans.txt'):
 assert set(num)==set(a['a'] for a in AN) and all(v>=(10 if a<=10 else 6) for a,v in num.items()),num
 dump('recit-01.json',dict(gens=G,ans=AN,quiz=quiz,quizans=QA,persos=PE,cites=CI))
 # chaque fiche doit parler de l'endroit où on l'ouvre (ou.txt)
-REG={d:r for r,l in dict(gaule='frene maison lyon atelier bains villa autel quais vienna massilia tuilerie champ autun langres cachette',rome='rome palais palatin forum',judee='nazareth jerusalem',pompei='pompei',nola='nola',ailleurs='golfe londres',chine='changan',rhin='camp foret').items() for d in l.split()}
+REG={d:r for r,l in dict(gaule='frene maison lyon atelier bains villa autel quais vienna massilia tuilerie champ autun langres cachette potiers',rome='rome palais palatin forum jardins',judee='nazareth jerusalem',pompei='pompei',nola='nola',ailleurs='golfe londres ephese mer',chine='changan',rhin='camp foret').items() for d in l.split()}
 OU={l[0]:(l[1],(l[2] if len(l)>2 else '').split()) for l in L('ou.txt') if l[0][0]!='#'}
 assert set(OU)<=fids,set(OU)-fids
 NOM=dict(gaule=r'Gaule|gaulois|Lugdunum|Lyon',rome=r'\bRome\b',judee='Nazareth|Jérusalem')

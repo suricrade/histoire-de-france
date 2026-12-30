@@ -103,3 +103,8 @@ Le niveau à tenir est celui de l'an 1. L'auteur du projet veut un travail intel
 - `gens-01.txt` : `père@moment` cache le lien jusqu'à ce moment. `5.7-10.4` : disparu, puis revenu.
 - Une mort s'affiche quand on a lu le dernier moment de l'entrée où un `R:` parle de la personne. Toute mort d'un personnage inventé doit donc avoir son `R:`.
 - Les personnages passent les uns aux autres des phrases et des objets (la rivière, la moitié de pièce, la tablette, le sifflement). Relire l'an 100 avant d'écrire l'an 101.
+## La carte (depuis le 30 décembre)
+- `batir.py` calcule la date de chaque moment d'après `quand`, et ajoute au trajet des personnes présentes (lignes `R:`) une étape au lieu du moment, puis le retour. Une personne citée dans un `R:` mais absente de la scène va dans `absents.txt`.
+- En mode Histoire, chacun reste là où le dernier moment lu l'a laissé : la carte ne prend jamais d'avance sur le récit.
+- `empires.py` (besoin de shapely) fabrique `carte/rome.json` : frontières de Rome en 1, 6, 9, 40, 43, 46, 49 et 78. À compléter pour les siècles suivants.
+- Une ville peut changer de nom ou disparaître : `AUTREFOIS` et `FIN` dans `carte.js`.

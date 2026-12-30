@@ -34,6 +34,7 @@ Derrière eux, il y a des paysans avec des épieux et des couteaux de chasse. Il
 Dans un champ d'orge, Bellicus en rattrape un. L'homme se retourne. Il est jeune, grand, avec une moustache couleur de paille. Il tient une fourche. Il a si peur qu'il la tient à l'envers.
 Bellicus baisse sa lance. Il connaît ce nez. C'est le sien.
 L'autre ne le reconnaît pas. Il voit un casque, un uniforme.
+C'est son petit frère. La dernière fois qu'il l'a vu, il avait neuf ans, et il s'était caché en haut du frêne pour ne pas lui dire au revoir.
 — Descends de cet arbre, dit Bellicus en gaulois.
 Le garçon ouvre la bouche.
 — Je t'avais laissé le commandement des moutons, dit Bellicus. Et du chien. Qu'est-ce que tu fais là ?
@@ -41,7 +42,7 @@ Matugenos lâche la fourche. Il a vingt-deux ans, et il se met à pleurer comme 
 — Ils disaient qu'on ne paierait plus, dit-il. Tu étais où ? Pourquoi tu es avec eux ?
 Il n'y a pas le temps. Des cavaliers arrivent.
 
-Bellicus le jette par terre et se couche sur lui. Il sait comment on fait. On l'a fait pour lui.
+Bellicus le jette par terre et se couche sur lui. Il sait comment on fait. Il y a douze ans, dans la forêt, Dannos l'a fait pour lui.
 — Ne respire pas.
 Les chevaux passent. L'un d'eux revient. Le décurion regarde la moustache qui dépasse, la fourche, l'uniforme. Il connaît Bellicus depuis six ans.
 — Celui-là est mort ? demande-t-il.
@@ -83,21 +84,47 @@ R:taurina|Veuve à dix-neuf ans. Elle a sauvé son frère avec un demi-mensonge.
 R:severus|Il a fait un beau discours pour les révoltés, et il l'a payé par la peur.
 R:sacrovir|Il s'est donné la mort, et ses amis ont brûlé la maison.
 =22-29|On ne parle plus de révolte. On ne parle plus beaucoup, en général. À Rome, des hommes gagnent leur vie en dénonçant les autres. En Gaule, on enterre deux pères, un riche et un pauvre.
+@23a|W|changan|changan|En octobre 23|La grande cuillère
+Wen a quarante ans, et il court dans un couloir du palais avec un coffre dans les bras.
+Tu te souviens de {wangmang:Wang Mang}, l'homme qui avait pris le trône en pleurant. Il voulait partager les terres et ne plus vendre d'êtres humains. Trois ans après, il avait dû reprendre ses lois, parce que personne ne les appliquait. Il a changé la monnaie quatre fois. À chaque fois, les gens ont perdu leurs économies. Il a changé le nom des villes, si souvent que les lettres n'arrivaient plus.
+Et puis le fleuve Jaune a changé de lit. Un fleuve large comme une plaine, qui se déplace de centaines de kilomètres et qui avale tout sur son passage. Des millions de gens ont marché vers le sud, en mangeant de l'herbe. Les plus en colère se sont peint les sourcils en rouge, pour se reconnaître dans les batailles.
+Aujourd'hui, ils ne sont plus loin. Une armée rebelle est entrée dans la ville hier. Les gens du quartier ont mis le feu à la porte du palais.
+
+Dans la grande salle, il y a un homme de soixante-sept ans, assis sur une natte. Il est habillé de violet. Il n'a rien mangé depuis des jours, sauf quelques coquillages et du vin. Il ne dort plus dans un lit.
+Devant lui, un savant tient un plateau de bois. C'est un instrument pour lire le ciel. On y voit la Grande Ourse, qui a la forme d'une cuillère, et on la fait tourner selon l'heure. Wang Mang déplace sa natte pour être toujours assis du bon côté de la cuillère.
+— C'est le Ciel qui m'a donné ma vertu, dit-il. Que peuvent me faire leurs soldats ?
+On entend tomber une poutre. Il se décale un peu vers la gauche.
+Wen le regarde depuis la porte. Il avait dix-neuf ans quand on lui a parlé de cet homme pour la première fois. On disait qu'il mangeait comme un pauvre et qu'il donnait tout. Il cherche dans ce vieux visage quelque chose qui serait un mensonge. Il ne le trouve pas. C'est ça qui lui fait peur.
+
+Le lendemain matin, on porte l'empereur jusqu'à une tour, au milieu d'un lac. Mille hommes meurent autour. En fin d'après-midi, un marchand nommé Du Wu monte l'escalier et le tue, sans savoir qui c'est. Il a pris la belle ceinture. C'est un officier, plus tard, qui voit la ceinture et qui demande : il est où, celui à qui tu l'as prise ?
+Ensuite, des dizaines de soldats s'entretuent pour avoir un morceau du corps, parce qu'il y a une récompense.
+Wen est sorti par la cuisine. Dans son coffre, il n'y a ni or, ni soie. Il y a une liasse de lattes, attachées avec une ficelle nouée par un aveugle. Maître Shen est mort il y a neuf ans. Il avait dit : garde une copie.
+Au bord de la route, une femme tient une petite fille par la main, et un homme compte des pièces. Wen s'arrête. Il ouvre son coffre, il déplie la loi, celle qui dit que l'être humain est ce qu'il y a de plus précieux au monde. Il la lit tout haut, d'une voix qui tremble.
+— Et c'est la loi de qui ? demande l'homme.
+Wen regarde la fumée au-dessus du palais.
+— De personne, dit-il. Plus maintenant.
+Alors il pose le coffre, il prend sa bourse, et il demande combien.
+V:Attesté : les réformes abandonnées, les monnaies changées, l'immense inondation du fleuve Jaune, la révolte des Sourcils rouges. La fin de Wang Mang est racontée dans le Livre des Han : la natte qu'on déplace selon la Grande Ourse, la phrase sur le Ciel, le marchand Du Wu et les soldats qui se battent pour le corps. Le livre a été écrit sous la dynastie qui l'avait remplacé. Les Han ont repris le pouvoir pour deux siècles. Wen, maître Shen et la petite fille sont inventés.
+R:wangmang|Il a été tué dans son palais par un marchand, pendant que la capitale brûlait.
 @22a|D|rome|rome|De l'an 23 à l'an 29|Les murs écoutent
 Maintenant, à Rome, on fait attention à ce qu'on dit aux bains.
 [majeste:Une loi punit ceux qui insultent l'empereur], et celui qui dénonce touche une part des biens du condamné. C'est devenu un métier. Trois sénateurs se sont cachés dans un grenier, l'oreille contre les fentes du plafond, pendant qu'un quatrième faisait boire un ami pour le faire parler. L'ami est mort au jour de l'an.
 Le chien de cet ami est resté dans l'histoire. Il a suivi le corps de son maître, il l'a suivi jusque dans le Tibre, et il a nagé dessous pour le tenir hors de l'eau.
 
-Un historien, Cremutius Cordus, a écrit que les assassins de Jules César étaient des hommes honnêtes. On l'accuse. Il rentre chez lui, et il se laisse mourir de faim. On brûle ses livres.
+Un historien, Cremutius Cordus, a écrit que les assassins de Jules César étaient des hommes honnêtes. On l'accuse. C'est la première fois qu'on juge quelqu'un pour un livre d'histoire. Il se défend debout, devant le Sénat, et Tibère le regarde de travers.
+— On ne me reproche que des mots, dit-il. Je n'ai rien fait. Ces hommes sont morts depuis soixante-dix ans. Est-ce que je les réveille ? Si vous me condamnez, on se souviendra d'eux, et de moi aussi.
+Il rentre chez lui, et il se laisse mourir de faim. On brûle ses livres.
 — Ils n'ont pas brûlé ceux de sa fille, chuchote la femme du cordonnier. Elle en a caché un.
 — Tais-toi, dit son mari.
 Il regarde le mur.
 
 Celui qui organise tout ça s'appelle {sejan:Séjan}. Il commande la garde. Il a réuni ses neuf mille soldats dans un seul camp, aux portes de la ville. {tibere:Tibère} l'appelle « l'associé de mes travaux ». Il lui fait confiance, à lui qui se méfie de tout le monde.
+Il n'est pas noble, Séjan. Il ne peut pas devenir empereur, et tout le monde le sait. Seulement, le fils de Tibère, Drusus, l'a giflé un jour en pleine dispute. En l'an 23, Drusus tombe malade et il meurt. Tibère va au Sénat le jour même, sans une larme, et il console les autres. On apprendra beaucoup plus tard que la femme de Drusus était la maîtresse de Séjan, et que ce n'était peut-être pas une maladie.
+Deux ans après, Séjan demande la main de la veuve. L'empereur répond par une lettre très gentille, très longue, et on n'arrive pas à savoir si c'est oui ou non.
 En l'an 26, Tibère s'en va. Il a soixante-sept ans, il ne supporte plus les gens, ni leur façon de se courber. Il s'installe à Capri, une île entourée de falaises, où une seule plage permet de débarquer. Il gouverne le monde par lettres. Et les lettres passent par Séjan.
 En l'an 29, {livie:Livie} meurt, à quatre-vingt-six ans. Son fils ne vient pas à l'enterrement. On l'a attendu plusieurs jours, et il a fallu brûler le corps sans lui.
 Les histoires sur ce qu'il fait là-bas, sur son île, se mettent à courir. Elles sont horribles. Personne n'a rien vu. Tout le monde les répète, en regardant d'abord derrière soi.
-V:Attesté : la garde regroupée en l'an 23, le procès de Cremutius Cordus en 25, dont la fille Marcia sauva les livres, les espions du plafond et le chien de cet ami, qui s'appelait Titius Sabinus, en 28. Attesté aussi : le départ pour Capri et la mort de Livie en 29. Les récits de débauche à Capri viennent de Suétone et de Tacite, qui détestaient Tibère : les historiens s'en méfient.
+V:Attesté : la garde regroupée en l'an 23, le procès de Cremutius Cordus en 25, dont la fille Marcia sauva les livres, les espions du plafond et le chien de cet ami, qui s'appelait Titius Sabinus, en 28. Attesté aussi : le départ pour Capri et la mort de Livie en 29. L'empoisonnement de Drusus fut avoué sous la torture, huit ans après : les historiens ne savent pas s'il faut y croire. Les récits de débauche à Capri viennent de Suétone et de Tacite, qui détestaient Tibère : les historiens s'en méfient.
 R:tibere|Il s'est retiré sur l'île de Capri. Il gouverne par lettres.
 R:sejan|Chef de la garde. Il décide de ce que l'empereur lit, et de ce qu'il ne lit pas.
 R:livie|Morte à quatre-vingt-six ans. Son fils n'est pas venu.
@@ -179,7 +206,7 @@ Le dimanche, à l'aube, des femmes retournent là-bas avec des parfums. On racon
 Ses amis étaient cachés, la porte fermée à clé. Quelques semaines plus tard, ils sont sur les places. Ils disent qu'il est vivant, et ils n'ont plus peur de mourir. Il s'est passé quelque chose. On ne saura jamais prouver quoi.
 Maryam est rentrée chez Jean, un de ses amis, qui s'occupe d'elle. Elle ne discute pas avec ceux qui posent des questions.
 Un soir, sur le pas de la porte, elle entend siffler dans la rue. Avec deux doigts. C'est un gamin qui appelle son chien. Elle reste là jusqu'à la nuit.
-V:Attesté : Jésus a été crucifié sous Ponce Pilate. Tacite et Josèphe le disent, et presque tous les historiens l'acceptent. La date la plus souvent proposée est le vendredi 7 avril 30, ou le 3 avril 33. Les récits de la Passion et du tombeau vide viennent des Évangiles, écrits entre quarante et soixante-dix ans après. La résurrection, c'est une question de foi : l'histoire peut seulement constater que ses disciples y ont cru très vite. Le voisin et le sifflement sont inventés.
+V:Attesté : Jésus a été crucifié sous Ponce Pilate. Tacite et Josèphe le disent, et presque tous les historiens l'acceptent. On a longtemps dit que les crucifiés mouraient étouffés. Des médecins en doutent aujourd'hui : la perte de sang et l'épuisement comptaient sans doute autant. La date la plus souvent proposée est le vendredi 7 avril 30, ou le 3 avril 33. Les récits de la Passion et du tombeau vide viennent des Évangiles, écrits entre quarante et soixante-dix ans après. La résurrection, c'est une question de foi : l'histoire peut seulement constater que ses disciples y ont cru très vite. Le voisin et le sifflement sont inventés.
 R:jesus|Crucifié à Jérusalem, sur ordre du gouverneur Ponce Pilate. Ses amis disent qu'il est vivant.
 R:marie|Elle est restée au pied de la croix.
 R:pilate|Gouverneur de Judée. Il a fait exécuter Jésus.
@@ -222,7 +249,7 @@ R:prisca|Elle a donné à Philon le livre qu'elle avait refusé de brûler.
 Le 18 octobre 31, {sejan:Séjan} entre au Sénat en souriant. On lui a dit que la lettre de l'empereur contenait une bonne nouvelle. Il est presque aussi puissant que {tibere:Tibère}. Ses statues sont partout, et on leur offre des sacrifices.
 La lettre est très longue. Elle commence par parler d'autre chose. Puis il y a un petit reproche. Puis on revient à autre chose. Autour de Séjan, les sénateurs l'écoutent, la bouche ouverte. Au deuxième reproche, un voisin se lève et va s'asseoir plus loin. Au troisième, il n'y a plus personne sur son banc.
 La dernière ligne demande qu'on l'arrête.
-Depuis Capri, Tibère avait tout préparé. Un bateau l'attendait, au cas où ça tournerait mal.
+Depuis Capri, Tibère avait tout préparé. C'est une vieille dame qui lui a ouvert les yeux : Antonia, la veuve de son frère. Elle lui a écrit tout ce que Séjan faisait en son nom, et elle a confié la lettre à une esclave en qui elle avait confiance. Alors Tibère a nommé en secret un nouveau chef de la garde, Macron. La veille, en pleine nuit, Macron est entré dans la ville. Le matin, pendant qu'on lisait, il a renvoyé les gardes de Séjan à la caserne, en leur promettant de l'argent. Et sur l'île, un bateau attendait l'empereur, au cas où ça tournerait mal.
 
 Il est étranglé le soir même. On traîne son corps dans les rues pendant trois jours. Ses statues sont fondues, et le lendemain on se sert du bronze pour faire des casseroles et des pots de chambre.
 On tue aussi ses enfants. La petite demandait ce qu'elle avait fait. Elle disait qu'elle ne recommencerait pas.
@@ -234,7 +261,9 @@ Tibère vit encore six ans. Il ne revient jamais à Rome. Il s'en approche, il f
 Il garde auprès de lui un jeune homme pâle, très poli. C'est Caius, le fils de {germanicus:Germanicus}, celui des petites chaussures. Sa mère et deux de ses frères sont morts en prison ou en exil, par la faute du vieux. {caligula:Caligula} n'en parle pas. Il ne se plaint de rien. On l'observe, on l'interroge, et il sourit.
 — Jamais il n'y a eu un meilleur esclave, dira quelqu'un plus tard, ni un plus mauvais maître.
 En mars 37, Tibère meurt, à soixante-dix-sept ans. À Rome, les gens courent dans la rue en criant : « Au Tibre ! » Et quand le jeune homme arrive, on l'appelle « mon petit », « mon poussin », « notre étoile ». Les vieux soldats pleurent. En trois mois, on sacrifie cent soixante mille bêtes pour remercier les dieux.
-V:Attesté : la chute de Séjan le 18 octobre 31, la lettre, le vide autour de lui, le bronze refondu (Dion Cassius, Juvénal). La mort de ses enfants et les paroles de sa fille sont dans Tacite, qui raconte pire encore. L'accueil de Caligula, les surnoms et les cent soixante mille victimes viennent de Suétone.
+Et c'est vrai qu'il commence bien. Il brûle les dossiers des dénonciateurs. Il fait revenir les exilés. Il va chercher lui-même, en bateau, un jour de tempête, les cendres de sa mère et de son frère. Il offre des jeux et des repas. À l'automne, il tombe malade, si gravement que des gens dorment devant le palais. Un homme jure de donner sa vie si l'empereur guérit.
+Il guérit. Il fait venir l'homme, et il lui demande de tenir sa promesse.
+V:Attesté : la chute de Séjan le 18 octobre 31, la lettre, le vide autour de lui, le bronze refondu (Dion Cassius, Juvénal). La mort de ses enfants et les paroles de sa fille sont dans Tacite, qui raconte pire encore. L'accueil de Caligula, les surnoms, les cent soixante mille victimes et l'homme pris au mot viennent de Suétone. La maladie de l'an 37 est certaine. On a longtemps dit qu'elle l'avait rendu fou. Rien ne permet de le savoir.
 R:sejan|Renversé par une lettre, et tué le jour même.
 R:tibere|Mort à soixante-dix-sept ans. À Rome, on a crié de joie.
 R:caligula|Il a vingt-quatre ans, il est l'empereur le plus aimé qu'on ait jamais eu.
@@ -330,7 +359,36 @@ V:Attesté : le concours d'éloquence de Lyon, les perdants obligés d'effacer l
 R:severus|Devant l'empereur, il a dit une phrase vraie. On l'a jeté dans la Saône gelée.
 R:nertomara|Elle a repêché le fils de l'homme chez qui son mari a été enchaîné.
 R:lucius2|Trente-sept ans, bronzier. Il a vu Severus choisir la rivière.
-@39c|P|lugdunum|lyon|Au printemps de l'an 40|Le cordonnier qui a ri
+@39d|M|lugdunum|atelier|Au cœur de l'hiver 39|Un voisin qui a eu un royaume
+Le nouveau locataire du deuxième étage a apporté une couronne à réparer.
+Il a presque soixante ans, une barbe teinte, un manteau de laine trop léger pour ici. Il parle grec avec un accent d'Orient. Sa femme est restée sur le seuil. Elle est droite comme une lance.
+— Elle n'est pas à réparer, dit-il. Elle est à fondre.
+Cassia retourne l'objet. C'est du bronze doré. Du travail correct, mais pas de l'or. Elle trouve que ça résume assez bien la situation.
+C'est {antipas:Hérode Antipas}. Pendant quarante-deux ans, il a gouverné la Galilée. Et puis sa femme {herodiade:Hérodiade} a voulu qu'il demande le titre de roi, puisque son frère à elle venait de l'avoir. Il est allé le demander à Caligula. L'empereur avait reçu une lettre qui l'accusait de cacher des armes. Il ne lui a pas donné le titre. Il lui a pris tout le reste, et il l'a envoyé ici.
+
+— Et vous ? demande Cassia à la femme. On vous a condamnée aussi ?
+— Non, dit Hérodiade. L'empereur m'a offert de garder ma fortune et de rentrer chez moi. Je suis la sœur de son ami.
+— Et vous êtes là.
+— J'ai poussé mon mari à monter dans ce bateau. Je n'allais pas le regarder partir depuis le quai.
+Cassia a trente-quatre ans, et elle vient de refuser son deuxième mari. Elle n'a jamais bien compris à quoi ça servait. Là, pour la première fois, elle a une idée.
+Elle pose la couronne sur la balance. Dehors, il tombe de la neige fondue. L'ancien prince se chauffe les mains devant le four, à côté de l'apprenti. Il parle, il a envie de parler. C'est tout ce qui lui reste.
+
+— J'ai fait couper la tête d'un homme, dit-il soudain. Un prophète, qui vivait dans le désert et qui mangeait des sauterelles. Il disait que mon mariage était un péché. Je l'aimais bien. J'allais l'écouter, la nuit, dans sa prison. C'était un repas de fête, j'avais bu, j'ai fait une promesse devant tout le monde.
+Hérodiade ne tourne pas la tête.
+— Et après, il en est venu un autre, continue-t-il. On me l'a amené à Jérusalem. On racontait qu'il faisait des miracles. J'étais content. Je lui ai demandé d'en faire un petit, pour moi. Je lui ai posé vingt questions.
+— Et il a dit quoi ? demande Lucius le Jeune.
+— Rien. Il m'a regardé. Je lui ai mis un beau manteau, pour rire, et je l'ai renvoyé au Romain. On l'a cloué l'après-midi même.
+Le feu craque. Il cherche.
+— Je ne me rappelle plus son nom. Des gens me le demandent, quelquefois. Il paraît qu'ils sont de plus en plus nombreux.
+
+Il y a dans la couronne pour onze sesterces de métal. Cassia en donne quinze. Elle dit qu'elle s'est trompée dans l'addition.
+Le couple repart dans la neige. Il glisse, elle le rattrape par le coude, sans le regarder, comme on fait quand on a l'habitude.
+Avec le bronze, l'atelier fait quatre robinets. Il y en a un qui goutte.
+V:Attesté : en 39, Caligula exila Hérode Antipas en Gaule, et Hérodiade refusa de garder ses biens pour le suivre. Flavius Josèphe le raconte. Il nomme la ville : Lugdunum. C'est sans doute Lyon, mais il existait une autre Lugdunum dans les Pyrénées, et il parle ailleurs de l'Espagne. La mort de Jean-Baptiste est racontée par Josèphe et par les Évangiles, le banquet par les Évangiles seuls. Le face-à-face avec Jésus se trouve dans celui de Luc. La visite à l'atelier est inventée.
+R:antipas|Il a gouverné la Galilée pendant quarante-deux ans. Caligula l'a exilé à Lugdunum.
+R:cassia|Elle a racheté une fausse couronne d'or à un prince en exil, un peu au-dessus du prix.
+R:lucius2|Il a demandé à l'ancien prince ce que l'homme avait répondu.
+@39c|P|lugdunum|lyon|En mars de l'an 40|Le cordonnier qui a ri
 Un matin, sur une haute estrade, il y a Jupiter. Il a une barbe en or, un éclair à la main, et il rend des oracles. C'est {caligula:Caligula}. Il se déguise en dieu, maintenant. Un autre jour, il est en Vénus.
 La foule est à genoux. Les notables baissent le nez. Depuis l'hiver, des gens sont morts pour moins qu'un éternuement. Il a demandé un jour la liste des Gaulois les plus riches, il a coché des noms, et il a dit à ses compagnons de dés qu'il venait de gagner cent cinquante millions.
 Au milieu de tous ces dos, un homme est resté debout.
@@ -361,9 +419,39 @@ V:Attesté, et c'est le plus beau : un cordonnier gaulois a vraiment éclaté de
 R:carantillos|Cordonnier à Lugdunum. Il a ri au nez de l'empereur, et il en est revenu vivant.
 R:caligula|Il se déguise en dieu et demande de l'argent à tout le monde. Un cordonnier l'a trouvé ridicule.
 R:samogna|La femme de Carantillos. Elle lui a donné du vin, une gifle, et encore du vin.
+@40a|P|gesoriacum|mer|En avril 40|La guerre contre la mer
+La mer, Dannillos croyait que c'était une grande Saône. Il a dix-neuf ans, et il tient deux bœufs par la corde, en haut d'une dune, la bouche ouverte.
+L'armée a pris la charrette du Frêne au début du printemps, avec les bœufs. Il fallait quelqu'un pour les conduire. Bellicus a regardé son fils. Il a vu qu'il en mourait d'envie. Il lui a dit seulement :
+— Tu ramènes les bœufs.
+Ils ont marché vingt-cinq jours vers le nord avec des milliers d'autres charrettes. Tout le monde sait ce qui se prépare. {caligula:Caligula} va traverser et conquérir la Bretagne.
+
+Ce matin, les légions sont en rang sur la plage, face à l'eau. Il y a des machines de guerre, des tours, des arcs grands comme des portes. L'empereur monte sur un bateau. Il s'éloigne un peu. Il revient. Il s'assoit sur une haute estrade. Les trompettes sonnent la charge.
+Les soldats se regardent. En face, il n'y a personne. Il y a des vagues.
+Alors l'empereur donne son ordre. Il le crie très clairement, pour qu'il n'y ait pas d'erreur.
+— Ramassez les coquillages !
+Il y a un silence. On entend les mouettes.
+— Remplissez vos casques ! C'est le butin de l'Océan. Il appartient à Rome !
+Des hommes qui ont fait vingt ans de guerre posent leur bouclier dans le sable. Ils se mettent à quatre pattes. L'un d'eux, près de Dannillos, a une cicatrice qui lui traverse la figure. Il choisit les plus jolis.
+
+Personne n'a jamais su pourquoi. Le soir, autour des feux, chacun a son idée. Il est fou. Il s'est moqué de nous, parce qu'on refusait d'embarquer. Il voulait dire autre chose, et on a mal entendu. Chaque homme reçoit cent deniers.
+— Partez contents, leur a dit l'empereur. Partez riches.
+Il fait aussi construire une tour, très haute, au bord de la falaise. La nuit, on y allumera un feu, pour que les bateaux trouvent la côte. Ça, au moins, tout le monde comprend à quoi ça sert.
+Dannillos monte la voir. On ne voit pas la Bretagne, on la devine, une ligne blanche. Un vieux marin lui dit qu'il y a des gens, là-bas, avec des chars et des vaches. Il regarde longtemps. Il sent quelque chose s'ouvrir dans sa poitrine, et il sait déjà que ça va faire de la peine à son père.
+
+Il rentre en été, avec les bœufs. La charrette était pleine de sacs. On l'a déchargée à Lugdunum, dans un entrepôt.
+Il a gardé un coquillage. Il le donne à sa mère. Ahta le retourne dans sa paume. Elle n'avait pas vu la mer du Nord depuis sept ans.
+— Il a pris ça ? À la mer ? Comme impôt ?
+— Oui.
+Chez elle, Rome avait demandé des peaux de bœufs, et les gens avaient fini par vendre leurs enfants.
+Elle le met contre son oreille. Elle écoute. Puis ses épaules se mettent à trembler. Tout le monde croit qu'elle pleure. Elle rit, d'un rire énorme, qui dure et qui ne trouve pas la sortie.
+— On aurait dû leur donner des coquillages, dit-elle quand elle peut respirer.
+V:Attesté : la scène des coquillages est chez Suétone et chez Dion Cassius, avec les machines alignées, les cent deniers et la phrase « partez riches ». Aucun historien n'est sûr du sens : folie, humiliation d'une armée qui refusait d'embarquer, ou simple exercice mal raconté par ses ennemis. Le phare a vraiment existé à Boulogne-sur-Mer. Il a tenu quinze siècles, et il s'est écroulé dans la mer en 1644. Dannillos est inventé.
+R:dannillos|Il a conduit les bœufs de la ferme jusqu'à l'océan. Il a vu une armée ramasser des coquillages, et la côte d'en face.
+R:ahta|Son fils lui a rapporté un coquillage. Elle a ri très longtemps.
+R:caligula|Devant la mer, il a ordonné à ses légions de ramasser des coquillages.
 =41-47|L'empereur suivant est né à Lugdunum. Personne n'avait parié sur lui, pas même sa mère. En Gaule, on voit passer des légions, des bateaux et même des éléphants, qui montent vers la mer du Nord.
 @41a|D|rome|palatin|Le 24 janvier 41|Deux pieds sous un rideau
-{caligula:Caligula} est mort dans un couloir. Il sortait du théâtre pour aller déjeuner. Un officier de sa garde l'a frappé le premier. C'était un homme à la voix aiguë, et l'empereur se moquait de lui tous les jours. On a compté trente coups. Il avait vingt-huit ans. On a aussi tué sa femme, et sa petite fille, qui avait un an.
+{caligula:Caligula} est mort dans un couloir. Il sortait du théâtre pour aller déjeuner. Un officier de sa garde l'a frappé le premier. Il s'appelle Cassius Chaerea. C'est un vieux soldat courageux, à la voix aiguë, et l'empereur se moquait de lui tous les jours. Chaque soir, l'officier de garde vient demander le mot de passe. Aux autres, il donnait « Victoire » ou « Jupiter ». À lui, il donnait « Fillette » ou « Vénus », et Chaerea devait aller le répéter à ses hommes, qui se retenaient de rire. On a compté trente coups. Il avait vingt-huit ans. On a aussi tué sa femme, et sa petite fille, qui avait un an.
 Il était resté quatre ans. Les premiers mois, on l'appelait « mon poussin ».
 
 Dans le palais, c'est la panique. Des gardes courent de pièce en pièce, et ils volent au passage.
@@ -373,13 +461,13 @@ Il attend le coup d'épée.
 — Salut, empereur, dit le soldat.
 
 Ils le portent jusqu'à leur camp, sur une chaise. Dans la rue, les gens le plaignent. Ils croient qu'on l'emmène mourir.
-Au Sénat, on discute pendant deux jours. Certains parlent de rétablir la liberté, comme autrefois. C'est beau. Pendant ce temps, Claude promet quinze mille sesterces à chaque garde. La discussion s'arrête là.
+Au Sénat, on discute pendant deux jours. Certains parlent de rétablir la liberté, comme autrefois. C'est beau. Pendant ce temps, Claude promet quinze mille sesterces à chaque garde. La discussion s'arrête là. Chaerea, lui, a refusé de saluer le nouveau maître. On l'a condamné à mort. Il a demandé qu'on le tue avec l'épée qui avait servi pour Caligula.
 — C'est donc ça, dit la fille du cordonnier. On l'achète.
 Son père et sa mère sont morts tous les deux, à trois jours d'écart. Elle tient la boutique.
 — Et il est comment ? lui demande un client.
 — Il est né à Lugdunum, en Gaule. Il boite. Il lit.
 — Un empereur qui lit, dit l'homme. Il ne tiendra pas trois mois.
-V:Attesté : l'assassinat de Caligula, le tribun Cassius Chaerea qu'il insultait, le meurtre de sa femme et de sa fille, le soldat Gratus qui trouve Claude derrière un rideau, la phrase de sa mère et la promesse d'argent. Claude est bien né à Lugdunum, le 1ᵉʳ août de l'an 10 avant notre ère. Son histoire des Étrusques est perdue.
+V:Attesté : l'assassinat de Caligula, le tribun Cassius Chaerea et les mots de passe humiliants, le meurtre de sa femme et de sa fille, le soldat Gratus qui trouve Claude derrière un rideau, la phrase de sa mère et la promesse d'argent. Claude est bien né à Lugdunum, le 1ᵉʳ août de l'an 10 avant notre ère. Son histoire des Étrusques est perdue.
 R:caligula|Assassiné par ses gardes à vingt-huit ans.
 R:claude|Trouvé derrière un rideau, il est devenu empereur. Il est né à Lugdunum.
 @41b|P|gesoriacum|camp|À l'été 43|Au bout du monde
@@ -395,10 +483,12 @@ Et une voix crie, tout au fond :
 — *Io Saturnalia !*
 C'est le cri des Saturnales, la fête où les maîtres servent les esclaves. Quarante mille hommes éclatent de rire. Ils rient si fort qu'ils n'ont plus peur. Ils montent dans les bateaux.
 
-Dannillos raconte tout ça dans une lettre. Il écrit que la traversée a été affreuse, et que les Bretons se peignent en bleu. Ils ont des chars, comme dans les histoires de l'arrière-grand-père. Ils ne sont pas si différents de nous, dit-il.
+Dannillos raconte tout ça dans une lettre. Il écrit que la traversée a été affreuse. Le vent les a repoussés deux fois, et puis on a vu une lumière filer d'est en ouest dans le ciel, et les hommes ont repris courage.
+De l'autre côté, il n'y avait personne sur la plage. Les Bretons attendaient plus loin, derrière une rivière, sûrs que les Romains ne traverseraient pas sans pont. Seulement, dans l'armée, il y a des Bataves. Ce sont des voisins de sa mère, et ils savent nager tout armés, en tenant leur cheval. Ils sont passés avant le jour. Ils ont visé les chevaux des chars, pas les hommes. Dannillos était juste derrière. Il a avalé beaucoup d'eau. La bataille a duré deux jours, et il ne raconte pas le deuxième. Il dit seulement qu'il y avait un général de trente-trois ans, solide comme un maçon, que les soldats aimaient bien. Il s'appelle {vespasien:Vespasien}.
+Il écrit aussi que les Bretons se peignent en bleu. Ils ont des chars, comme dans les histoires de l'arrière-grand-père. Ils ne sont pas si différents de nous, dit-il.
 L'empereur est venu en personne, à la fin. Il est resté seize jours. Il a amené des éléphants. Les Bretons ont regardé les éléphants, les éléphants ont regardé les Bretons, et personne n'a vraiment su quoi faire.
 *Je monte la garde au-dessus d'un village,* écrit-il pour finir. *Cette nuit, une femme a posé un bol devant sa porte, tout plein, avec une pierre dessus. J'ai demandé pour qui. Elle a dit que ça ne me regardait pas. Dites-le à Nertomara.*
-V:Attesté : la conquête de la Bretagne en 43, le refus d'embarquer, le cri « Io Saturnalia » lancé à l'affranchi Narcisse, les seize jours de Claude sur place et ses éléphants, racontés par Dion Cassius. Les diplômes de bronze donnés aux auxiliaires libérés apparaissent bien sous Claude. Ce sont deux plaques liées ensemble. Dannillos est inventé.
+V:Attesté : la conquête de la Bretagne en 43, le refus d'embarquer, le cri « Io Saturnalia » lancé à l'affranchi Narcisse, la lumière dans le ciel, les nageurs qui passent la rivière et visent les chevaux, les seize jours de Claude sur place et ses éléphants, racontés par Dion Cassius. On pense que la rivière est la Medway, dans le Kent. Le jeune Vespasien commandait bien une légion. Les diplômes de bronze donnés aux auxiliaires libérés apparaissent bien sous Claude. Ce sont deux plaques liées ensemble. Dannillos est inventé.
 R:dannillos|Soldat à vingt-trois ans, en Bretagne. Il veut la citoyenneté que son père n'a pas eue.
 R:claude|Il a conquis le sud de la Bretagne, en y passant seize jours.
 R:bellicus|Il n'a pas osé dire à son fils pourquoi son nom avait été « perdu ».
@@ -435,6 +525,33 @@ R:secunda|Elle a fini sa vie dans une maison à elle, avec une fenêtre.
 R:vitalis|Morte à soixante-deux ans. Elle a confié la tablette à Taurina.
 R:vinda|Huit ans, fille de Carantillos. Elle a trouvé ce que voulaient dire les lettres sur le front de son grand-père.
 R:nertus|Onze ans, fils de Carantillos.
+@47a|R|rome|jardins|À l'automne 47|Les arbres d'abord
+Le plus beau jardin de Rome appartient à un homme de Vienna.
+Cintus n'en revient pas. Il a quarante-cinq ans, il apporte douze amphores de vin de chez eux, et il a de la terre d'Italie sur ses chaussures. Il y a des terrasses, des bassins, des allées de platanes, des statues derrière chaque buisson. Un général célèbre, Lucullus, l'avait créé il y a un siècle. {asiaticus:Valerius Asiaticus} l'a acheté et l'a rendu plus beau encore.
+C'est un Gaulois, né à trente kilomètres de Lugdunum. Il a été deux fois consul. Aucun Gaulois n'était monté si haut avant lui. Il a des terres partout, il est immense, il fait de la gymnastique tous les matins.
+— Alors, comment va le pays ? demande-t-il à Cintus, en gaulois, pour s'amuser.
+Il goûte le vin. Il fait la grimace, et il en reprend.
+
+Il a un ennemi. Enfin, une ennemie. {messaline:Messaline}, la femme de Claude, a visité ce jardin. Depuis, elle ne pense plus qu'à lui. Au jardin, pas à l'homme.
+On l'accuse de tout. D'avoir voulu soulever la Gaule. D'avoir une maîtresse. D'avoir donné de l'argent à des soldats. Le jour où Caligula a été tué, quand les gardes demandaient en hurlant qui avait fait ça, il était monté sur un muret et il avait répondu : « Si seulement c'était moi ! » On ressort la phrase, six ans après.
+Le procès n'a pas lieu au Sénat. Il se passe dans une chambre du palais, devant Claude et Messaline. Asiaticus se défend si bien que l'empereur est ému. Même Messaline a les larmes aux yeux. En sortant pour les essuyer, elle dit à un ami de ne pas le laisser s'échapper.
+Cet ami parle à Claude avec des sanglots. Il rappelle tous les services rendus par ce grand homme. Et il demande qu'on lui accorde une dernière faveur : choisir comment il va mourir. Claude, qui n'a peut-être pas bien suivi, dit oui.
+
+Cintus attendait qu'on le paie. Il est encore là quand le maître rentre chez lui. Des amis lui conseillent de se laisser mourir de faim, c'est plus doux.
+— Merci bien, dit Asiaticus.
+Il fait sa gymnastique, comme tous les jours. Il prend un bain. Il dîne de bon appétit. Il dit que c'est tout de même vexant de mourir à cause d'une femme et d'un flatteur, et qu'il aurait préféré un vrai tyran, comme Tibère ou Caligula. Au moins, c'était des ennemis à sa taille.
+Puis il sort voir le bûcher où l'on brûlera son corps. On l'a dressé dans l'allée. Il lève la tête. Il regarde les branches au-dessus.
+— Poussez-le un peu plus loin, dit-il. La chaleur va abîmer les feuilles.
+Des esclaves déplacent les bûches, une par une. Cintus se retrouve à les aider, sans savoir comment. Le grand homme surveille, il fait signe : encore, encore, là.
+Il rentre et il s'ouvre les veines.
+
+Le lendemain, un secrétaire règle les douze amphores. Il compte les pièces deux fois. Les nouveaux jardiniers sont déjà arrivés.
+Cintus reprend la route du nord. Il est riche, il est libre, il croyait qu'en montant assez haut, on finissait par être tranquille.
+À Vienna, le portrait d'Asiaticus reste un an sur la place. Puis quelqu'un vient l'enlever, un matin, sans rien dire.
+V:Attesté : Valerius Asiaticus, de Vienne, fut le premier Gaulois à devenir consul. Tacite raconte le procès dans la chambre, les larmes de Messaline, la gymnastique, le dîner et le bûcher déplacé pour épargner les arbres. L'histoire du jardin convoité vient de lui aussi. L'année suivante, Claude l'appelle « ce brigand » dans son discours aux Gaulois, sans vouloir dire son nom. Les jardins étaient près de l'actuelle Villa Médicis. Cintus et ses amphores sont inventés.
+R:asiaticus|Né à Vienna, deux fois consul. On l'a obligé à mourir, et il a fait déplacer son bûcher pour sauver ses arbres.
+R:messaline|La femme de Claude. Elle voulait un jardin.
+R:cintus|Venu à Rome vendre du vin, il a vu mourir le Gaulois le plus puissant de l'Empire.
 =48|À Rome, on discute d'une question qui rend tout le monde furieux : est-ce que des Gaulois peuvent devenir sénateurs ? L'empereur Claude a un avis. Il a aussi une très longue explication.
 @48a|M|lugdunum|atelier|En automne|Deux cents kilos de mots
 C'est la plus grosse commande que l'atelier ait jamais eue.
@@ -487,3 +604,30 @@ V:Attesté : les arguments pour et contre sont ceux que donne Tacite, qui a réc
 R:claude|Il a obtenu que des Gaulois deviennent sénateurs. Son discours est gravé à Lugdunum.
 R:severus|Il a fait asseoir son demi-frère à côté de lui, devant toute la ville.
 R:cintus|Riche marchand de vin et de chevaux. Son frère lui a enfin fait une place.
+@48c|D|rome|rome|En octobre|Une robe de mariée
+La fille du cordonnier a quarante-deux ans, et elle est la première personne à voir l'impératrice marcher.
+Elle n'a jamais vu ça. Une impératrice, ça se porte. Celle-là court presque, au milieu de la rue, avec trois femmes derrière elle. Elle a des sandales de fête, minces comme une feuille. Elle boite. Une lanière vient de lâcher.
+Les gens s'arrêtent. Personne ne l'aide.
+
+Pour comprendre, il faut remonter de quelques semaines. {messaline:Messaline} a environ vingt-huit ans. On l'a mariée très jeune à Claude, qui en avait plus du double. Elle a deux enfants. Elle a fait exiler et tuer pas mal de monde. On raconte sur ses nuits des choses énormes, et ceux qui les ont écrites la détestaient tous.
+Elle est amoureuse. Il s'appelle {siliusfils:Caius Silius}, on dit que c'est le plus bel homme de Rome. Son père est le général qui avait battu Sacrovir, dans un champ d'orge, en Gaule.
+Et pendant que l'empereur est à Ostie, le port de la ville, elle l'épouse. Pas en secret. Avec des témoins, un contrat, une robe de mariée, un banquet. Elle est déjà mariée au maître du monde. Tacite lui-même a écrit : « Je sais que ça va paraître incroyable. »
+Est-ce que c'était de l'amour, un pari, un coup d'État ? On ne sait pas.
+
+Pour finir la fête, ils jouent aux vendanges dans une maison de la ville. On presse du vrai raisin. Les femmes dansent en peaux de bêtes, Messaline a les cheveux dénoués, Silius a une couronne de lierre. Un médecin a trop bu. Il grimpe tout en haut d'un arbre.
+— Qu'est-ce que tu vois ? lui crie-t-on.
+— Un orage terrible, du côté d'Ostie ! répond-il.
+C'était peut-être une blague. Mais à Ostie, au même moment, {narcisse:Narcisse}, l'ancien esclave, a fait parler deux femmes devant l'empereur. « Est-ce que tu sais que tu es divorcé ? » Claude devient tout blanc. Il répète la même question à tous ceux qu'il croise :
+— Est-ce que je suis encore empereur ?
+
+Les invités se sont envolés. Messaline a décidé d'aller à la rencontre de son mari. S'il la voit, il pardonnera, il a toujours pardonné.
+Voilà pourquoi elle traverse Rome à pied. À la porte de la ville, elle ne trouve qu'une charrette de jardinier, qui sert à ramasser les mauvaises herbes. Elle monte dedans.
+Narcisse est assis dans la voiture de Claude. Chaque fois que l'empereur regarde dehors, il lui met sous les yeux la liste des amants de sa femme.
+Elle finit la journée dans ses jardins. Les plus beaux de Rome, ceux qu'elle avait tant voulus. Il y a un an, un homme y a fait pousser un bûcher un peu plus loin, à cause des feuilles. Claude, après un bon dîner, s'est radouci. Il a dit : « Que cette malheureuse vienne se défendre demain. » Narcisse a entendu. Il est sorti, et il a donné un ordre aux soldats, de la part de l'empereur.
+Sa mère est là. Elles ne se parlaient plus. Elle lui dit de se tuer elle-même, que c'est plus digne. Messaline essaie le poignard sur sa gorge, puis sur sa poitrine, et elle n'y arrive pas. C'est un officier qui le fait.
+On va dire à Claude qu'elle est morte. On ne dit pas comment. Il ne le demande pas. Il tend sa coupe, pour qu'on la remplisse.
+
+Dans la rue, la cordonnière a ramassé une lanière dorée. Elle la recoud, le soir, par habitude. Il n'y a plus de sandale au bout.
+V:Attesté : le mariage de Messaline et de Silius, la fête des vendanges, l'homme dans l'arbre, la charrette de jardinier, la liste de Narcisse, la question de Claude et sa coupe tendue. Tout est chez Tacite, qui prévient lui-même que l'histoire paraît inventée. Les raisons restent discutées : certains historiens pensent à un complot pour remplacer Claude. Les récits de débauche ont été écrits par des hommes qui la haïssaient. La cordonnière et la lanière sont inventées.
+R:messaline|Elle a épousé un autre homme alors qu'elle était la femme de l'empereur. Elle en est morte.
+R:claude|Il a demandé s'il était encore empereur. Puis il a tendu sa coupe.

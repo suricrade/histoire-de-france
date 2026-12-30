@@ -20,7 +20,7 @@ lutecia|Lutèce|Paris|2.345|48.850|1
 durocortorum|Durocortorum|Reims|4.032|49.254|1
 treveri|Augusta Treverorum|Trèves|6.641|49.756|1
 gesoriacum|Gesoriacum|Boulogne-sur-Mer|1.614|50.726|1
-colonia|Ara Ubiorum|Cologne|6.957|50.938|1
+colonia|Colonia Agrippina|Cologne|6.957|50.938|1
 mogontiacum|Mogontiacum|Mayence|8.271|50.000|1
 vetera|Vetera|Xanten|6.450|51.660|2
 andematunnum|Andematunnum|Langres|5.334|47.862|2
@@ -65,3 +65,5 @@ hierapolis|Hiérapolis|Pamukkale, Turquie|29.127|37.925|2
 gamala|Judée|Judée|35.000|31.600|3
 rhodes|Rhodes|Rhodes|28.217|36.434|2
 cesmau|Césarée de Maurétanie|Cherchell, Algérie|2.190|36.607|1
+surrentum|Surrentum|Sorrente|14.376|40.626|3
+charax|Charax|golfe Persique, Irak|47.9|30.9|3

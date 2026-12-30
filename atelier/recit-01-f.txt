@@ -1,4 +1,4 @@
-=49-58|Les enfants des enfants se marient. Au Frêne et à l'atelier, on ne sait plus très bien à qui est quel neveu. À Rome, une mère a tout organisé pour que son fils règne. Il a seize ans, il préfère la musique.
+=49-58|Près de Nemausus, au sud, on finit un pont à trois étages, aussi haut qu'un immeuble de seize étages. Il ne sert qu'à porter de l'eau : c'est le pont du Gard. Les enfants des enfants se marient. Au Frêne et à l'atelier, on ne sait plus très bien à qui est quel neveu. À Rome, une mère a tout organisé pour que son fils règne. Il a seize ans, il préfère la musique.
 @49a|M|frene|frene|En juin 55|Un mariage qui ne compte pas
 C'est la même danse, sous le même arbre, et presque la même marmite.
 Aper a vingt-trois ans, des bras énormes et une chemise propre. Il est bronzier. Il est aussi le petit-fils de Lucius et de Prisca, qui ne sont plus là. Lucius est mort il y a six ans, assis près de la forge, la main sur un moule encore tiède. Prisca a tenu quatre ans de plus. Elle corrigeait encore les comptes de Cassia, dans son lit, et elle trouvait des fautes.
@@ -31,6 +31,37 @@ R:vinda|Mariée à Aper. Les familles du Frêne et de l'atelier n'en font plus q
 R:cassia|Cinquante ans. Elle dirige l'atelier et elle a refusé trois maris.
 R:lucius|Mort assis près de la forge, à soixante-dix ans.
 R:prisca|Elle corrigeait encore les comptes dans son lit.
+@56a|M|ephese|ephese|En l'an 56|Grande est la déesse
+À Éphèse, tout le monde vit d'une déesse.
+Elle s'appelle Artémis. Son temple est l'une des [merveilles:sept merveilles du monde]. On vient le voir de partout, et on repart avec un petit temple en argent, pour poser chez soi. Il y a une rue entière d'orfèvres qui ne font que ça.
+Zôsimé habite au-dessus de l'un d'eux. Elle a soixante-dix-neuf ans, et elle parle sans arrêt. Elle parle à son petit-fils Alexandros, qui travaille en bas. Elle lui parle surtout de son frère. On l'avait volé sur le quai, quand elle avait trois ans, et il était revenu cinquante ans plus tard avec une drôle de clé. Il est mort il y a vingt ans. Elle a accroché la clé à un clou, près de la fenêtre.
+— Il disait qu'elle ouvrait un atelier au bout du monde. Et qu'il fallait toujours savoir où était la porte.
+— Oui, grand-mère.
+
+Ce matin, le patron a réuni tous les gens du métier. Il s'appelle {demetrius:Démétrius}.
+— Mes amis, dit-il, vous savez d'où vient notre argent. Il y a un homme, ici, un Juif de Tarse, {paul:Paul}. Ça fait plus de deux ans qu'il parle. Il dit que les dieux fabriqués avec les mains ne sont pas des dieux. Et on le croit ! Les ventes baissent. Bientôt, on dira que notre grande déesse ne vaut rien.
+Alexandros trouve intéressant qu'il ait commencé par les ventes.
+Quelqu'un crie : « Grande est l'Artémis des Éphésiens ! » Tout le monde reprend. On sort dans la rue. D'autres gens suivent, parce que ça a l'air important. On attrape deux amis de Paul, et la foule les traîne jusqu'au théâtre. Vingt mille places. Il se remplit.
+
+Alexandros est poussé jusqu'au milieu. Les uns crient une chose, les autres en crient une autre. Son voisin hurle, tout rouge, les veines du cou gonflées.
+— Pourquoi on est là ? lui demande Alexandros.
+— Je ne sais pas ! répond l'homme. Grande est l'Artémis des Éphésiens !
+Ça dure deux heures. Deux heures la même phrase. À la fin, on n'entend plus des mots, c'est comme la mer.
+Un fonctionnaire arrive à se faire entendre. Il est calme, il est fatigué. Il dit que tout le monde sait bien que la déesse est grande, qu'elle n'a pas besoin d'eux pour ça. Que si Démétrius a une plainte, il y a des juges. Et que les Romains n'aiment pas les attroupements.
+On rentre chez soi. On a mal à la gorge.
+
+Paul quitte la ville quelques jours après. Alexandros l'avait entendu, une fois. C'était un petit homme pas très beau, qui fabriquait des tentes le matin et qui parlait l'après-midi. Il avait dit une phrase que le garçon n'a jamais pu s'enlever de la tête. Qu'il n'y a plus ni Juif, ni Grec, ni esclave, ni homme libre.
+Il la répète à sa grand-mère. Pour une fois, elle ne parle plus.
+Elle regarde la clé, longtemps.
+— Mon frère aurait demandé où c'est, dit-elle.
+
+Elle fait écrire à Lugdunum. Elle ne connaît pas ces gens, elle leur écrit une fois par an. Elle raconte le théâtre, les cris, l'homme aux tentes. À l'atelier, c'est Cassia qui lit la lettre à voix haute. Aper trouve que l'idée est belle. Lucius le Jeune trouve que Démétrius n'a pas tort, pour les ventes.
+Au-dessus de la porte, un petit dieu à l'oreille ratée les regarde tous les trois.
+V:Attesté : l'émeute des orfèvres d'Éphèse est racontée dans les Actes des Apôtres, avec Démétrius, l'argument des ventes, les deux heures de cris, et ce détail : « la plupart ne savaient même pas pourquoi ils étaient là ». Le théâtre existe toujours, on peut s'y asseoir. La phrase sur l'esclave et l'homme libre est de Paul, dans une lettre aux Galates. Ça ne veut pas dire que les premiers chrétiens ont supprimé l'esclavage : ils ne l'ont pas fait. La famille est inventée.
+R:paul|Il voyage de ville en ville pour parler de Jésus. À Éphèse, il a fait peur aux marchands de statues.
+R:philon|Mort à Éphèse en l'an 36, chez sa sœur. La clé de l'atelier est accrochée près de la fenêtre.
+R:cassia|Elle reçoit chaque année une lettre d'Éphèse.
+R:aper|Il a trouvé belle une phrase venue d'Éphèse, sur l'esclave et l'homme libre.
 @49b|D|rome|palatin|D'octobre 54 à l'an 55|Des champignons
 {claude:Claude} adorait les champignons.
 Il avait fait tuer sa troisième femme, {messaline:Messaline}, qui s'était remariée avec un autre pendant qu'il était en voyage. Il avait juré devant ses soldats de ne plus jamais se marier. Trois mois après, il épousait sa propre nièce, {agrippine2:Agrippine}. Il avait fallu changer la loi.
@@ -55,7 +86,7 @@ R:claude|Mort après un plat de champignons.
 R:agrippine2|Elle a mis son fils sur le trône. Elle commence à en avoir peur.
 R:neron|Empereur à seize ans.
 R:seneque|Philosophe, il élève et conseille Néron.
-@49c|P|condate|quais|Au printemps de l'an 58|La dernière traversée
+@49c|P|condate|quais|En mars 58|La dernière traversée
 Deux hommes attendent le bac avec des bâtons, des cordes et un drôle d'instrument en bois.
 Ils sont de l'armée. Leur général, au nord, a eu une idée. Il veut creuser un canal entre la Moselle et la Saône. On pourrait aller en bateau de la mer de Marseille à la mer du Nord, sans jamais toucher terre. Les soldats n'ont pas de guerre en ce moment, autant qu'ils creusent.
 — C'est quoi, ton métier, la mère ? demande le plus jeune.
@@ -201,12 +232,12 @@ V:Attesté : l'incendie du 18 juillet 64 et ses quatorze quartiers, dont trois d
 R:neron|On l'accuse d'avoir brûlé Rome. Il a fait accuser les chrétiens.
 R:pierre|Mort à Rome, sur une croix, d'après la tradition.
 R:zenodore|Sculpteur, il fait pour Néron une statue de trente mètres.
-@65a|M|lugdunum|lyon|Une nuit de l'an 65|Entre une grande ville et rien
+@65a|M|lugdunum|lyon|Une nuit de février 65|Entre une grande ville et rien
 Personne n'a su où ça avait commencé.
 Aper se réveille parce qu'il fait jour. Il est minuit. Il voit la fenêtre toute rose, et il pense, bêtement, que c'est beau. Puis Vinda hurle.
-Ils ont deux enfants : Priscilla, sept ans, et Philo, trois ans. Il les attrape sous les bras comme des sacs. L'escalier brûle déjà. Vinda jette les paillasses par la fenêtre, elle jette les petits dessus, elle saute. Dans la rue, il pleut des tuiles.
+Ils ont deux enfants : Priscilla, six ans, et Philo, deux ans. Il les attrape sous les bras comme des sacs. L'escalier brûle déjà. Vinda jette les paillasses par la fenêtre, elle jette les petits dessus, elle saute. Dans la rue, il pleut des tuiles.
 
-La forge est au rez-de-chaussée. Il y a du charbon là-dedans pour tout l'hiver.
+La forge est au rez-de-chaussée. Il y a du charbon là-dedans pour finir l'hiver.
 Lucius le Jeune a soixante-trois ans. Il a sorti sa sœur, il l'a posée de force sur une borne. Cassia tousse, elle serre contre elle le coffre des comptes.
 — La petite, crie-t-elle. L'apprentie ! Elle dort derrière !
 Personne n'y avait pensé. Elle a douze ans, elle est arrivée le mois dernier. Aper pose les enfants, mais son père est déjà parti. Il s'est mis un tablier mouillé sur la tête. Il a passé cinquante ans devant des fours, il n'a pas peur du feu, il lui parle comme à un collègue.
@@ -221,7 +252,7 @@ L'apprentie s'appelle Lalla. Elle est vivante. Elle n'a pas dit un mot depuis.
 Aper fouille à mains nues. Il a déjà les cils brûlés, alors un peu plus ou un peu moins. Il cherche son père. Quand il l'a trouvé, il reste assis à côté de lui jusqu'à ce que Vinda vienne lui prendre le bras.
 Au-dessus de la porte, il n'y a plus de porte. Dans les cendres, Priscilla ramasse un petit bonhomme noir, long comme la main. Le bronze n'a pas fondu. On reconnaît les trois mèches et l'oreille ratée.
 — C'est qui ? demande-t-elle.
-Cassia l'essuie avec sa manche. Elle a soixante ans. Elle vient de perdre son frère, sa maison et tous ses clients. Elle cherche un chiffre à dire, et il n'y en a pas.
+Cassia l'essuie avec sa manche. Elle a cinquante-neuf ans. Elle vient de perdre son frère, sa maison et tous ses clients. Elle cherche un chiffre à dire, et il n'y en a pas.
 — C'est le premier que ton grand-père a fait tout seul, dit-elle. Il était très content. On ne lui a jamais dit, pour l'oreille.
 V:Attesté : Lyon a brûlé en une nuit. La lettre 91 de Sénèque à Lucilius en parle : la phrase est de lui, à peine raccourcie. L'homme de Lyon s'appelait Liberalis. Tacite ajoute que Néron rendit à la ville les quatre millions qu'elle lui avait envoyés. L'année est discutée : 64 ou 65. La famille est inventée.
 R:lucius2|Mort en sauvant une apprentie de l'incendie, à soixante-trois ans.
@@ -229,16 +260,16 @@ R:aper|Il a tout perdu en une nuit, sauf sa femme et ses enfants.
 R:cassia|Elle a sauvé les comptes d'un atelier qui n'existe plus.
 R:priscilla|Sept ans, fille d'Aper et de Vinda. Elle a retrouvé un petit Auguste dans les cendres.
 R:philo|Trois ans, fils d'Aper et de Vinda.
-@65b|P|frene|frene|L'hiver de l'an 65|Trente et un à table
+@65b|P|frene|frene|De février à l'automne 65|Trente et un à table
 Ils sont arrivés par la route du nord, en file, avec de la suie dans les rides. Carantillos devant, qui boite. Sa boutique a brûlé aussi, avec un tout petit modèle de semelle qu'il gardait dans une boîte. Aper porte Philo. Cassia porte son coffre.
 Au Frêne, Suadugena les attendait. Elle a soixante-deux ans, des cheveux roux devenus blancs, et elle a mis au monde la moitié de ceux qui montent le chemin.
 Elle les compte.
 — Trente et un, dit-elle. On va rajouter de l'eau.
 
-L'hiver est dur. On dort en rangs, tête-bêche. On ronfle dans trois langues. Ahta, la vieille Frisonne, dit que ça sent enfin comme chez elle.
-Lalla, l'apprentie, ne parle toujours pas. Elle s'assoit à côté de Nertus, qui a trente-deux ans, un petit garçon d'un an, et une façon tranquille de réparer les choses sans en faire une histoire. Un soir, elle lui tend le marteau au bon moment. Puis les clous. Puis elle dit : « Pas celui-là. » On fait semblant de n'avoir rien remarqué, et Suadugena va pleurer dans la grange.
+La fin de l'hiver est dure. On dort en rangs, tête-bêche. On ronfle dans trois langues. Ahta, la vieille Frisonne, dit que ça sent enfin comme chez elle.
+Lalla, l'apprentie, ne parle toujours pas. Elle s'assoit à côté de Nertus, qui a trente et un ans, un petit garçon d'un an, et une façon tranquille de réparer les choses sans en faire une histoire. Un soir, elle lui tend le marteau au bon moment. Puis les clous. Puis elle dit : « Pas celui-là. » On fait semblant de n'avoir rien remarqué, et Suadugena va pleurer dans la grange.
 
-En janvier, il n'y a plus de farine.
+En mars, il n'y a plus de farine.
 Un matin, une charrette monte. Elle est chargée de blé, de lard, de couvertures. C'est Taurina qui conduit. Elle a soixante-trois ans, un manteau d'homme. À côté d'elle, sur le banc, il y a un vieux monsieur très bien habillé qui a mal au cœur : Cintus n'a jamais aimé les charrettes.
 Une voiture du domaine des Taurus, dans cette cour. On n'avait jamais vu ça. Les vieux se sont levés.
 Taurina saute à terre. Elle n'a pas préparé de phrase. Elle regarde l'arbre. Elle l'a vu toute sa vie, de l'autre côté de l'eau, sans savoir ce que c'était.
@@ -253,7 +284,7 @@ Il réfléchit. Il regarde Cintus, qui est vert.
 — Vous avez mangé ? dit-il.
 On rajoute de l'eau. Ils sont trente-trois.
 À table, Cintus est assis à côté de Cassia. Ils parlent tout de suite d'argent. Il en a, elle sait quoi en faire. La ville va devoir se reconstruire, il faudra des clous, des robinets, des gonds, des milliers. Au dessert, qui est une pomme pour quatre, ils ont signé.
-Il meurt au printemps, d'un coup de froid, dans une chambre qui a trois fenêtres. Sa fille Secundina continue l'affaire. À l'atelier neuf, Priscilla a posé le petit Auguste au-dessus de la porte.
+Il meurt à l'automne, d'un coup de froid, dans une chambre qui a trois fenêtres. Sa fille Secundina continue l'affaire. À l'atelier neuf, Priscilla a posé le petit Auguste au-dessus de la porte.
 V:Attesté : Lyon s'est relevée vite : quatre ans plus tard, c'était de nouveau une ville riche et puissante. Des affranchis enrichis prêtaient leur argent aux artisans. Pour le reste, aucun texte ne dit où sont allés les habitants après le feu. Ils avaient des cousins, comme tout le monde.
 R:taurina|Elle a apporté du blé au Frêne, l'hiver après l'incendie.
 R:carantillos|Il a invité à table la fille de l'homme qui avait enfermé son père.
@@ -261,6 +292,30 @@ R:cintus|Son argent a relevé l'atelier. Il est mort au printemps.
 R:lalla|Apprentie sauvée du feu. Elle s'est remise à parler en tendant des clous.
 R:suadugena|Elle a nourri trente et une personnes tout l'hiver.
 R:cassia|Elle a remonté l'atelier avec l'argent de Cintus.
+@65c|D|rome|rome|En avril 65|La mort d'un homme très riche
+Il y a eu un complot pour tuer {neron:Néron}. Il y avait dedans des sénateurs, des officiers, un poète, et une ancienne esclave, Épicharis. C'est elle qui a été la plus courageuse. On l'a torturée un jour entier, elle n'a donné aucun nom. Les hommes importants, eux, ont dénoncé leurs amis avant même qu'on les touche. Le poète Lucain a dénoncé sa propre mère.
+Quelqu'un a prononcé le nom de {seneque:Sénèque}.
+
+Il a près de soixante-dix ans. Il dîne chez lui, à la campagne, avec sa femme {paulina:Paulina} et deux amis. Un officier entre et lui transmet l'ordre. Il doit mourir ce soir.
+Cet homme-là a écrit pendant trente ans sur la mort. Il a dit qu'il fallait s'y préparer tous les jours. Il a dit aussi qu'il fallait mépriser l'argent, et il possédait trois cents millions. Il a élevé un enfant intelligent, il l'a vu tuer son frère, il a écrit la lettre qui excusait le meurtre de sa mère. Il a essayé de tout rendre et de s'en aller, l'an dernier. Néron l'a embrassé, et il a refusé.
+Maintenant, on va savoir ce que valent les livres.
+
+Il demande de quoi changer son testament, pour laisser quelque chose à ses amis. L'officier refuse.
+— Alors je vous laisse la seule chose que j'aie, et c'est la plus belle, leur dit-il. L'exemple de ma vie.
+Ils pleurent. Il les gronde un peu.
+— Où sont passées toutes nos belles phrases ? Qui ne savait pas que Néron était cruel ? Il a tué sa mère et son frère. Il ne restait plus que son professeur.
+Il prend sa femme dans ses bras, et là, sa voix change. Il lui demande de ne pas pleurer trop longtemps. Elle répond qu'elle veut mourir avec lui. Il ne dit pas non. Ils s'ouvrent les veines des bras, du même geste.
+
+Mais il est vieux et maigre, il mange à peine depuis des années. Le sang coule trop lentement. Il s'ouvre aussi les veines des jambes. Il a tellement mal qu'il demande à Paulina d'aller dans une autre chambre, pour qu'ils ne se voient pas souffrir. Il fait venir ses secrétaires, et il dicte.
+Ça ne suffit pas. Il demande un poison qu'il gardait depuis longtemps, celui qu'avait bu Socrate. Il le boit. Rien. Son corps est déjà trop froid.
+On finit par le porter dans un bain chaud. En entrant, il éclabousse les esclaves qui sont près de lui, et il dit que c'est une offrande à Jupiter le Libérateur. C'est la vapeur qui l'étouffe.
+
+Dans la chambre à côté, des soldats bandent les bras de Paulina. Néron ne lui en veut pas, et ça ferait mauvais effet. Elle vivra encore quelques années. Elle gardera toute sa vie un visage très blanc.
+À Lugdunum, un homme relit une lettre, reçue à la fin de l'hiver. Elle parlait d'une ville brûlée en une nuit. Elle disait que tout ce qui est aux hommes est fait pour tomber, et qu'il faut l'aimer quand même.
+On peut penser ce qu'on veut de celui qui l'a écrite. L'homme la plie, et il retourne monter un mur.
+V:Attesté : la conjuration de Pison, le courage d'Épicharis, qui s'étrangla plutôt que de parler, et la mort de Sénèque, racontée en détail par Tacite. Les trois cents millions de sesterces sont chez Tacite et chez Dion Cassius. On ne sait pas s'il était vraiment dans le complot. Il a écrit une phrase restée célèbre sur les esclaves : « Ce sont des hommes. » Il en possédait des centaines. La lettre sur Lyon existe toujours. L'homme qui monte un mur est inventé.
+R:seneque|Néron, son ancien élève, lui a ordonné de mourir. Il a essayé trois façons avant d'y arriver.
+R:neron|Il a survécu à un complot, et il a fait mourir son ancien professeur.
 =66-67|Deux ans de paix, de poutres et de plâtre. Lugdunum ressemble à un chantier, on y vit très bien. À Rome, l'empereur est parti chanter en Grèce. Il a gagné mille huit cent huit couronnes, y compris dans une course où il est tombé de son char.
 @66a|P|frene|frene|En l'an 66|Deux plaques de bronze
 Le dernier de la famille à avoir vu la mer du Nord monte le chemin en boitant.
@@ -448,6 +503,37 @@ R:vitellius|Tué en décembre, sur le Forum.
 R:valens|Exécuté lui aussi, avant la fin de l'année.
 R:vespasien|Le quatrième. Il a une tête de paysan et il vient d'Orient.
 =70|Rome vient de brûler son propre temple. Au nord, des Gaulois et des Germains se disent que l'Empire est fini, et qu'il faut choisir vite. On va se réunir pour voter.
+@70c|P|vetera|camp|En mars|De quel côté tu es ?
+Dannillos avait seulement promis de rapporter une tresse.
+Quand Ahta est morte, il y a deux ans, elle avait demandé une chose. Que ses cheveux retournent dans la mer du Nord. Pas dans une rivière. Dans la mer. À l'automne, il a mis la tresse grise dans son sac, et il est monté en boitant jusqu'au pays des Frisons. Il l'a posée sur l'eau, un matin. La mer l'a prise tout de suite.
+C'est au retour que tout s'est gâté. Il a quarante-neuf ans. Il est citoyen romain, et ses cousins sont en guerre contre Rome.
+
+Leur chef est un Batave, {civilis:Civilis}. Il a servi Rome vingt-cinq ans, comme Dannillos. En remerciement, on a tué son frère sur une fausse accusation et on l'a mis en prison. Il a perdu un œil. Il a juré de ne plus se couper les cheveux avant d'avoir vaincu les légions, et il les a teints en rouge.
+Il assiège Vetera depuis des mois. C'est le grand camp de bois, au bord du Rhin. Le père de Dannillos y avait dormi vingt-cinq ans. Lui-même y est né, derrière la palissade, là où vivaient les femmes qui n'avaient pas le droit d'être des épouses.
+— Tu viens regarder, lui ont dit les cousins.
+Ce n'était pas une question.
+
+Dedans, il y a cinq mille hommes. Ils ont mangé les mules, puis les chevaux, puis les rats. On les voit, de loin, arracher l'herbe entre les pierres du mur. Personne n'est venu les aider. À Rome, on se battait pour savoir qui serait empereur.
+En mars, ils se rendent. Entre-temps, des chefs gaulois du nord ont rejoint Civilis. Ils ont décidé de fonder un empire à eux, sans Rome : l'Empire des Gaules. On promet la vie aux assiégés, s'ils lui prêtent serment. Ils sortent. Ils sont gris, ils se tiennent par le coude. On les laisse passer, sans rien d'autre que leur chemise.
+Au cinquième mille, sur la route, des Germains sortent du bois.
+Dannillos entend. Il connaît ce bruit-là par son père, il le connaît par Londinium. Puis il voit la fumée. On a mis le feu au camp.
+Le soir, Civilis se fait couper les cheveux. On dit qu'il a donné quelques prisonniers à son petit garçon, pour qu'il s'entraîne à l'arc.
+
+— Et toi, le vieux ? demande un jeune guerrier. Tu portes un nom romain. Tu as la tête de ta mère. De quel côté tu es ?
+Il y a un grand silence autour du feu. On lui propose de poser la question à {veleda:Véléda}. C'est une prophétesse. Elle vit en haut d'une tour, dans la forêt, et personne n'a le droit de la voir. On donne sa question à un homme de sa famille, il monte, et il redescend avec la réponse. Elle avait annoncé la mort des légions. Elle ne s'est pas trompée.
+Dannillos réfléchit. Il a passé sa vie à se demander ce qu'il répondrait.
+Il pense à un bol, posé devant une porte. À une femme qui avait soulevé une trappe.
+— Du côté de ceux qui sont dessous, dit-il.
+Le jeune homme ne comprend pas. Un vieux, si. Il lui rend son bâton.
+— Va-t'en avant qu'il fasse jour, dit-il.
+
+Il met cinq semaines à rentrer. En passant près des bois, il a trouvé un soldat, un tout jeune, vivant, dans un fossé. Il l'a recouvert de feuilles, et il lui a dit de ne pas respirer trop fort.
+On ne sait pas ce qu'il est devenu. Au Frêne, Dannillos s'assoit sur le banc. Il regarde les deux plaques au mur, celles qui sont tournées à l'envers.
+Il les laisse comme ça.
+V:Attesté : la révolte des Bataves en 69 et 70, menée par Civilis, la famine dans Vetera, la reddition, le massacre au cinquième mille et l'incendie du camp. Les cheveux rouges, l'enfant à l'arc et la tour de Véléda sont chez Tacite. À l'été, Rome envoya huit légions et reprit tout. On ne sait pas comment finit Civilis : la page de Tacite où il négocie, debout sur un pont coupé en deux, s'arrête au milieu d'une phrase. Le reste du livre est perdu. Dannillos et ses cousins sont inventés.
+R:dannillos|Parti rendre à la mer la tresse de sa mère, il a vu tomber le camp où il était né.
+R:ahta|Morte en l'an 68. Ses cheveux sont retournés dans la mer du Nord.
+R:civilis|Ancien soldat de Rome, il a soulevé le nord et détruit deux légions.
 @70a|R|andematunnum|langres|Au printemps|L'homme qui se disait César
 Cette année-là, Victor est reparti. On n'y croyait plus.
 {sabinus:Julius Sabinus} était passé le voir. C'est un noble du nord, beau parleur. Il raconte partout que son arrière-grand-mère a plu à Jules César pendant la guerre, et qu'il descend donc de lui. Ça ne fait pas honneur à la dame, mais ça lui a servi à monter une armée. Avec {classicus:Classicus} et d'autres chefs, il a proclamé l'Empire des Gaules. Les légions romaines du Rhin elles-mêmes ont prêté serment. On n'avait jamais vu une chose pareille.

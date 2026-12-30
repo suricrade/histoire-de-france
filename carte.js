@@ -3,7 +3,7 @@
 const Carte = (() => {
   const W = 4096, COUL = {P:'#5b8a1c',M:'#1768ac',R:'#7d2a8a',O:'#dba400',A:'#929ca8',B:'#b4682f'}, COUL2 = {P:'#5b8a1c',M:'#1768ac',R:'#7d2a8a',D:'#b70f19',W:'#0a6a5e'};
   const xy = (lon, lat) => [(lon + 180) / 360 * W, (1 - Math.asinh(Math.tan(lat * Math.PI / 180)) / Math.PI) / 2 * W];
-  const EMPIRES = {'Roman Empire':['Empire romain','#d0141f'],'Parthian Empire':['Empire parthe','#7a3d96'],'Suren Kingdom':['Royaume de Suren','#a56bb8'],'Han':['Chine des Han','#e08a00'],'Xiongnu':['Xiongnu','#6d7f3a'],'Southern Xiongnu':['Xiongnu du Sud','#6d7f3a'],'Yueban':['Yueban','#8b9a55'],'Kushan Empire':['Empire kouchan','#0f8a7a'],'Saka Kingdom':['Royaumes sakas','#b2542c'],'Satavahanihara':['Satavahana','#c23b7a'],'Hindu kingdoms':['Royaumes indiens','#cf6f8f'],'Armenia':['Arménie','#3f8f4f'],'Dacia':['Dacie','#4a6fb5'],'Bosporian Kingdom':['Bosphore','#2f8fa8'],'Odrysian Kingdom':['Thrace','#8a6a3a'],'Meroe':['Koush (Méroé)','#8c5a2b'],'Axum':['Aksoum','#5b8c2b'],'Nabatean Kingdom':['Nabatéens','#c79a2b'],'Judea':['Judée','#4b57b0'],'Koguryo':['Koguryo','#3b7fb0'],'Himyarite Kingdom':['Himyar','#a0672f'],'Hadramaut':['Hadramaout','#c08a4f'],'Teotihuacan':['Teotihuacan','#b0452b'],'Maya chiefdoms and states':['Mayas','#2f8a5a'],'Moche':['Moche','#a84f2f'],'Nazca':['Nazca','#c0713f'],'Yayoi':['Yayoi','#c04f6f']};
+  const EMPIRES = {'Roman Empire':['Empire romain','#d0141f'],'Parthian Empire':['Empire parthe','#7a3d96'],'Suren Kingdom':['Royaume de Suren','#a56bb8'],'Han':['Chine des Han','#e08a00'],'Xiongnu':['Xiongnu','#6d7f3a'],'Southern Xiongnu':['Xiongnu du Sud','#6d7f3a'],'Yueban':['Yueban','#8b9a55'],'Kushan Empire':['Empire kouchan','#0f8a7a'],'Saka Kingdom':['Royaumes sakas','#b2542c'],'Satavahanihara':['Satavahana','#c23b7a'],'Hindu kingdoms':['Royaumes indiens','#cf6f8f'],'Armenia':['Arménie','#3f8f4f'],'Dacia':['Dacie','#4a6fb5'],'Bosporian Kingdom':['Bosphore','#2f8fa8'],'Odrysian Kingdom':['Thrace','#8a6a3a'],'Mauretania':['Maurétanie','#a8842c'],'Meroe':['Koush (Méroé)','#8c5a2b'],'Axum':['Aksoum','#5b8c2b'],'Nabatean Kingdom':['Nabatéens','#c79a2b'],'Judea':['Judée','#4b57b0'],'Koguryo':['Koguryo','#3b7fb0'],'Himyarite Kingdom':['Himyar','#a0672f'],'Hadramaut':['Hadramaout','#c08a4f'],'Teotihuacan':['Teotihuacan','#b0452b'],'Maya chiefdoms and states':['Mayas','#2f8a5a'],'Moche':['Moche','#a84f2f'],'Nazca':['Nazca','#c0713f'],'Yayoi':['Yayoi','#c04f6f']};
   // Limites approximatives des provinces de Gaule
   const PROV = [[[.9,42.8],[.9,43.5],[1.6,44],[2.9,43.9],[3.6,44.1],[4.3,44.6],[4.7,45.3],[4.95,45.72],[5.6,45.65],[5.8,46.1],[6.15,46.25],[6.9,46.4],[7,45.9],[6.9,45.1],[6.9,44.4],[7.4,43.75]],[[-2.1,47.25],[-.5,47.35],[.7,47.4],[1.9,47.9],[2.9,47.4],[3.1,46.9],[4,46.2],[4.1,45.6],[4.4,45.25],[4.7,45.3]],[[1.2,49.95],[1.6,49.4],[2.6,49.1],[3.5,48.75],[4.6,48.4],[5,47.9],[5.3,47.4],[5.1,46.7],[4.9,46.1],[4.95,45.72]]].map(l => l.map(p => xy(...p)));
   const REGIONS = [['Lyonnaise',.6,48.15],['Aquitaine',.4,45.2],['Belgique',4.4,49.75],['Narbonnaise',4.6,43.95]].map(([n,a,b]) => [n, ...xy(a,b)]);
@@ -13,7 +13,8 @@ const Carte = (() => {
   const img = (n, box) => { const i = new Image(); i.onload = () => { src[n] = {i, box}; reveil(); }; i.src = 'carte/' + n + '.jpg'; };
   const reveil = () => attente.forEach(m => m.redraw());
   let lieux = {}, lance = false, niv = [];
-  const DEBUT = {teutoburg: 9.3, londinium:47, camulodunum:43};
+  const DEBUT = {teutoburg: 9.3, londinium:47, camulodunum:43}, FIN = {pompei: 79.85}, AUTREFOIS = {colonia: [50, 'Ara Ubiorum']};
+  const nomA = (l, t) => { const a = AUTREFOIS[l.id]; return a && t < a[0] ? a[1] : l.n; };
   // Tuiles de relief : chaque niveau couvre une zone, on charge seulement ce qui est à l'écran
   const tuiles = new Map(), boite = ([z, x0, y0, x1, y1]) => { const u = 8192 / 2 ** z; return [x0 * u, y0 * u, (x1 - x0) * u, (y1 - y0) * u]; };
   const tuile = (z, x, y) => { const n = z + '/' + x + '_' + y; let i = tuiles.get(n); if (i) { tuiles.delete(n); tuiles.set(n, i); return i; } i = new Image(); i.onload = reveil; i.src = 'carte/t/' + n + '.webp'; tuiles.set(n, i); if (tuiles.size > 110) tuiles.delete(tuiles.keys().next().value); return i; };
@@ -29,18 +30,19 @@ const Carte = (() => {
     const t = await j('carte/terre.json');
     for (const k of ['world','europe','riversW','riversE','riversF','lakes']) if (t[k]) src[k] = new Path2D(t[k]);
     reveil();
-    src.monde = [];
+    src.monde = []; const rome = await j('carte/rome.json'), change = new Set(rome.map(e => e.n)); // l'Empire romain et ses voisins absorbés changent de forme en cours de siècle
     for (const [an, f] of [[1,'0001'],[70,'0100']]) {
       const l = await j('carte/monde-' + f + '.json');
-      src.monde.push({an, l: l.map(e => ({...e, path: new Path2D(e.p), e: EMPIRES[e.n]}))});
+      src.monde.push({an, l: l.filter(e => !change.has(e.n)).map(e => ({...e, path: new Path2D(e.p), e: EMPIRES[e.n]}))});
     }
+    src.rome = rome.map(e => ({...e, path: new Path2D(e.p), e: EMPIRES[e.n]}));
     reveil();
   }
-  const place = (p, t) => { // position d'une personne à l'instant t, avec trajet animé
+  const place = (p, t, bouge) => { // position d'une personne à l'instant t, avec trajet animé
     let a = p[0], n = null;
     for (const s of p) { if (s[0] <= t) a = s; else { n = s; break; } }
     const A = lieux[a[1]].p;
-    if (n && n[0] - t < .9 && n[0] - a[0] > .05) {
+    if (bouge && n && n[0] - t < .9 && n[0] - a[0] > .05) {
       const d = Math.min(.9, n[0] - a[0]), k = 1 - (n[0] - t) / d, e = k * k * (3 - 2 * k), B = lieux[n[1]].p;
       return {x: A[0] + (B[0] - A[0]) * e, y: A[1] + (B[1] - A[1]) * e, de: A, vers: B, route: k > .02, lieu: a[1]};
     }
@@ -102,7 +104,7 @@ const Carte = (() => {
       const besoin = Math.log2(k * dpr * 16) - .35, vu = niv.filter(n => touche(boite(n))), cible = Math.min(...vu.map(n => n[0]).filter(z => z >= besoin), 99), exclus = [];
       for (const n of vu) { const [z, x0, y0, x1, y1] = n; if (k < 1.1 || (z > cible && cible < 99) || z > besoin + 3.2) continue; if (z > 11 || (z === 11 && x0 > 600)) exclus.push(boite(n));
         const u = 8192 / 2 ** z, e = .35 / k; for (let y = Math.max(y0, Math.floor(vy / u)); y < Math.min(y1, (vy + vh) / u); y++) for (let x = Math.max(x0, Math.floor(vx / u)); x < Math.min(x1, (vx + vw) / u); x++) { const i = tuile(z, x, y); if (i.complete && i.naturalWidth) c.drawImage(i, x * u, y * u, u + e, u + e); } }
-      const eur = k > 1.1 && dans(E), m = src.monde && [...src.monde].reverse().find(m => m.an <= this.t);
+      const eur = k > 1.1 && dans(E), fond = src.rome && [...src.monde].reverse().find(m => m.an <= this.t), m = fond && {l: [...src.rome.filter(e => e.de <= this.t && this.t < e.fin), ...fond.l]};
       if (m && this.o.empires !== false) for (const e of m.l) { if (!e.e) continue;
         const f = Math.max(0, Math.min(1, (3.2 - k) / 2)); if (f) { c.globalAlpha = .3 * f; c.fillStyle = e.e[1]; c.fill(e.path); }
         c.globalAlpha = .85; c.strokeStyle = e.e[1]; c.lineWidth = 1.6 / k; if (k < 3.2) c.stroke(e.path); c.globalAlpha = 1; }
@@ -124,16 +126,16 @@ const Carte = (() => {
       if (m && k < 2.4) for (const e of [...m.l].filter(e => e.e && e.a * k * k > 1.1).sort((a, b) => b.a - a.a)) { const s = Math.min(30, 13 + Math.sqrt(e.a) * k * 1.4); if (e.n === 'Roman Empire') { const f = grille + s + titre, l = large(e.e[0], f); for (const q of [[17, 38.2], [30, 38.5], [6, 34], [14, 30], [-22, 41]]) { const [a, d] = this.ec(...xy(...q)); if (libre(a, d, l, s)) { this.mot(e.e[0], a, d, f, '#fff', '#8e0f18'); break; } } } else lbl(e.e[0], ...e.c, grille + s + titre, s, '#fff', '#241d28'); }
       if (this.lieu && lieux[this.lieu]) { const l = lieux[this.lieu], [a, d] = this.ec(...l.p); if (!this.zones.some(z => Math.hypot(z.x - a, z.y - d) < z.r + 8)) { c.strokeStyle = '#fff'; c.lineWidth = 6; c.beginPath(); c.arc(a, d, 13, 0, 7); c.stroke(); c.strokeStyle = '#d0141f'; c.lineWidth = 3; c.stroke(); } this.nomLieu(l, a, d, true, pris, libre); }
       const seuil = k < 1 ? 0 : k < 3.4 ? 1 : k < 9 ? 2 : 3;
-      for (const l of Object.values(lieux).sort((a, b) => a.r - b.r)) { if (l.r > seuil || l.id === this.lieu || DEBUT[l.id] > this.t) continue; const [a, d] = this.ec(...l.p); if (a < -30 || d < -30 || a > w + 30 || d > h + 30) continue; this.nomLieu(l, a, d, false, pris, libre); }
+      for (const l of Object.values(lieux).sort((a, b) => a.r - b.r)) { if (l.r > seuil || l.id === this.lieu || DEBUT[l.id] > this.t || FIN[l.id] < this.t) continue; const [a, d] = this.ec(...l.p); if (a < -30 || d < -30 || a > w + 30 || d > h + 30) continue; this.nomLieu(l, a, d, false, pris, libre); }
       if (k > 1.8 && k < 13) for (const [n, x, y] of REGIONS) lbl(n, x, y, grille + Math.min(30, 13 + k * 2) + titre, 24, '#8e0f18', '#fff9');
       if (k > .9 && k < 8) for (const [n, x, y] of PAYS) lbl(n, x, y, grille + 18 + titre, 18, '#3a2c1c', '#fff8');
       if (k > 2) for (const [n, x, y] of EAUX) lbl(n, x, y, 'italic 600 15' + ui, 15, '#0f4a66', '#ffffffb0');
     }
     nomLieu(l, a, d, fort, pris, libre) {
-      const c = this.c, inv = /inventé/.test(l.auj), f = (inv ? 'italic ' : '') + (fort || l.r < 2 ? '700 ' : '600 ') + (fort ? 17 : l.r < 2 ? 15 : 14) + 'px Barlow,Arial,sans-serif'; c.font = f; const wd = c.measureText(l.n).width;
+      const c = this.c, inv = /inventé/.test(l.auj), f = (inv ? 'italic ' : '') + (fort || l.r < 2 ? '700 ' : '600 ') + (fort ? 17 : l.r < 2 ? 15 : 14) + 'px Barlow,Arial,sans-serif'; c.font = f; const nom = nomA(l, this.t), wd = c.measureText(nom).width;
       for (const [dx, dy] of [[0, 21], [0, -21], [wd / 2 + 17, 0], [-wd / 2 - 17, 0], [0, 38], [0, -40]]) if (libre(a + dx, d + dy, wd, 15)) {
         if (!fort) { c.fillStyle = '#fff'; c.strokeStyle = '#141216'; c.lineWidth = 2; c.beginPath(); l.r < 2 ? c.rect(a - 4, d - 4, 8, 8) : c.arc(a, d, inv ? 5 : 3.6, 0, 7); if (inv) c.setLineDash([2.5, 2.5]); if (!this.zones.some(z => Math.hypot(z.x - a, z.y - d) < z.r + 8)) { c.fill(); c.stroke(); } c.setLineDash([]); }
-        this.mot(l.n, a + dx, d + dy, f, '#141216', '#ffffffe6'); return; }
+        this.mot(nom, a + dx, d + dy, f, '#141216', '#ffffffe6'); return; }
     }
     epingles(pris) { // les moments à vivre, avec l'image du lieu
       const c = this.c, g = []; if (!this.pins) return;
@@ -146,7 +148,7 @@ const Carte = (() => {
     }
     personnes(pris) {
       const c = this.c, t = this.t, G = []; this.zones = [];
-      for (const p of this.gens) { if (!p.p || p.b > t || (p.d && p.d + .8 < t)) continue; const o = place(p.p, p.d ? Math.min(t, p.d) : t); G.push({p, ...o, mort: p.d && p.d <= t}); }
+      for (const p of this.gens) { const T = this.quand?.(p) ?? t; if (!p.p || p.b > T || (p.d && p.d + .8 < T)) continue; const o = place(p.p, p.d ? Math.min(T, p.d) : T, this.anime); G.push({p, ...o, mort: p.d && p.d <= T}); }
       for (const g of G) if (g.route) { const a = this.ec(...g.de), b = this.ec(g.x, g.y); c.strokeStyle = '#fff'; c.lineWidth = 5; c.setLineDash([]); c.beginPath(); c.moveTo(...a); c.lineTo(...b); c.stroke(); c.strokeStyle = COUL[g.p.fam || g.p.niv]; c.lineWidth = 2.6; c.setLineDash([6, 5]); c.stroke(); c.setLineDash([]); }
       const grp = [];
       for (const g of G) { const [x, y] = this.ec(g.x, g.y); if (x < -40 || y < -40 || x > this.w + 40 || y > this.h + 40) continue; const z = grp.find(z => Math.hypot(z.x - x, z.y - y) < 30); if (z) z.g.push(g); else grp.push({x, y, g: [g]}); }

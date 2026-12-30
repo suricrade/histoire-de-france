@@ -39,7 +39,6 @@ frontin|Frontin|B|Vers 35 à 103|Il a collectionné les ruses de guerre|Un gén�
 crassus|Crassus|A|Vers 115 à 53 av. J.-C.|L'homme le plus riche de Rome|Un des trois hommes qui se partageaient Rome avant la guerre civile, avec César et Pompée. Il a fait fortune en rachetant pour presque rien les maisons brûlées et les biens des condamnés à mort. C'est Plutarque qui le raconte. Il est mort en attaquant les Parthes, à l'autre bout du monde connu.|Crassus
 cremutius|Cremutius Cordus|B|Mort en 25|Un historien accusé pour un livre|Il avait écrit du bien des assassins de Jules César, plus de soixante ans après. Sa fille Marcia a sauvé ses livres en les cachant.|Cremutius Cordus
 narcisse|Narcisse|B|Mort en 54|Secrétaire de l'empereur Claude|Un ancien esclave devenu l'un des hommes les plus riches et les plus puissants de Rome.|Narcisse
-chaerea|Cassius Chaerea|B|Mort en 41|Un officier de la garde de Caligula|L'empereur se moquait de sa voix et lui donnait des mots de passe humiliants.|Cassius Chaerea
 gratus|Gratus|B|Dates inconnues|Le soldat du rideau|Un simple garde du palais. C'est lui qui a vu les pieds de Claude.|Gratus
 britannicus|Britannicus|A|41 à 55|Le fils de Claude et de Messaline|Son père l'a appelé comme ça après la conquête de la Bretagne. Seize siècles plus tard, Racine a fait de lui une tragédie.|Britannicus
 octavie|Octavie|A|Vers 40 à 62|La fille de Claude, mariée à Néron|Elle a été mariée à treize ans environ, par intérêt. Le peuple l'aimait beaucoup.|Octavie
@@ -60,3 +59,17 @@ aponius|Aponius Saturninus|B|Dates inconnues|Un sénateur qui avait sommeil|Il e
 atticus|Numerius Atticus|B|Dates inconnues|Un sénateur qui a vu une âme monter au ciel|On l'a très bien payé pour l'avoir vue.|Numerius Atticus
 titius|Titius Sabinus|B|Mort en 28|Un ami de Germanicus|Un chevalier romain, resté fidèle à la famille de son ami quand c'était devenu dangereux.|Titius Sabinus
 marcia|Marcia|B|Dates inconnues|La fille de Cremutius Cordus|Sénèque lui a écrit une lettre célèbre pour la consoler de la mort de son fils.|22a:Marcia
+herodiade|Hérodiade|B|Née vers 15 av. J.-C.|Femme d'Hérode Antipas|Une petite-fille du vieux roi Hérode. Elle a quitté son premier mari pour épouser le demi-frère de celui-ci, et ce mariage a fait scandale. Les Évangiles lui reprochent la mort de Jean-Baptiste.|Hérodiade
+siliusfils|Caius Silius le Jeune|B|Mort en 48|L'amant de Messaline|Un noble romain, réputé le plus bel homme de la ville. Son père est le général Silius, celui qui a battu Sacrovir.|48c:Silius
+demetrius|Démétrius|B|Dates inconnues|Un orfèvre d'Éphèse|Il fabrique de petits temples en argent pour les visiteurs du sanctuaire d'Artémis. On ne le connaît que par une page des Actes des Apôtres.|Démétrius
+paulina|Pompeia Paulina|B|Dates inconnues|La femme de Sénèque|Beaucoup plus jeune que lui. Sa famille vient sans doute d'Arles. Sénèque écrit qu'il prend soin de sa santé pour elle, parce qu'elle tient à lui.|Paulina
+veleda|Véléda|B|Dates inconnues|Prophétesse du peuple des Bructères|Elle vit en haut d'une tour, au-delà du Rhin. Les Germains pensent que certaines femmes voient l'avenir, et on lui demande de juger les traités.|Véléda
+mommo|Mommo|B|Dates inconnues|Potier de La Graufesenque|Il signe ses bols de son nom. On en a retrouvé dans tout l'Empire, et on ne sait rien d'autre de lui.|Mommo
+epicharis|Épicharis|B|Morte en 65|Une affranchie dans un complot contre Néron|Une ancienne esclave. Tacite l'admire : elle s'est tue pour protéger des gens qu'elle connaissait à peine.|Épicharis
+lucain|Lucain|A|39 à 65|Poète, neveu de Sénèque|Il a écrit un grand poème sur la guerre entre César et Pompée. Néron, jaloux, lui avait interdit de publier.|Lucain
+lucullus|Lucullus|B|Vers 117 à 56 av. J.-C.|Un général riche et gourmand|Il a vaincu en Orient, puis il a dépensé sa fortune en jardins et en banquets. On lui doit, dit-on, l'arrivée du cerisier à Rome.|Lucullus
+banchao|Ban Chao|A|32 à 102|Général chinois|Il a passé trente ans à tenir les routes du désert pour l'empereur de Chine, avec très peu de soldats.|Ban Chao
+drusus2|Drusus|B|14 av. J.-C. à 23|Le fils de Tibère|Le fils que Tibère a eu avec Vipsania, sa première femme. Un bon soldat, qui s'emporte vite.|22a:Drusus
+macron|Macron|B|Mort en 38|Il remplace Séjan à la tête de la garde|Un officier discret. Il fait tomber Séjan, puis il aide Caligula à arriver au pouvoir.|Macron
+antonia|Antonia|B|36 av. J.-C. à 37|Mère de Germanicus et de Claude|La veuve du frère de Tibère, respectée de tout le monde. Elle a élevé Caligula quelques années.|31a:Antonia
+labienus|Titus Labienus|B|Mort vers 12|Historien et avocat|Pauvre, détesté, brillant. On l'appelait « Rabienus », l'enragé.|Titus Labienus;12b:Labienus
