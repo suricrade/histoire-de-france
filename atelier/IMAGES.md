@@ -2,6 +2,8 @@
 
 Fabriquées à l'avance (générateur Z-Image Turbo, connecteur « Huggingface MCP »), jamais dans l'appli. Outil : `dynamic_space` du connecteur « Huggingface MCP » (operation invoke, `Upsampler/z-image-turbo`, `z_image_turbo_generate_image`) ; l'autre connecteur « Hugging Face » refuse. Quota gratuit : 7 ou 8 par jour, il revient 24 h après la première image du jour.
 
+Le crédit revient 24 h après la première image de la veille : s'il manque quelques minutes, attendre et réessayer, ne pas abandonner la journée. Chaque jour, la moitié pour cette liste, l'autre moitié pour `RESERVE.md` (les grands moments de l'histoire de France, gardés dans `reserve/`).
+
 Format : 1344 x 768. `python3 images.py source.png nom` puis `python3 batir.py`, et augmenter VERSION dans `sw.js`.
 - `l-frene` : un lieu de jour. `l-frene-nuit` : la nuit. Un lieu n'est visitable que s'il a une image et des points dans `decors.txt` (voir « Décors » dans REGLES.md). Une image de lieu refaite = ses points à replacer, avec `voir_points.py`.
 - `s-1d-0` : le moment 1d à partir de la page 0. `s-1d-2` prend le relais à la page 2.
